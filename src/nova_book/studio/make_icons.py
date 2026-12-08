@@ -3,7 +3,7 @@
 
 唯一法源 = ``src/nova_book/resources/icons/nova-studio*.svg``。
 产物 = 同目录 ``nova-studio.png`` / ``nova-studio-mark.png`` / ``nova-studio.ico``，
-三者均登记在 ``resources/resources_rc.qrc``，编译进 Qt 资源系统。
+三者均登记在 ``resources/resources.qrc``，编译进 Qt 资源系统。
 
 运行::
 

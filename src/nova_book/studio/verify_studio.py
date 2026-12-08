@@ -159,7 +159,7 @@
          _build_books / run_gate 白名单 / TOOLS·TOOL_DOCS·FACILITIES 文案）；
          wordcount.py 七书 TARGETS（第六部 40,000 / 第七部 30,000 为保守下界）。
       ② 资产层 make_cover.py 首创书皮 → make_covers.py 派生第 6 张 qrc 缩略
-         （既有 5 张 sha256 零漂移）→ resources_rc.qrc 登记 → pyside6-rcc 重编译。
+         （既有 5 张 sha256 零漂移）→ resources.qrc 登记 → pyside6-rcc 重编译。
       ③ QML 层 CommandPage.qml 补第 6 个 NovaCarouselSlide（**首轮 --verify 真实
          FAIL 的根因**：count = _slides.length，只写 5 张时运行时 count=5）、
          选书说明与合订本清单注释 5→6、订单边界「三书」→「正式书目」。
@@ -1153,7 +1153,7 @@ def run() -> int:
         and bool(carousel.property("autoRunning"))
         and float(carousel.property("width") or 0) < float(carousel.property("height") or 0)
     )
-    qrc_src = (nb_root / "src/nova_book/resources/resources_rc.qrc").read_text(encoding="utf-8")
+    qrc_src = (nb_root / "src/nova_book/resources/resources.qrc").read_text(encoding="utf-8")
     cover_data_ok = (
         len(covers) == _n_books
         and all(c["url"].startswith(_bridge.COVER_FILE_URL_PREFIX) for c in covers)

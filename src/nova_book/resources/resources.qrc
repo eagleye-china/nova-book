@@ -9,7 +9,7 @@
        480×640 qrc 缩略副本与 22 条 images 封面别名已物理删除，images/ 前缀归零。
        〔11-29~12-02 各时点「一书一封皮 qrc 缩略 / 两层分工」为史料，
         逐字不回改，见 studio/README.md 编年段与当日日志。〕
-       编译：cd src/nova_book/resources && pyside6-rcc resources_rc.qrc -o ../studio/resources_rc.py
+       编译：cd src/nova_book/resources && pyside6-rcc resources.qrc -o ../studio/resources_rc.py
        引用：qrc:/nova_book/studio/icons/<name> 或 :/nova_book/studio/icons/<name>
        运行时：字节由 studio/resources_rc.py 注册进 Qt 资源系统，走内存、不读磁盘。
        包内只保留 studio/resources_rc.py 一份编译产物（禁手改）。 -->

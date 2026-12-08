@@ -73,7 +73,7 @@ Item {
             "- **徽标「新星启卷」**：四芒新星（Nova）自翻开的书卷升起，青 → 靛紫渐变，",
             "  寓意以新星之光照亮书卷；应用于侧栏品牌区、顶栏、总览横幅与窗口图标。",
             "- **图标资源**：`resources/icons/` 存放矢量 SVG（唯一法源）与派生的 PNG / ICO，",
-            "  经 `resources/resources_rc.qrc` 编译进 Qt 资源系统（`studio/resources_rc.py`，禁手改）。",
+            "  经 `resources/resources.qrc` 编译进 Qt 资源系统（`studio/resources_rc.py`，禁手改）。",
             "  运行时 `QIcon` / QML 只取 `:/` 与 `qrc:/` 路径，**读的是进程内存里的资源段，",
             "  不再读磁盘 SVG/PNG**；磁盘图标文件只在重派生/重编译时使用。",
             "  Windows 任务栏图标按 AppUserModelID 固定，避免 exe 缓存导致的图标错位（坑位 84）。",

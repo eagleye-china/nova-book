@@ -404,7 +404,7 @@ CSA 16:46 编号对齐书号，每张对应一部书籍：
 python -m nova_book.studio.make_icons                      # SVG → PNG / ICO
 python -m nova_book.studio.make_covers                     # 先绘 images/cover20261127_01.png 全尺寸母版，再派生 3 张 qrc 缩略
 cd src/nova_book/resources && \
-  pyside6-rcc resources_rc.qrc -o ../studio/resources_rc.py && \
+  pyside6-rcc resources.qrc -o ../studio/resources_rc.py && \
   rm -f resources_rc_rc.py      # rcc 不带 -o 时的默认命名副产物，清理，包内只留一份
 cd ../../.. && python -m nova_book.studio.main --verify     # 验证资源注册
 ```
