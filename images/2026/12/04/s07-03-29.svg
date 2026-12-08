@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="茶楼包间里，两人对坐，桌上摊着一本册子">
+<title>茶楼包间里，两人对坐，桌上摊着一本册子</title>
+
+    <defs>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="17" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a">
+          <feFuncA type="linear" slope="0.05"/>
+        </feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+      <radialGradient id="vig" cx=".5" cy=".46" r=".78">
+        <stop offset="0.55" stop-color="rgba(238,242,238,0)"/>
+        <stop offset="1" stop-color="rgba(112,132,124,0.22)"/>
+      </radialGradient>
+      <linearGradient id="accfade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="rgba(214,140,80,0.3)"/>
+        <stop offset="1" stop-color="rgba(214,140,80,0.02)"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="620" fill="rgba(238,242,238,1.0)" filter="url(#grain)"/>
+<path d="M90 118 L235 126" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M90 118 L90 229" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M235 126 L380 113" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M235 126 L235 241" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M380 113 L525 116" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M380 113 L380 225" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M525 116 L670 108" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M525 116 L525 244" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M670 108 L90 229" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M670 108 L670 238" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M90 229 L235 241" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M90 229 L90 335" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M235 241 L380 225" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M235 241 L235 368" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M380 225 L525 244" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M380 225 L380 337" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M525 244 L670 238" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M525 244 L525 355" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M670 238 L90 335" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M670 238 L670 359" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M90 335 L235 368" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M90 335 L90 488" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M235 368 L380 337" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M235 368 L235 476" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M380 337 L525 355" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M380 337 L380 471" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M525 355 L670 359" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M525 355 L525 460" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M670 359 L90 488" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M670 359 L670 484" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M90 488 L235 476" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M235 476 L380 471" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M380 471 L525 460" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<path d="M525 460 L670 484" stroke="rgba(112,132,124,0.28)" stroke-width="1"/>
+<circle cx="90" cy="118" r="9" fill="rgba(214,140,80,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="235" cy="126" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="380" cy="113" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="525" cy="116" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="670" cy="108" r="9" fill="rgba(214,140,80,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="90" cy="229" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="235" cy="241" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="380" cy="225" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="525" cy="244" r="9" fill="rgba(214,140,80,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="670" cy="238" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="90" cy="335" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="235" cy="368" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="380" cy="337" r="9" fill="rgba(214,140,80,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="525" cy="355" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="670" cy="359" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="90" cy="488" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="235" cy="476" r="9" fill="rgba(214,140,80,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="380" cy="471" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="525" cy="460" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<circle cx="670" cy="484" r="5" fill="rgba(112,132,124,0.66)" stroke="rgba(22,38,34,0.5)" stroke-width="1"/>
+<rect width="900" height="620" fill="url(#vig)"/>
+<rect x="786" y="26" width="88" height="568" fill="rgba(238,242,238,0.94)"/>
+<rect x="26" y="510" width="848" height="84" fill="rgba(238,242,238,0.78)"/>
+<path d="M786 26 V594" stroke="rgba(22,38,34,0.16)" stroke-width="1"/>
+<text x="830" y="150" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,38,34,0.72)">你</text><text x="830" y="184" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,38,34,0.72)">一</text><text x="830" y="218" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,38,34,0.72)">辈</text><text x="830" y="252" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,38,34,0.72)">子</text><text x="830" y="286" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,38,34,0.72)">只</text><text x="830" y="320" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,38,34,0.72)">说</text><text x="830" y="354" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,38,34,0.72)">话</text>
+<rect x="26" y="26" width="848" height="568" fill="none" stroke="rgba(22,38,34,0.3)" stroke-width="1"/>
+<text x="58" y="556" font-family="serif" font-size="25" fill="rgba(22,38,34,0.88)">茶楼包间里，两人对坐，桌上摊着一本册子</text>
+<text x="58" y="586" font-family="serif" font-size="13" fill="rgba(22,38,34,0.55)">图版 29 · 小诺（Nova）AI 出版社</text>
+<g transform="translate(686 502)"><rect x="0" y="0" width="58" height="58" rx="4" fill="rgba(214,140,80,0.92)"/><rect x="5" y="5" width="48" height="48" rx="2" fill="none" stroke="rgba(238,242,238,0.85)" stroke-width="1.4"/><text x="29" y="41" text-anchor="middle" font-family="serif" font-size="31" fill="rgba(238,242,238,0.95)">客</text></g>
+</svg>

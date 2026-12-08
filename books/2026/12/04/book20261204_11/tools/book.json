@@ -1,0 +1,85 @@
+{
+  "id": "book20261204_11",
+  "title": "末线无声",
+  "subtitle_en": "The Last Line Is Silent: Those Who Never Sleep",
+  "subtitle_cn": "末班车上，那些不睡觉的人",
+  "position": "城市守护 · 夜班岗位 · 平常人的担当",
+  "genre": "协叙文（CoNarrative）· 道部",
+  "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+  "edition": "夜行十部书系版 v1.0.0",
+  "ordinal": 86,
+  "volumes": [
+    [
+      "01-卷一_末班",
+      "卷一 · 末班"
+    ],
+    [
+      "02-卷二_夜巡",
+      "卷二 · 夜巡"
+    ],
+    [
+      "03-卷三_空站",
+      "卷三 · 空站"
+    ],
+    [
+      "04-卷四_寻常",
+      "卷四 · 寻常"
+    ],
+    [
+      "05-卷五_小事",
+      "卷五 · 小事"
+    ],
+    [
+      "06-卷六_天亮",
+      "卷六 · 天亮"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      14,
+      18,
+      24
+    ],
+    "bg2": [
+      32,
+      40,
+      52
+    ],
+    "primary": [
+      150,
+      172,
+      206
+    ],
+    "accent": [
+      212,
+      116,
+      80
+    ],
+    "text": [
+      236,
+      238,
+      244
+    ],
+    "paper": [
+      238,
+      240,
+      244
+    ],
+    "ink": [
+      24,
+      30,
+      40
+    ],
+    "mid": [
+      116,
+      126,
+      140
+    ],
+    "seal": "更"
+  },
+  "tagline": "末线无声  ·  有人醒着  ·  城才睡得着",
+  "plates_ref": "scripts/series07/plates07.py",
+  "series": "夜行十部"
+}

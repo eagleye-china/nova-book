@@ -26,3 +26,8 @@ site/
 .site-check*/
 # 图版联络表等本地复核临时产物
 .tmp/
+
+# 构建副本移出版本库（12-09）：历史误纳入的 .site-final61 / 66 / 77 共 9243 个 mkdocs 产物
+# .gitignore 只对未跟踪文件生效；已跟踪者须另用 git rm -r --cached 移出索引（磁盘文件保留）。
+# 统一兜底仓库根下一切 .site-* 构建 / 预览副本，含 .site-verify-* / .site-seal / .site-check* 等。
+/.site-*/

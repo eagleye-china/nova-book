@@ -1,0 +1,85 @@
+{
+  "id": "book20261204_03",
+  "title": "暗码无光",
+  "subtitle_en": "Where No Code Speaks: The Keepers of the Silent Gate",
+  "subtitle_cn": "无声处，有人替你把门守住",
+  "position": "网络安全 · 白帽巡守 · 当代技术伦理",
+  "genre": "协叙文（CoNarrative）· 风部",
+  "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+  "edition": "夜行十部书系版 v1.0.0",
+  "ordinal": 78,
+  "volumes": [
+    [
+      "01-卷一_暗室",
+      "卷一 · 暗室"
+    ],
+    [
+      "02-卷二_无声",
+      "卷二 · 无声"
+    ],
+    [
+      "03-卷三_漏洞",
+      "卷三 · 漏洞"
+    ],
+    [
+      "04-卷四_追影",
+      "卷四 · 追影"
+    ],
+    [
+      "05-卷五_封门",
+      "卷五 · 封门"
+    ],
+    [
+      "06-卷六_见光",
+      "卷六 · 见光"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      14,
+      20,
+      26
+    ],
+    "bg2": [
+      28,
+      40,
+      50
+    ],
+    "primary": [
+      110,
+      180,
+      190
+    ],
+    "accent": [
+      210,
+      120,
+      70
+    ],
+    "text": [
+      232,
+      238,
+      240
+    ],
+    "paper": [
+      238,
+      240,
+      240
+    ],
+    "ink": [
+      22,
+      32,
+      40
+    ],
+    "mid": [
+      110,
+      126,
+      134
+    ],
+    "seal": "巡"
+  },
+  "tagline": "暗处有码  ·  无声有守  ·  门后有人",
+  "plates_ref": "scripts/series07/plates07.py",
+  "series": "夜行十部"
+}

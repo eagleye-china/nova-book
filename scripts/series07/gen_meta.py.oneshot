@@ -1,0 +1,229 @@
+#!/usr/bin/env python3
+"""一次性生成 series07/b01..b10.py 元数据骨架（生成后可删）。"""
+from __future__ import annotations
+
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+# seq, id, source_title, title, seal, subtitle_cn, subtitle_en, position, genre, tagline, palette, motif, volumes, opening, preface, preface_title
+BOOKS = [
+    dict(seq=1, id="book20261204_03", source="白帽夜行", title="暗码无光", seal="巡",
+         sub_cn="无声处，有人替你把门守住", sub_en="Where No Code Speaks: The Keepers of the Silent Gate",
+         pos="网络安全 · 白帽巡守 · 当代技术伦理", genre="协叙文（CoNarrative）· 风部",
+         tagline="暗处有码  ·  无声有守  ·  门后有人",
+         pal=dict(bg1=[14,20,26], bg2=[28,40,50], primary=[110,180,190], accent=[210,120,70],
+                  text=[232,238,240], paper=[238,240,240], ink=[22,32,40], mid=[110,126,134], seal="巡"),
+         motif="screen", vols=[("01-卷一_暗室","卷一 · 暗室"),("02-卷二_无声","卷二 · 无声"),
+                               ("03-卷三_漏洞","卷三 · 漏洞"),("04-卷四_追影","卷四 · 追影"),
+                               ("05-卷五_封门","卷五 · 封门"),("06-卷六_见光","卷六 · 见光")],
+         opening="这部书起念于一个很少被人看见的瞬间：夜里两点，监控屏前的人按下确认键，把一次异常拦在门内。"
+                 "第二天没人知道发生过什么，而他没有说。",
+         preface="协叙文写当代事，也写不出声的守护。白帽不是传说里的侠，是坐在屏幕前、"
+                 "把别人的漏洞当成自己责任的人。",
+         preface_title="守门的人，不写在新闻里"),
+    dict(seq=2, id="book20261204_04", source="断网之刃", title="孤岛不信", seal="鞘",
+         sub_cn="当所有连接都断开，你还信谁", sub_en="Island of Unbelief: When Every Link Goes Dark",
+         pos="网络攻防 · 断网危机 · 信任重构", genre="协叙文（CoNarrative）· 风部",
+         tagline="线断之后  ·  人还在  ·  信未绝",
+         pal=dict(bg1=[18,16,24], bg2=[40,34,52], primary=[168,150,210], accent=[220,110,90],
+                  text=[238,234,242], paper=[240,236,242], ink=[34,28,44], mid=[126,116,140], seal="鞘"),
+         motif="nodes", vols=[("01-卷一_断线","卷一 · 断线"),("02-卷二_孤岛","卷二 · 孤岛"),
+                               ("03-卷三_暗桩","卷三 · 暗桩"),("04-卷四_试探","卷四 · 试探"),
+                               ("05-卷五_归信","卷五 · 归信"),("06-卷六_重连","卷六 · 重连")],
+         opening="断网那天，他以为最坏的是失去联系。后来才发现，最坏的是发现自己在断网之前，"
+                 "就已经信错了人。",
+         preface="连接随时会断，信任却要一点点重建。这本书写的不是技术，是断线之后人怎么重新站在一起。",
+         preface_title="断了网，才看清谁在身边"),
+    dict(seq=3, id="book20261204_05", source="零信任孤客", title="无声之器", seal="客",
+         sub_cn="一把不验证任何人的尺子", sub_en="The Silent Instrument: A Measure That Trusts No One",
+         pos="零信任架构 · 独行审计 · 技术伦理", genre="协叙文（CoNarrative）· 风部",
+         tagline="不验证  ·  不轻信  ·  不肯放",
+         pal=dict(bg1=[14,22,22], bg2=[28,46,44], primary=[130,196,170], accent=[214,140,80],
+                  text=[234,240,236], paper=[238,242,238], ink=[22,38,34], mid=[112,132,124], seal="客"),
+         motif="fiber", vols=[("01-卷一_不认","卷一 · 不认"),("02-卷二_独行","卷二 · 独行"),
+                               ("03-卷三_暗码","卷三 · 暗码"),("04-卷四_反证","卷四 · 反证"),
+                               ("05-卷五_交心","卷五 · 交心"),("06-卷六_定尺","卷六 · 定尺")],
+         opening="他有一把尺，不量长短，只量一句话能不能被证明。很多人不喜欢这把尺，"
+                 "因为它连熟人也不放过。",
+         preface="零信任不是谁都不信，是把每一次信任都变成可以核对的事。写这本书，"
+                 "是写一个人怎样把怀疑变成一种诚实。",
+         preface_title="不肯轻信的人，往往最不肯骗人"),
+    dict(seq=4, id="book20261204_06", source="暗流协议", title="黑箱独白", seal="箱",
+         sub_cn="算法不说理由，人替它说", sub_en="Black Box Monologue: When the Algorithm Will Not Explain",
+         pos="算法可解释性 · 数据暗流 · 责任追问", genre="协叙文（CoNarrative）· 风部",
+         tagline="黑箱无口  ·  人有追问  ·  账要有人认",
+         pal=dict(bg1=[16,18,26], bg2=[34,38,54], primary=[150,160,206], accent=[206,104,92],
+                  text=[236,236,244], paper=[240,240,244], ink=[28,30,44], mid=[122,124,142], seal="箱"),
+         motif="seal", vols=[("01-卷一_结果","卷一 · 结果"),("02-卷二_不问","卷二 · 不问"),
+                               ("03-卷三_暗账","卷三 · 暗账"),("04-卷四_追问","卷四 · 追问"),
+                               ("05-卷五_开口","卷五 · 开口"),("06-卷六_认账","卷六 · 认账")],
+         opening="一个决定被做出，没有人知道为什么。问系统，系统沉默；问人，人说这是系统定的。"
+                 "这本书从一个不肯接受沉默的人写起。",
+         preface="黑箱不是借口。写这本书，是写一群人怎样把一个说不清的决定，"
+                 "一步一步问到有人负责。",
+         preface_title="说不清的决定，总要有人说清"),
+    dict(seq=5, id="book20261204_07", source="算法不渡", title="临界之外", seal="筏",
+         sub_cn="当最优解开始吃人", sub_en="Beyond the Threshold: When the Optimal Answer Turns",
+         pos="算法伦理 · 效率边界 · 人的余量", genre="协叙文（CoNarrative）· 风部",
+         tagline="最优之外  ·  有人  ·  有余量",
+         pal=dict(bg1=[22,18,20], bg2=[48,38,40], primary=[204,164,140], accent=[200,96,74],
+                  text=[244,236,232], paper=[244,238,234], ink=[42,32,30], mid=[140,124,118], seal="筏"),
+         motif="ruler", vols=[("01-卷一_最优","卷一 · 最优"),("02-卷二_越界","卷二 · 越界"),
+                               ("03-卷三_余量","卷三 · 余量"),("04-卷四_人的账","卷四 · 人的账"),
+                               ("05-卷五_止损","卷五 · 止损"),("06-卷六_之外","卷六 · 之外")],
+         opening="系统给出的答案无一出错，只是照着它做，人会越来越少。他要想清楚："
+                 "一个全对的系统，为什么让人越来越难受。",
+         preface="效率不是唯一的刻度。写这本书，是写一条线——线这边是最优，线那边是人。",
+         preface_title="全对的答案，未必是好的答案"),
+    dict(seq=6, id="book20261204_08", source="零号产线", title="初器无声", seal="枢",
+         sub_cn="第一条产线上，没有名字的人", sub_en="The Silent First Machine: Those Without Names on Line Zero",
+         pos="智能制造 · 产线调试 · 无名者的力气", genre="协叙文（CoNarrative）· 道部",
+         tagline="第一条线  ·  无声  ·  托底的人",
+         pal=dict(bg1=[20,20,16], bg2=[44,44,32], primary=[196,176,110], accent=[196,110,60],
+                  text=[240,238,228], paper=[240,238,226], ink=[38,38,28], mid=[132,130,108], seal="枢"),
+         motif="gearline", vols=[("01-卷一_试机","卷一 · 试机"),("02-卷二_磨合","卷二 · 磨合"),
+                                  ("03-卷三_瑕疵","卷三 · 瑕疵"),("04-卷四_守线","卷四 · 守线"),
+                                  ("05-卷五_换人","卷五 · 换人"),("06-卷六_成器","卷六 · 成器")],
+         opening="零号产线是厂里最旧的一条，也是唯一没出过批次事故的一条。守它的人没什么头衔，"
+                 "只有一个习惯：每次开机前，先用手摸一遍夹具。",
+         preface="机器不会记住人，产线会。写这本书，是写在最优算法之外，那些靠手感托住质量的人。",
+         preface_title="第一条线上，力气也有名字"),
+    dict(seq=7, id="book20261204_09", source="标准之上", title="尺上有度", seal="衡",
+         sub_cn="比标准多出来的那一点", sub_en="Above the Standard: The Extra Measure Beyond the Rule",
+         pos="标准工程 · 质量刻度 · 经验的分寸", genre="协叙文（CoNarrative）· 道部",
+         tagline="按尺而行  ·  不止于尺  ·  分寸在人",
+         pal=dict(bg1=[16,22,24], bg2=[36,48,48], primary=[124,190,172], accent=[206,150,72],
+                  text=[234,240,236], paper=[238,242,238], ink=[26,38,38], mid=[112,134,128], seal="衡"),
+         motif="ruler", vols=[("01-卷一_达标","卷一 · 达标"),("02-卷二_多一分","卷二 · 多一分"),
+                               ("03-卷三_边界","卷三 · 边界"),("04-卷四_争执","卷四 · 争执"),
+                               ("05-卷五_定度","卷五 · 定度"),("06-卷六_之上","卷六 · 之上")],
+         opening="检验员老周有一句口头禅：合格是底线，不是目标。年轻人嫌他较真，"
+                 "直到一批按底线做货的产品在客户那里出了事。",
+         preface="标准是写下来的分寸，标准之上是没写下来的分寸。写这本书，是写那多出来的一点。",
+         preface_title="合格容易，合适很难"),
+    dict(seq=8, id="book20261204_10", source="薪火智造", title="炉火不熄", seal="烛",
+         sub_cn="老师傅和他们的最后一个徒弟", sub_en="The Furnace Never Sleeps: Masters and Their Last Apprentice",
+         pos="智造传承 · 匠人经验 · 两代人", genre="协叙文（CoNarrative）· 道部",
+         tagline="炉火不熄  ·  手艺有继  ·  人不断",
+         pal=dict(bg1=[26,18,14], bg2=[54,38,28], primary=[224,150,86], accent=[196,72,48],
+                  text=[246,238,230], paper=[244,236,226], ink=[42,30,22], mid=[148,122,104], seal="烛"),
+         motif="furnace", vols=[("01-卷一_接火","卷一 · 接火"),("02-卷二_学徒","卷二 · 学徒"),
+                                  ("03-卷三_守炉","卷三 · 守炉"),("04-卷四_改法","卷四 · 改法"),
+                                  ("05-卷五_交班","卷五 · 交班"),("06-卷六_不熄","卷六 · 不熄")],
+         opening="车间要上自动化，老师傅没反对，只提了一个条件：让年轻人先学会用手判断，"
+                 "再交给机器。有人笑他守旧，他知道自己在留什么。",
+         preface="机器可以替代动作，替代不了判断。写这本书，是写一门手艺怎样从一个手传到另一个手。",
+         preface_title="传下去的，不只是技术"),
+    dict(seq=9, id="book20261204_11", source="城市守夜人", title="末线无声", seal="更",
+         sub_cn="末班车上，那些不睡觉的人", sub_en="The Last Line Is Silent: Those Who Never Sleep",
+         pos="城市守护 · 夜班岗位 · 平常人的担当", genre="协叙文（CoNarrative）· 道部",
+         tagline="末线无声  ·  有人醒着  ·  城才睡得着",
+         pal=dict(bg1=[14,18,24], bg2=[32,40,52], primary=[150,172,206], accent=[212,116,80],
+                  text=[236,238,244], paper=[238,240,244], ink=[24,30,40], mid=[116,126,140], seal="更"),
+         motif="lamp", vols=[("01-卷一_末班","卷一 · 末班"),("02-卷二_夜巡","卷二 · 夜巡"),
+                               ("03-卷三_空站","卷三 · 空站"),("04-卷四_寻常","卷四 · 寻常"),
+                               ("05-卷五_小事","卷五 · 小事"),("06-卷六_天亮","卷六 · 天亮")],
+         opening="城市睡着以后，还有一条线在跑。车上没有几个人，每个人都不说话。"
+                 "他们守着一座城市最安静的几个小时。",
+         preface="守护不总是惊天动地，很多时候只是末班车上多看的那一眼。写这本书，"
+                 "是写那些不上新闻的夜。",
+         preface_title="有人醒着，城市才敢睡"),
+    dict(seq=10, id="book20261204_12", source="最后一条产线", title="终线未明", seal="末",
+         sub_cn="关厂之前，把最后一批做好", sub_en="The Final Line Undimmed: The Last Good Batch",
+         pos="产业变迁 · 最后一批 · 体面收场", genre="协叙文（CoNarrative）· 道部",
+         tagline="终线未明  ·  最后一批  ·  做得干净",
+         pal=dict(bg1=[22,20,18], bg2=[48,44,38], primary=[198,182,150], accent=[188,96,72],
+                  text=[242,238,230], paper=[242,238,230], ink=[38,34,28], mid=[136,128,112], seal="末"),
+         motif="watchdrum", vols=[("01-卷一_通知","卷一 · 通知"),("02-卷二_盘点","卷二 · 盘点"),
+                                   ("03-卷三_最后","卷三 · 最后"),("04-卷四_对手","卷四 · 对手"),
+                                   ("05-卷五_交账","卷五 · 交账"),("06-卷六_未明","卷六 · 未明")],
+         opening="关厂通知贴出来那天，没人说话。工人们照常换了工装，照常开机——"
+                 "他们要把最后一批做得漂漂亮亮。",
+         preface="结束也是一件要好好做的事。写这本书，是写一群人怎样把最后一批活，"
+                 "做成自己的体面。",
+         preface_title="最后一批，也要对得起手"),
+]
+
+TPL = '''"""《{title}》· 夜行十部书系（单部）· 当代协叙文 · 六卷三十章。
+
+清单口径：只取 CSA 2026-12-04 明示的题名刻度《{source}》与体量刻度（15 万字）。
+按《著书宪法》§3.2，原题只进 source_title 留痕，成品书名《{title}》全网原创零同形；
+人物、情节、场景、语言全部当代原创，不取材、不改编、不影射任何既有作品。
+
+章稿体例：一章一文件（b{seq:02d}cMM.py，各导出 CHAPTER），按文件序自动装配。
+`PLANNED_CHAPTERS` 是硬闸：章稿不齐一律拒绝渲染——半成品不入库。
+一章一诗一图，诗图编号即指纹，一册之内零同图（多母题 × 不同 seed）。
+"""
+
+from __future__ import annotations
+
+from importlib import import_module
+from pathlib import Path
+
+PLANNED_CHAPTERS = 30
+PLANNED_HAN = 150_000
+
+
+def _load_chapters() -> list[dict]:
+    pkg = __package__
+    files = sorted(Path(__file__).resolve().parent.glob("b{seq:02d}c[0-9][0-9].py"))
+    chapters = [import_module(f"{{pkg}}.{{p.stem}}").CHAPTER for p in files]
+    chapters.sort(key=lambda ch: ch["no"])
+    if [ch["no"] for ch in chapters] != list(range(1, len(chapters) + 1)):
+        raise SystemExit("[FAIL] 《{title}》章号不连续（法源链悬空）")
+    if len(chapters) < PLANNED_CHAPTERS:
+        raise SystemExit(
+            f"[FAIL] 《{title}》章稿 {{len(chapters)}}/{{PLANNED_CHAPTERS}} 章，"
+            f"预估体量 {{PLANNED_HAN:,}} 汉字为目标下限；章稿未齐不得渲染（半成品不入库）。"
+        )
+    return chapters
+
+
+BOOK = {{
+    "seq": {seq},
+    "id": "{id}",
+    "source_title": "{source}",
+    "title": "{title}",
+    "series": "夜行十部",
+    "ordinal": {ordinal},
+    "subtitle_en": "{sub_en}",
+    "subtitle_cn": "{sub_cn}",
+    "position": "{pos}",
+    "genre": "{genre}",
+    "edition": "夜行十部书系版 v1.0.0",
+    "scale_ref": "题名刻度约 15 万字 → 六卷三十章",
+    "tagline": "{tagline}",
+    "symbol": "{seal}",
+    "palette": {pal},
+    "motif": "{motif}",
+    "volumes": [
+{vol_lines}
+    ],
+    "front": {{
+        "opening": [
+            {opening!r},
+        ],
+        "preface": [
+            {preface!r},
+        ],
+        "preface_title": {preface_title!r},
+    }},
+    "chapters": [],  # 由 _load_chapters() 装配
+}}
+
+BOOK["chapters"] = _load_chapters()
+'''
+
+for b in BOOKS:
+    pal = "{\n" + "\n".join(f"        {k!r}: {v!r}," for k, v in b["pal"].items()) + "\n    }"
+    vol_lines = "\n".join(f"        ({a!r}, {l!r})," for a, l in b["vols"])
+    txt = TPL.format(
+        title=b["title"], source=b["source"], seq=b["seq"], id=b["id"],
+        ordinal=77 + b["seq"], sub_en=b["sub_en"], sub_cn=b["sub_cn"],
+        pos=b["pos"], genre=b["genre"], tagline=b["tagline"], seal=b["seal"],
+        pal=pal, motif=b["motif"], vol_lines=vol_lines,
+        opening=b["opening"], preface=b["preface"], preface_title=b["preface_title"],
+    )
+    (HERE / f"b{b['seq']:02d}.py").write_text(txt, encoding="utf-8")
+    print(f"写入 b{b['seq']:02d}.py  《{b['title']}》(源《{b['source']}》) 印「{b['seal']}」")

@@ -88,9 +88,12 @@ def front_matter(cfg: SeriesConfig, book: dict, chapters: list[dict]) -> dict[st
         f"| {label} | 第 {first:02d}–{last:02d} 章 |"
         for label, first, last in volume_rows(book, chapters)
     )
+    def _plate_rel(i: int) -> str:
+        return bp.image_rel(f"{cfg.img_prefix}-{book['seq']:02d}-{i:02d}.svg")
+
     ch_rows = "\n".join(
-        f"| {i:02d} | {ch['title']} | {ch['plate']} | [图版 {i:02d}]({bp.IMG_PREFIX_BOOKS}images/{bp.PLATE_DATE}/"
-        f"{cfg.img_prefix}-{book['seq']:02d}-{i:02d}.svg) |"
+        f"| {i:02d} | {ch['title']} | {ch['plate']} | [图版 {i:02d}]({bp.IMG_PREFIX_BOOKS}images/"
+        f"{_plate_rel(i)}) |"
         for i, ch in enumerate(chapters, start=1)
     )
     front = book.get("front", {})
@@ -164,7 +167,8 @@ def front_matter(cfg: SeriesConfig, book: dict, chapters: list[dict]) -> dict[st
 
 def chapter_dict(cfg: SeriesConfig, book: dict, ch: dict, no: int) -> dict:
     folder = book["volumes"][ch.get("vol", 1) - 1][0]
-    img = f"{bp.IMG_PREFIX_BOOKS}images/{bp.PLATE_DATE}/{cfg.img_prefix}-{book['seq']:02d}-{no:02d}.svg"
+    _plate_name = f"{cfg.img_prefix}-{book['seq']:02d}-{no:02d}.svg"
+    img = f"{bp.IMG_PREFIX_BOOKS}images/{bp.image_rel(_plate_name)}"
     poem = "\n".join("> " + line + "  " for line in ch["poem"])
     sections = [
         (
@@ -189,7 +193,7 @@ def chapter_dict(cfg: SeriesConfig, book: dict, ch: dict, no: int) -> dict:
 
 
 def book_meta(cfg: SeriesConfig, book: dict) -> dict:
-    return {
+    meta = {
         "id": book["id"],
         "title": book["title"],
         "subtitle_en": book["subtitle_en"],
@@ -206,6 +210,9 @@ def book_meta(cfg: SeriesConfig, book: dict) -> dict:
         "tagline": book["tagline"],
         "plates_ref": cfg.plates_script,
     }
+    if book.get("series"):
+        meta["series"] = book["series"]
+    return meta
 
 
 def emit(path: Path, text: str, check_only: bool, dirty: list[str]) -> None:

@@ -1,0 +1,85 @@
+{
+  "id": "book20261204_12",
+  "title": "终线未明",
+  "subtitle_en": "The Final Line Undimmed: The Last Good Batch",
+  "subtitle_cn": "关厂之前，把最后一批做好",
+  "position": "产业变迁 · 最后一批 · 体面收场",
+  "genre": "协叙文（CoNarrative）· 道部",
+  "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+  "edition": "夜行十部书系版 v1.0.0",
+  "ordinal": 87,
+  "volumes": [
+    [
+      "01-卷一_通知",
+      "卷一 · 通知"
+    ],
+    [
+      "02-卷二_盘点",
+      "卷二 · 盘点"
+    ],
+    [
+      "03-卷三_最后",
+      "卷三 · 最后"
+    ],
+    [
+      "04-卷四_对手",
+      "卷四 · 对手"
+    ],
+    [
+      "05-卷五_交账",
+      "卷五 · 交账"
+    ],
+    [
+      "06-卷六_未明",
+      "卷六 · 未明"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      22,
+      20,
+      18
+    ],
+    "bg2": [
+      48,
+      44,
+      38
+    ],
+    "primary": [
+      198,
+      182,
+      150
+    ],
+    "accent": [
+      188,
+      96,
+      72
+    ],
+    "text": [
+      242,
+      238,
+      230
+    ],
+    "paper": [
+      242,
+      238,
+      230
+    ],
+    "ink": [
+      38,
+      34,
+      28
+    ],
+    "mid": [
+      136,
+      128,
+      112
+    ],
+    "seal": "末"
+  },
+  "tagline": "终线未明  ·  最后一批  ·  做得干净",
+  "plates_ref": "scripts/series07/plates07.py",
+  "series": "夜行十部"
+}

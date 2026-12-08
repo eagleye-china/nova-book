@@ -1,0 +1,85 @@
+{
+  "id": "book20261204_05",
+  "title": "无声之器",
+  "subtitle_en": "The Silent Instrument: A Measure That Trusts No One",
+  "subtitle_cn": "一把不验证任何人的尺子",
+  "position": "零信任架构 · 独行审计 · 技术伦理",
+  "genre": "协叙文（CoNarrative）· 风部",
+  "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+  "edition": "夜行十部书系版 v1.0.0",
+  "ordinal": 80,
+  "volumes": [
+    [
+      "01-卷一_不认",
+      "卷一 · 不认"
+    ],
+    [
+      "02-卷二_独行",
+      "卷二 · 独行"
+    ],
+    [
+      "03-卷三_暗码",
+      "卷三 · 暗码"
+    ],
+    [
+      "04-卷四_反证",
+      "卷四 · 反证"
+    ],
+    [
+      "05-卷五_交心",
+      "卷五 · 交心"
+    ],
+    [
+      "06-卷六_定尺",
+      "卷六 · 定尺"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      14,
+      22,
+      22
+    ],
+    "bg2": [
+      28,
+      46,
+      44
+    ],
+    "primary": [
+      130,
+      196,
+      170
+    ],
+    "accent": [
+      214,
+      140,
+      80
+    ],
+    "text": [
+      234,
+      240,
+      236
+    ],
+    "paper": [
+      238,
+      242,
+      238
+    ],
+    "ink": [
+      22,
+      38,
+      34
+    ],
+    "mid": [
+      112,
+      132,
+      124
+    ],
+    "seal": "客"
+  },
+  "tagline": "不验证  ·  不轻信  ·  不肯放",
+  "plates_ref": "scripts/series07/plates07.py",
+  "series": "夜行十部"
+}

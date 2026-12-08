@@ -1,0 +1,85 @@
+{
+  "id": "book20261204_07",
+  "title": "临界之外",
+  "subtitle_en": "Beyond the Threshold: When the Optimal Answer Turns",
+  "subtitle_cn": "当最优解开始吃人",
+  "position": "算法伦理 · 效率边界 · 人的余量",
+  "genre": "协叙文（CoNarrative）· 风部",
+  "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+  "edition": "夜行十部书系版 v1.0.0",
+  "ordinal": 82,
+  "volumes": [
+    [
+      "01-卷一_最优",
+      "卷一 · 最优"
+    ],
+    [
+      "02-卷二_越界",
+      "卷二 · 越界"
+    ],
+    [
+      "03-卷三_余量",
+      "卷三 · 余量"
+    ],
+    [
+      "04-卷四_人的账",
+      "卷四 · 人的账"
+    ],
+    [
+      "05-卷五_止损",
+      "卷五 · 止损"
+    ],
+    [
+      "06-卷六_之外",
+      "卷六 · 之外"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      22,
+      18,
+      20
+    ],
+    "bg2": [
+      48,
+      38,
+      40
+    ],
+    "primary": [
+      204,
+      164,
+      140
+    ],
+    "accent": [
+      200,
+      96,
+      74
+    ],
+    "text": [
+      244,
+      236,
+      232
+    ],
+    "paper": [
+      244,
+      238,
+      234
+    ],
+    "ink": [
+      42,
+      32,
+      30
+    ],
+    "mid": [
+      140,
+      124,
+      118
+    ],
+    "seal": "筏"
+  },
+  "tagline": "最优之外  ·  有人  ·  有余量",
+  "plates_ref": "scripts/series07/plates07.py",
+  "series": "夜行十部"
+}

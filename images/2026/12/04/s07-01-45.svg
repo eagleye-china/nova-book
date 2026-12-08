@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="账本复印件摊开，几行字被红笔轻轻划过">
+<title>账本复印件摊开，几行字被红笔轻轻划过</title>
+
+    <defs>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="17" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a">
+          <feFuncA type="linear" slope="0.05"/>
+        </feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+      <radialGradient id="vig" cx=".5" cy=".46" r=".78">
+        <stop offset="0.55" stop-color="rgba(238,240,240,0)"/>
+        <stop offset="1" stop-color="rgba(110,126,134,0.22)"/>
+      </radialGradient>
+      <linearGradient id="accfade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="rgba(210,120,70,0.3)"/>
+        <stop offset="1" stop-color="rgba(210,120,70,0.02)"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="620" fill="rgba(238,240,240,1.0)" filter="url(#grain)"/>
+<rect x="70" y="267" width="86" height="203" rx="4" fill="rgba(110,126,134,0.2)" stroke="rgba(22,32,40,0.45)" stroke-width="1.5"/>
+<rect x="80" y="287" width="66" height="34" fill="rgba(210,120,70,0.55)"/>
+<path d="M84 347 H142" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M84 377 H142" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M84 407 H142" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M84 437 H142" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<rect x="205" y="248" width="86" height="222" rx="4" fill="rgba(110,126,134,0.2)" stroke="rgba(22,32,40,0.45)" stroke-width="1.5"/>
+<rect x="215" y="268" width="66" height="34" fill="rgba(210,120,70,0.55)"/>
+<path d="M219 328 H277" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M219 358 H277" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M219 388 H277" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M219 418 H277" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<rect x="340" y="267" width="86" height="203" rx="4" fill="rgba(110,126,134,0.2)" stroke="rgba(22,32,40,0.45)" stroke-width="1.5"/>
+<rect x="350" y="287" width="66" height="34" fill="rgba(210,120,70,0.55)"/>
+<path d="M354 347 H412" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M354 377 H412" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M354 407 H412" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M354 437 H412" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<rect x="475" y="271" width="86" height="199" rx="4" fill="rgba(110,126,134,0.2)" stroke="rgba(22,32,40,0.45)" stroke-width="1.5"/>
+<rect x="485" y="291" width="66" height="34" fill="rgba(210,120,70,0.55)"/>
+<path d="M489 351 H547" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M489 381 H547" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M489 411 H547" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M489 441 H547" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<rect x="610" y="260" width="86" height="210" rx="4" fill="rgba(110,126,134,0.2)" stroke="rgba(22,32,40,0.45)" stroke-width="1.5"/>
+<rect x="620" y="280" width="66" height="34" fill="rgba(210,120,70,0.55)"/>
+<path d="M624 340 H682" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M624 370 H682" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M624 400 H682" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M624 430 H682" stroke="rgba(110,126,134,0.5)" stroke-width="2"/>
+<path d="M40 470 H740" stroke="rgba(22,32,40,0.6)" stroke-width="2"/>
+<rect width="900" height="620" fill="url(#vig)"/>
+<rect x="786" y="26" width="88" height="568" fill="rgba(238,240,240,0.94)"/>
+<rect x="26" y="510" width="848" height="84" fill="rgba(238,240,240,0.78)"/>
+<path d="M786 26 V594" stroke="rgba(22,32,40,0.16)" stroke-width="1"/>
+<text x="830" y="150" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,32,40,0.72)">账</text><text x="830" y="184" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,32,40,0.72)">本</text><text x="830" y="218" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,32,40,0.72)">摊</text><text x="830" y="252" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,32,40,0.72)">开</text>
+<rect x="26" y="26" width="848" height="568" fill="none" stroke="rgba(22,32,40,0.3)" stroke-width="1"/>
+<text x="58" y="556" font-family="serif" font-size="25" fill="rgba(22,32,40,0.88)">账本复印件摊开，几行字被红笔轻轻划过</text>
+<text x="58" y="586" font-family="serif" font-size="13" fill="rgba(22,32,40,0.55)">图版 45 · 小诺（Nova）AI 出版社</text>
+<g transform="translate(686 502)"><rect x="0" y="0" width="58" height="58" rx="4" fill="rgba(210,120,70,0.92)"/><rect x="5" y="5" width="48" height="48" rx="2" fill="none" stroke="rgba(238,240,240,0.85)" stroke-width="1.4"/><text x="29" y="41" text-anchor="middle" font-family="serif" font-size="31" fill="rgba(238,240,240,0.95)">巡</text></g>
+</svg>

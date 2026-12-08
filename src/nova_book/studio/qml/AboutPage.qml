@@ -54,6 +54,7 @@ Item {
             "  **发行节奏**（版本快照，归 CSA）；这里的「不封版」说的是**组件品质永不宣布完工**。",
             "  版本可发布，组件继续打磨 —— 近几轮回去打磨 `NovaCard` / `NovaCardSection` /",
             "  `NovaField` 就是这个信条的实证：实现层纯内部改动，147 类型公共面零漂移。",
+            "  【现行 12-04 注记】上句 147 为当时时点冻结面；现行已重锚至 **1.18.0 / 175 类型 / 指纹 `86e9e6c9ec4a09c0`**（Quasar 2.36.0 对标 additive 补齐）。原句为沿革史实、逐字保留。",
             "",
             m.versionNote,
             "",
@@ -99,12 +100,14 @@ Item {
             "  浮动 label 缺口；`NovaCardSection` 补 `column.height` 跟随 root 以支持撑满。",
             "  三处均为纯内部实现、不新增公共成员，重跑生成器链后 API 冻结面",
             "  **147 类型零漂移 · 指纹 `9966483dda5a53c4` 不变**。",
+            "  【现行 12-04 注记】当时指纹 `9966483dda5a53c4`；现行冻结面 **1.18.0 / 175 / `86e9e6c9ec4a09c0`**。上句为沿革史实、逐字保留。",
             "- **编书指挥中心**：主要工作，登堂入室、开门见山 → **导航首位且为默认首页**。",
             "  CSA 11-29 拍板回到 **垂直三行三工序**（推翻上一轮「上二下一」，如实登记）：",
             "  **① 编书**：下达编书指令（书名 / 字数 / 著者 / 结构 / 要求描述，只发意图零落盘）；",
             "  **② 校书**（巡架稽核，取「校雠/巡架」之意）：`md_checker.py --all` 巡检 +",
             "  各书**编书进度情况**（账本实况表），结果以 Markdown 呈现；",
             "  **③ 出书**：选书 + 二次确认后 `build_book.py` 合订成书，结果以 Markdown 呈现。",
+            "  【现行 12-04 注记】出书现为**点按钮立即执行、只写本地生成物**（零发布动作），不再二次确认；上句记录 11-29 当时行为。编书指令单的 `NovaDialog` 二次确认下单仍保留。",
             "  三行各带一张独立 `NovaMarkdown` 报表，**结果就近显示**，互不污染；",
             "  每行「左操作面板 + 右报表」，行高显式分配（不依赖 implicitHeight）。",
             "  输入框统一 `standout + rounded`、去 dense、去冗余 shadowText。",
@@ -115,13 +118,15 @@ Item {
             "  ③ 回库组件打磨 `NovaInput`（文字垂直居中 + 字号 14→15）落实",
             "  红字批注「垂直居中，字大些」。三处均为纯内部实现 / 应用侧口径，",
             "  API 冻结面仍是 **147 类型零漂移 · 指纹 `9966483dda5a53c4`**。",
+            "  【现行 12-04 注记】那时点冻结面为 147 / `9966483dda5a53c4`；现行 **1.18.0 / 175 / `86e9e6c9ec4a09c0`**。上句为沿革史实、逐字保留。",
             "  **CSA 16:12 / 16:15 三处打磨**：① 行按钮行并入「封皮首创」",
             "  `NovaCheckbox`（指令单新增封皮要素、`resetForm` 一并复位）；",
             "  ② 行三书改「书名在上、字数/进度条/达标在下」并收窄，",
-            "  腾出横向空间加封皮轮播 `NovaCarousel`（4 张、自动播放、可滑动）。",
-            "  封皮图走 **qrc 内存资源**：`make_covers.py` 从 CSA 原图派生 480×640",
-            "  缩略图进 `resources/images/`，运行时只读 `qrc:/`；原",
-            "  `nova-book/images/` 是 CSA 文件（被卷首 / 合订本引用），**零回改**。",
+            "  腾出横向空间加封皮轮播 `NovaCarousel`（现行全库 79 张、自动播放、可滑动）。",
+            "  封皮图现行走 **项目根 `images/` 全尺寸原图**（1536×2048）以 `file:///` URL 直读，",
+            "  `NovaCarousel` 的 PreserveAspectCrop 自动等比裁剪铺满；旧的 `resources/images/`",
+            "  480×640 qrc 缩略层与 qrc 封面别名已物理删除，qrc 仅余 6 项固定图标 / 头像走内存资源。",
+            "  卷首 / 合订本引用的 `images/` 原图与轮播同源、一份资产，**零回改**。",
             "- 单窗口切换：六个工作区共用一个 StackLayout，不叠窗、不留残影。",
             "",
             "## 工作树史实（近期）",
@@ -135,7 +140,7 @@ Item {
         lines.push("")
         lines.push("```")
         lines.push("python -m nova_book.studio.main              # 启动工作室（src 布局）")
-        lines.push("python -m nova_book.studio.main --verify     # 离屏自检 + 五张截图")
+        lines.push("python -m nova_book.studio.main --verify     # 离屏自检 + 十张截图")
         lines.push("python -m nova_book.studio.main --dump-data  # 打印数据快照")
         lines.push("nova-studio                                  # 安装后的 console script")
         lines.push("```")

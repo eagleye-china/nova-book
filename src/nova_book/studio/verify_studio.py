@@ -308,6 +308,39 @@ os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 os.environ.setdefault("QT_QUICK_CONTROLS_STYLE", "Basic")
 os.environ.setdefault("QT_QPA_FONTDIR", "C:/Windows/Fonts")
 
+
+def _isolate_mingw_path() -> list[str]:
+    """坑位 49（12-04）：离屏自检前剔除宿主注入的 MinGW 运行时目录。
+
+    宿主（WorkBuddy PortableGit / E:\\Qt6\\msys64）会把 ``*/mingw64/bin``
+    注入 PATH，其中 66 个 MinGW DLL（HarfBuzz / Skia / OpenSSL / zlib /
+    libwinpthread 等）与 MSVC 构建的 PySide6 6.12 混用，令 Qt6 QML 引擎在
+    QGuiApplication / engine.load / QEventLoop 阶段随机触发 C++ 堆损坏
+    （EXIT=139 或 0xc0000374，崩溃点不固定）。纯 PySide6 加载简单 QML 不复现，
+    仅本工作室完整 QML 树（含 NovaTable 虚拟化）触发。
+
+    只剔除路径分量以 ``mingw64/bin`` 结尾的条目，其余 PATH 原样保留；
+    返回被剔除的条目（供自检登记，不隐忍）。真机 GUI 入口不调用本函数，
+    零影响。E402/noqa 无需：函数为模块级定义、调用点紧随其后。
+    """
+    sep = os.pathsep
+    kept: list[str] = []
+    dropped: list[str] = []
+    for entry in os.environ.get("PATH", "").split(sep):
+        if not entry:
+            continue
+        normalized = entry.replace("\\", "/").rstrip("/").lower()
+        if normalized.endswith("/mingw64/bin"):
+            dropped.append(entry)
+        else:
+            kept.append(entry)
+    if dropped:
+        os.environ["PATH"] = sep.join(kept)
+    return dropped
+
+
+_MINGW_PATH_DROPPED = _isolate_mingw_path()
+
 STUDIO_DIR = Path(__file__).resolve().parent
 if not __package__:
     sys.path.insert(0, str(STUDIO_DIR))

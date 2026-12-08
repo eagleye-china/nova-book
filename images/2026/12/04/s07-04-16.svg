@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="办公桌上杯子还温着，椅背搭着一件外套">
+<title>办公桌上杯子还温着，椅背搭着一件外套</title>
+
+    <defs>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="17" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a">
+          <feFuncA type="linear" slope="0.05"/>
+        </feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+      <radialGradient id="vig" cx=".5" cy=".46" r=".78">
+        <stop offset="0.55" stop-color="rgba(240,240,244,0)"/>
+        <stop offset="1" stop-color="rgba(122,124,142,0.22)"/>
+      </radialGradient>
+      <linearGradient id="accfade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="rgba(206,104,92,0.3)"/>
+        <stop offset="1" stop-color="rgba(206,104,92,0.02)"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="620" fill="rgba(240,240,244,1.0)" filter="url(#grain)"/>
+<rect x="70" y="216" width="86" height="254" rx="4" fill="rgba(122,124,142,0.2)" stroke="rgba(28,30,44,0.45)" stroke-width="1.5"/>
+<rect x="80" y="236" width="66" height="34" fill="rgba(206,104,92,0.55)"/>
+<path d="M84 296 H142" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M84 326 H142" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M84 356 H142" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M84 386 H142" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<rect x="205" y="215" width="86" height="255" rx="4" fill="rgba(122,124,142,0.2)" stroke="rgba(28,30,44,0.45)" stroke-width="1.5"/>
+<rect x="215" y="235" width="66" height="34" fill="rgba(206,104,92,0.55)"/>
+<path d="M219 295 H277" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M219 325 H277" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M219 355 H277" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M219 385 H277" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<rect x="340" y="290" width="86" height="180" rx="4" fill="rgba(122,124,142,0.2)" stroke="rgba(28,30,44,0.45)" stroke-width="1.5"/>
+<rect x="350" y="310" width="66" height="34" fill="rgba(206,104,92,0.55)"/>
+<path d="M354 370 H412" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M354 400 H412" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M354 430 H412" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M354 460 H412" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<rect x="475" y="229" width="86" height="241" rx="4" fill="rgba(122,124,142,0.2)" stroke="rgba(28,30,44,0.45)" stroke-width="1.5"/>
+<rect x="485" y="249" width="66" height="34" fill="rgba(206,104,92,0.55)"/>
+<path d="M489 309 H547" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M489 339 H547" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M489 369 H547" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M489 399 H547" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<rect x="610" y="244" width="86" height="226" rx="4" fill="rgba(122,124,142,0.2)" stroke="rgba(28,30,44,0.45)" stroke-width="1.5"/>
+<rect x="620" y="264" width="66" height="34" fill="rgba(206,104,92,0.55)"/>
+<path d="M624 324 H682" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M624 354 H682" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M624 384 H682" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M624 414 H682" stroke="rgba(122,124,142,0.5)" stroke-width="2"/>
+<path d="M40 470 H740" stroke="rgba(28,30,44,0.6)" stroke-width="2"/>
+<rect width="900" height="620" fill="url(#vig)"/>
+<rect x="786" y="26" width="88" height="568" fill="rgba(240,240,244,0.94)"/>
+<rect x="26" y="510" width="848" height="84" fill="rgba(240,240,244,0.78)"/>
+<path d="M786 26 V594" stroke="rgba(28,30,44,0.16)" stroke-width="1"/>
+<text x="830" y="150" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(28,30,44,0.72)">杯</text><text x="830" y="184" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(28,30,44,0.72)">子</text><text x="830" y="218" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(28,30,44,0.72)">还</text><text x="830" y="252" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(28,30,44,0.72)">是</text><text x="830" y="286" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(28,30,44,0.72)">温</text><text x="830" y="320" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(28,30,44,0.72)">的</text>
+<rect x="26" y="26" width="848" height="568" fill="none" stroke="rgba(28,30,44,0.3)" stroke-width="1"/>
+<text x="58" y="556" font-family="serif" font-size="25" fill="rgba(28,30,44,0.88)">办公桌上杯子还温着，椅背搭着一件外套</text>
+<text x="58" y="586" font-family="serif" font-size="13" fill="rgba(28,30,44,0.55)">图版 16 · 小诺（Nova）AI 出版社</text>
+<g transform="translate(686 502)"><rect x="0" y="0" width="58" height="58" rx="4" fill="rgba(206,104,92,0.92)"/><rect x="5" y="5" width="48" height="48" rx="2" fill="none" stroke="rgba(240,240,244,0.85)" stroke-width="1.4"/><text x="29" y="41" text-anchor="middle" font-family="serif" font-size="31" fill="rgba(240,240,244,0.95)">箱</text></g>
+</svg>

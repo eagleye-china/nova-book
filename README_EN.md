@@ -90,6 +90,18 @@ This repository is the open bookstack and publishing pipeline of **Nova AI Press
 | book20261202_64 | *A Thousand Lights* | Drone rescue · Novel · Nuozhang Ten, book 8 | 50,058 / 50,000 | Sealed |
 | book20261202_65 | *A Thread Across a Thousand Li* | Trace-seeking · Novel · Nuozhang Ten, book 9 | 75,059 / 75,000 | Sealed |
 | book20261202_66 | *The Silver Needle* | Night-duty care · Novel · Nuozhang Ten, book 10 | 45,062 / 45,000 | Sealed |
+| book20261204_01 | *The Decimal Machine* | Computing · numeral systems · modern engineering narrative | 23,549 / 20,000 | Sealed |
+| book20261204_02 | *The Unsilent Bridge* | Desktop engineering · bridging contracts · signals-slots-properties · enterprise delivery | 30,166 / 20,000 | Sealed |
+| book20261204_03 | *Where No Code Speaks* | Cybersecurity · white-hat watch · tech ethics | 156,318 / 150,000 | Sealed |
+| book20261204_04 | *Island of Unbelief* | Cyber defense · blackout · rebuilding trust | 170,360 / 150,000 | Sealed |
+| book20261204_05 | *The Silent Instrument* | Zero trust · lone audit · tech ethics | 163,191 / 150,000 | Sealed |
+| book20261204_06 | *Black Box Monologue* | Algorithm explainability · data undercurrent · accountability | 154,426 / 150,000 | Sealed |
+| book20261204_07 | *Beyond the Threshold* | Algorithm ethics · efficiency limits · human margin | 157,433 / 150,000 | Sealed |
+| book20261204_08 | *The Silent First Machine* | Smart manufacturing · line tuning · unsung hands | 160,169 / 150,000 | Sealed |
+| book20261204_09 | *Above the Standard* | Standards engineering · quality measure · judgment | 233,375 / 150,000 | Sealed |
+| book20261204_10 | *The Furnace Never Sleeps* | Manufacturing heritage · craft · two generations | 156,597 / 150,000 | Sealed |
+| book20261204_11 | *The Last Line Is Silent* | City watch · night shift · ordinary duty | 155,997 / 150,000 | Sealed |
+| book20261204_12 | *The Final Line Undimmed* | Industrial change · the last batch · a decent finish | 170,258 / 150,000 | Sealed |
 <!-- CATALOG:END -->
 
 ## Positioning

@@ -694,6 +694,114 @@
       "subject_en": "Night-duty care · Novel · Nuozhang Ten, book 10",
       "status": "sealed",
       "entry": "2026/12/02/book20261202_66/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261204_01",
+      "title_zh": "十进制计算机",
+      "title_en": "The Decimal Machine",
+      "subject_zh": "计算技术 · 数制史 · 当代工程叙事",
+      "subject_en": "Computing · numeral systems · modern engineering narrative",
+      "status": "sealed",
+      "entry": "2026/12/04/book20261204_01/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261204_02",
+      "title_zh": "不默之桥",
+      "title_en": "The Unsilent Bridge",
+      "subject_zh": "桌面工程化 · 桥接契约 · 信号—槽—属性 · 企业级交付",
+      "subject_en": "Desktop engineering · bridging contracts · signals-slots-properties · enterprise delivery",
+      "status": "sealed",
+      "entry": "2026/12/04/book20261204_02/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261204_03",
+      "title_zh": "暗码无光",
+      "title_en": "Where No Code Speaks",
+      "subject_zh": "网络安全 · 白帽巡守 · 当代技术伦理",
+      "subject_en": "Cybersecurity · white-hat watch · tech ethics",
+      "status": "sealed",
+      "entry": "2026/12/04/book20261204_03/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261204_04",
+      "title_zh": "孤岛不信",
+      "title_en": "Island of Unbelief",
+      "subject_zh": "网络攻防 · 断网危机 · 信任重构",
+      "subject_en": "Cyber defense · blackout · rebuilding trust",
+      "status": "sealed",
+      "entry": "2026/12/04/book20261204_04/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261204_05",
+      "title_zh": "无声之器",
+      "title_en": "The Silent Instrument",
+      "subject_zh": "零信任架构 · 独行审计 · 技术伦理",
+      "subject_en": "Zero trust · lone audit · tech ethics",
+      "status": "sealed",
+      "entry": "2026/12/04/book20261204_05/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261204_06",
+      "title_zh": "黑箱独白",
+      "title_en": "Black Box Monologue",
+      "subject_zh": "算法可解释性 · 数据暗流 · 责任追问",
+      "subject_en": "Algorithm explainability · data undercurrent · accountability",
+      "status": "sealed",
+      "entry": "2026/12/04/book20261204_06/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261204_07",
+      "title_zh": "临界之外",
+      "title_en": "Beyond the Threshold",
+      "subject_zh": "算法伦理 · 效率边界 · 人的余量",
+      "subject_en": "Algorithm ethics · efficiency limits · human margin",
+      "status": "sealed",
+      "entry": "2026/12/04/book20261204_07/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261204_08",
+      "title_zh": "初器无声",
+      "title_en": "The Silent First Machine",
+      "subject_zh": "智能制造 · 产线调试 · 无名者的力气",
+      "subject_en": "Smart manufacturing · line tuning · unsung hands",
+      "status": "sealed",
+      "entry": "2026/12/04/book20261204_08/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261204_09",
+      "title_zh": "尺上有度",
+      "title_en": "Above the Standard",
+      "subject_zh": "标准工程 · 质量刻度 · 经验的分寸",
+      "subject_en": "Standards engineering · quality measure · judgment",
+      "status": "sealed",
+      "entry": "2026/12/04/book20261204_09/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261204_10",
+      "title_zh": "炉火不熄",
+      "title_en": "The Furnace Never Sleeps",
+      "subject_zh": "智造传承 · 匠人经验 · 两代人",
+      "subject_en": "Manufacturing heritage · craft · two generations",
+      "status": "sealed",
+      "entry": "2026/12/04/book20261204_10/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261204_11",
+      "title_zh": "末线无声",
+      "title_en": "The Last Line Is Silent",
+      "subject_zh": "城市守护 · 夜班岗位 · 平常人的担当",
+      "subject_en": "City watch · night shift · ordinary duty",
+      "status": "sealed",
+      "entry": "2026/12/04/book20261204_11/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261204_12",
+      "title_zh": "终线未明",
+      "title_en": "The Final Line Undimmed",
+      "subject_zh": "产业变迁 · 最后一批 · 体面收场",
+      "subject_en": "Industrial change · the last batch · a decent finish",
+      "status": "sealed",
+      "entry": "2026/12/04/book20261204_12/00-卷首/卷首语.md"
     }
   ]
 }

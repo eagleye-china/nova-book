@@ -1,0 +1,85 @@
+{
+  "id": "book20261204_08",
+  "title": "初器无声",
+  "subtitle_en": "The Silent First Machine: Those Without Names on Line Zero",
+  "subtitle_cn": "第一条产线上，没有名字的人",
+  "position": "智能制造 · 产线调试 · 无名者的力气",
+  "genre": "协叙文（CoNarrative）· 道部",
+  "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+  "edition": "夜行十部书系版 v1.0.0",
+  "ordinal": 83,
+  "volumes": [
+    [
+      "01-卷一_试机",
+      "卷一 · 试机"
+    ],
+    [
+      "02-卷二_磨合",
+      "卷二 · 磨合"
+    ],
+    [
+      "03-卷三_瑕疵",
+      "卷三 · 瑕疵"
+    ],
+    [
+      "04-卷四_守线",
+      "卷四 · 守线"
+    ],
+    [
+      "05-卷五_换人",
+      "卷五 · 换人"
+    ],
+    [
+      "06-卷六_成器",
+      "卷六 · 成器"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      20,
+      20,
+      16
+    ],
+    "bg2": [
+      44,
+      44,
+      32
+    ],
+    "primary": [
+      196,
+      176,
+      110
+    ],
+    "accent": [
+      196,
+      110,
+      60
+    ],
+    "text": [
+      240,
+      238,
+      228
+    ],
+    "paper": [
+      240,
+      238,
+      226
+    ],
+    "ink": [
+      38,
+      38,
+      28
+    ],
+    "mid": [
+      132,
+      130,
+      108
+    ],
+    "seal": "枢"
+  },
+  "tagline": "第一条线  ·  无声  ·  托底的人",
+  "plates_ref": "scripts/series07/plates07.py",
+  "series": "夜行十部"
+}

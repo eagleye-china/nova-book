@@ -5,7 +5,7 @@
 <!-- AUTOGEN:HEADLINE:BEGIN -->
 > **小诺（Nova）AI 出版社**（Nova AI Press）· 人机共创 · 开源认知底座
 >
-> 企业级电子书库 **七十七部** · 实测 **2,454,166 汉字** · **77 部全部封版**
+> 企业级电子书库 **八十九部** · 实测 **4,186,005 汉字** · **89 部全部封版**
 <!-- AUTOGEN:HEADLINE:END -->
 
 ## 社名与署名
@@ -33,9 +33,9 @@
 <!-- AUTOGEN:ACCOUNT:BEGIN -->
 | 项 | 现值 | 唯一事实源 |
 | --- | --- | --- |
-| 书目 | 77 部 | `books/catalog.json` |
-| 实测汉字 | 2,454,166 | `reports/wordcount.json` 逐部 `source_total` 合计 |
-| 已封版 | 77 部（全部） | `catalog.json` → `status=sealed` |
+| 书目 | 89 部 | `books/catalog.json` |
+| 实测汉字 | 4,186,005 | `reports/wordcount.json` 逐部 `source_total` 合计 |
+| 已封版 | 89 部（全部） | `catalog.json` → `status=sealed` |
 | 著述中 | 0 部 | — |
 | 字数口径 | `[一-龥]` 命中数，不含标点、英文、数字与代码 | `scripts/wordcount.py` |
 <!-- AUTOGEN:ACCOUNT:END -->
@@ -50,9 +50,9 @@
 ## 书脊套系
 
 <!-- AUTOGEN:SHELF:BEGIN -->
-![无双书系 · 七十七部书脊合排（厚度按实测汉字数映射）](../press/Nova-书脊套系-合排.png)
+![无双书系 · 八十九部书脊合排（厚度按实测汉字数映射）](../press/Nova-书脊套系-合排.png)
 
-77 条书脊厚度按各册实测汉字数映射（平方根压缩），一册一厚度：第 02 部《大国铝基》最厚，第 37 部《一身功夫》最薄；77 部全部封版。77 张独立矢量书脊与可离线打开的封面见[品牌资产包 · 在线封面](../press/Nova-AI出版社-封面-v2.0.0.html)。
+89 条书脊厚度按各册实测汉字数映射（平方根压缩），一册一厚度：第 02 部《大国铝基》最厚，第 37 部《一身功夫》最薄；89 部全部封版。89 张独立矢量书脊与可离线打开的封面见[品牌资产包 · 在线封面](../press/Nova-AI出版社-封面-v2.0.0.html)。
 <!-- AUTOGEN:SHELF:END -->
 
 ## 发布边界

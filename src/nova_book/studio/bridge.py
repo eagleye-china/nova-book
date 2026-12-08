@@ -220,21 +220,21 @@ TOOLS = [
         "id": "wordcheck",
         "name": "字数账实机检",
         "icon": "count",
-        "desc": "七书汉字数实测 + 账本一致性（--check），唯一事实源，零虚报。",
+        "desc": "全库书目汉字数实测 + 账本一致性（--check），唯一事实源，零虚报。",
         "cmd": "wordcount.py --check",
     },
     {
         "id": "target",
         "name": "达标门禁",
         "icon": "target",
-        "desc": "七书目标字数硬门禁（--target all），未达标 exit 1。",
+        "desc": "全库书目目标字数硬门禁（--target all），未达标 exit 1。",
         "cmd": "wordcount.py --target all",
     },
     {
         "id": "mdscan",
         "name": "空壳扫描",
         "icon": "scan",
-        "desc": "全库 Markdown 质量扫描（md_checker.py --all），零空壳/零断链。",
+        "desc": "全库 Markdown 质量扫描（md_checker.py --all），空壳数如实显示。",
         "cmd": "md_checker.py --all",
     },
     {
@@ -270,8 +270,8 @@ TOOL_DOCS = {
     "mdscan": (
         "## 空壳扫描\n\n"
         "`md_checker.py --all` 扫描全库 Markdown：空壳文件、标题层级、表格合法性。\n\n"
-        "- 通过：零空壳、EXIT=0\n"
-        "- 覆盖范围：七本书 + articles/ + docs/\n"
+        "- 通过：EXIT=0 表示扫描正常完成；空壳数如实显示，PASS 不等于零空壳\n"
+        "- 覆盖范围：全库书目 + articles/ + docs/\n"
     ),
     "anthology": (
         "## 合订本幂等\n\n"
@@ -310,7 +310,7 @@ COMMAND_GATES = {
         "script": SCRIPTS_DIR / "md_checker.py",
         "args": ["--all"],
         "readonly": True,
-        "doc": "扫描全库 Markdown（七书 + articles/ + docs/）：空壳文件、标题层级、表格合法性；只读，EXIT=0 通过。",
+        "doc": "扫描全库 Markdown（全库书目 + articles/ + docs/）：空壳文件、标题层级、表格合法性；只读，EXIT=0 表示扫描正常完成，空壳数如实显示（存量已登记，PASS 不等于零空壳）。",
     },
     "buildbook": {
         "name": "合订本构建",

@@ -1,0 +1,84 @@
+{
+  "id": "book20261204_01",
+  "title": "十进制计算机",
+  "subtitle_en": "The Decimal Machine: Rods, Gears, and the Art of Counting by Ten",
+  "subtitle_cn": "十进之器：算筹、齿轮与进位",
+  "position": "计算技术 · 数制史 · 当代工程叙事",
+  "genre": "协叙文（CoNarrative）· 道部",
+  "scale_ref": "题名刻度约 2 万字 → 六卷十二章",
+  "edition": "数之器书系版 v1.0.0",
+  "ordinal": 78,
+  "volumes": [
+    [
+      "01-卷一_筹",
+      "卷一 · 筹"
+    ],
+    [
+      "02-卷二_齿",
+      "卷二 · 齿"
+    ],
+    [
+      "03-卷三_位",
+      "卷三 · 位"
+    ],
+    [
+      "04-卷四_进",
+      "卷四 · 进"
+    ],
+    [
+      "05-卷五_器",
+      "卷五 · 器"
+    ],
+    [
+      "06-卷六_归",
+      "卷六 · 归"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      16,
+      24,
+      22
+    ],
+    "bg2": [
+      34,
+      48,
+      42
+    ],
+    "primary": [
+      206,
+      168,
+      96
+    ],
+    "accent": [
+      178,
+      96,
+      52
+    ],
+    "text": [
+      238,
+      232,
+      214
+    ],
+    "paper": [
+      240,
+      234,
+      216
+    ],
+    "ink": [
+      30,
+      40,
+      36
+    ],
+    "mid": [
+      126,
+      138,
+      118
+    ],
+    "seal": "十"
+  },
+  "tagline": "数位有界  ·  进位有声  ·  十而复始",
+  "plates_ref": "scripts/series06/plates06.py"
+}

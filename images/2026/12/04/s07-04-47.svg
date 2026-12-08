@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="打印机吐出一张新回执，末行不是四个字">
+<title>打印机吐出一张新回执，末行不是四个字</title>
+
+    <defs>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="17" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a">
+          <feFuncA type="linear" slope="0.05"/>
+        </feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+      <radialGradient id="vig" cx=".5" cy=".46" r=".78">
+        <stop offset="0.55" stop-color="rgba(240,240,244,0)"/>
+        <stop offset="1" stop-color="rgba(122,124,142,0.22)"/>
+      </radialGradient>
+      <linearGradient id="accfade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="rgba(206,104,92,0.3)"/>
+        <stop offset="1" stop-color="rgba(206,104,92,0.02)"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="620" fill="rgba(240,240,244,1.0)" filter="url(#grain)"/>
+<rect x="40" y="70" width="690" height="400" rx="8" fill="rgba(122,124,142,0.14)" stroke="rgba(28,30,44,0.55)" stroke-width="2"/>
+<path d="M40 108 H730" stroke="rgba(28,30,44,0.5)" stroke-width="1.4"/>
+<circle cx="62" cy="89" r="5" fill="rgba(206,104,92,0.6)"/>
+<circle cx="82" cy="89" r="5" fill="rgba(206,104,92,0.6)"/>
+<circle cx="102" cy="89" r="5" fill="rgba(206,104,92,0.6)"/>
+<rect x="62" y="140" width="65" height="7" rx="2" fill="rgba(206,104,92,0.42)"/>
+<rect x="62" y="178" width="26" height="7" rx="2" fill="rgba(206,104,92,0.42)"/>
+<rect x="102" y="178" width="109" height="7" rx="2" fill="rgba(122,124,142,0.45999999999999996)"/>
+<rect x="62" y="216" width="34" height="7" rx="2" fill="rgba(206,104,92,0.42)"/>
+<rect x="110" y="216" width="53" height="7" rx="2" fill="rgba(122,124,142,0.45999999999999996)"/>
+<rect x="177" y="216" width="50" height="7" rx="2" fill="rgba(122,124,142,0.5)"/>
+<rect x="62" y="254" width="29" height="7" rx="2" fill="rgba(206,104,92,0.42)"/>
+<rect x="105" y="254" width="106" height="7" rx="2" fill="rgba(122,124,142,0.45999999999999996)"/>
+<rect x="225" y="254" width="33" height="7" rx="2" fill="rgba(122,124,142,0.5)"/>
+<rect x="272" y="254" width="76" height="7" rx="2" fill="rgba(122,124,142,0.42)"/>
+<rect x="62" y="292" width="78" height="7" rx="2" fill="rgba(206,104,92,0.42)"/>
+<rect x="154" y="292" width="32" height="7" rx="2" fill="rgba(122,124,142,0.45999999999999996)"/>
+<rect x="200" y="292" width="51" height="7" rx="2" fill="rgba(122,124,142,0.5)"/>
+<rect x="265" y="292" width="108" height="7" rx="2" fill="rgba(122,124,142,0.42)"/>
+<rect x="387" y="292" width="69" height="7" rx="2" fill="rgba(122,124,142,0.45999999999999996)"/>
+<rect x="62" y="330" width="50" height="7" rx="2" fill="rgba(206,104,92,0.42)"/>
+<rect x="62" y="368" width="41" height="7" rx="2" fill="rgba(206,104,92,0.42)"/>
+<rect x="117" y="368" width="118" height="7" rx="2" fill="rgba(122,124,142,0.45999999999999996)"/>
+<rect x="62" y="406" width="107" height="7" rx="2" fill="rgba(206,104,92,0.42)"/>
+<rect x="183" y="406" width="117" height="7" rx="2" fill="rgba(122,124,142,0.45999999999999996)"/>
+<rect x="314" y="406" width="52" height="7" rx="2" fill="rgba(122,124,142,0.5)"/>
+<rect x="62" y="444" width="48" height="7" rx="2" fill="rgba(206,104,92,0.42)"/>
+<rect x="124" y="444" width="120" height="7" rx="2" fill="rgba(122,124,142,0.45999999999999996)"/>
+<rect x="258" y="444" width="75" height="7" rx="2" fill="rgba(122,124,142,0.5)"/>
+<rect x="347" y="444" width="31" height="7" rx="2" fill="rgba(122,124,142,0.42)"/>
+<rect width="900" height="620" fill="url(#vig)"/>
+<rect x="786" y="26" width="88" height="568" fill="rgba(240,240,244,0.94)"/>
+<rect x="26" y="510" width="848" height="84" fill="rgba(240,240,244,0.78)"/>
+<path d="M786 26 V594" stroke="rgba(28,30,44,0.16)" stroke-width="1"/>
+<text x="830" y="150" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(28,30,44,0.72)">同</text><text x="830" y="184" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(28,30,44,0.72)">一</text><text x="830" y="218" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(28,30,44,0.72)">台</text><text x="830" y="252" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(28,30,44,0.72)">打</text><text x="830" y="286" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(28,30,44,0.72)">印</text><text x="830" y="320" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(28,30,44,0.72)">机</text>
+<rect x="26" y="26" width="848" height="568" fill="none" stroke="rgba(28,30,44,0.3)" stroke-width="1"/>
+<text x="58" y="556" font-family="serif" font-size="25" fill="rgba(28,30,44,0.88)">打印机吐出一张新回执，末行不是四个字</text>
+<text x="58" y="586" font-family="serif" font-size="13" fill="rgba(28,30,44,0.55)">图版 47 · 小诺（Nova）AI 出版社</text>
+<g transform="translate(686 502)"><rect x="0" y="0" width="58" height="58" rx="4" fill="rgba(206,104,92,0.92)"/><rect x="5" y="5" width="48" height="48" rx="2" fill="none" stroke="rgba(240,240,244,0.85)" stroke-width="1.4"/><text x="29" y="41" text-anchor="middle" font-family="serif" font-size="31" fill="rgba(240,240,244,0.95)">箱</text></g>
+</svg>

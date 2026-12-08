@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="账页上的十进位数列，一笔一笔往下记">
+<title>账页上的十进位数列，一笔一笔往下记</title>
+
+    <defs>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="17" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a">
+          <feFuncA type="linear" slope="0.05"/>
+        </feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+      <radialGradient id="vig" cx=".5" cy=".46" r=".78">
+        <stop offset="0.55" stop-color="rgba(240,234,216,0)"/>
+        <stop offset="1" stop-color="rgba(126,138,118,0.22)"/>
+      </radialGradient>
+      <linearGradient id="accfade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="rgba(178,96,52,0.3)"/>
+        <stop offset="1" stop-color="rgba(178,96,52,0.02)"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="620" fill="rgba(240,234,216,1.0)" filter="url(#grain)"/>
+<rect x="60" y="60" width="640" height="420" rx="4" fill="rgba(126,138,118,0.12)" stroke="rgba(30,40,36,0.5)" stroke-width="1.6"/>
+<path d="M90 100 H670" stroke="rgba(30,40,36,0.24)" stroke-width="1"/>
+<text x="120" y="92" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">7</text>
+<text x="260" y="92" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">6</text>
+<text x="400" y="92" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">7</text>
+<text x="540" y="92" font-family="serif" font-size="24" fill="rgba(178,96,52,0.7)">4</text>
+<path d="M90 142 H670" stroke="rgba(30,40,36,0.24)" stroke-width="1"/>
+<text x="120" y="134" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">1</text>
+<text x="260" y="134" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">0</text>
+<text x="400" y="134" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">5</text>
+<text x="540" y="134" font-family="serif" font-size="24" fill="rgba(178,96,52,0.7)">4</text>
+<path d="M90 184 H670" stroke="rgba(30,40,36,0.24)" stroke-width="1"/>
+<text x="120" y="176" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">1</text>
+<text x="260" y="176" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">6</text>
+<text x="400" y="176" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">9</text>
+<text x="540" y="176" font-family="serif" font-size="24" fill="rgba(178,96,52,0.7)">0</text>
+<path d="M90 226 H670" stroke="rgba(30,40,36,0.24)" stroke-width="1"/>
+<text x="120" y="218" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">1</text>
+<text x="260" y="218" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">6</text>
+<text x="400" y="218" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">7</text>
+<text x="540" y="218" font-family="serif" font-size="24" fill="rgba(178,96,52,0.7)">6</text>
+<path d="M90 268 H670" stroke="rgba(30,40,36,0.24)" stroke-width="1"/>
+<text x="120" y="260" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">5</text>
+<text x="260" y="260" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">4</text>
+<text x="400" y="260" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">7</text>
+<text x="540" y="260" font-family="serif" font-size="24" fill="rgba(178,96,52,0.7)">0</text>
+<path d="M90 310 H670" stroke="rgba(30,40,36,0.24)" stroke-width="1"/>
+<text x="120" y="302" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">5</text>
+<text x="260" y="302" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">2</text>
+<text x="400" y="302" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">9</text>
+<text x="540" y="302" font-family="serif" font-size="24" fill="rgba(178,96,52,0.7)">8</text>
+<path d="M90 352 H670" stroke="rgba(30,40,36,0.24)" stroke-width="1"/>
+<text x="120" y="344" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">1</text>
+<text x="260" y="344" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">4</text>
+<text x="400" y="344" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">9</text>
+<text x="540" y="344" font-family="serif" font-size="24" fill="rgba(178,96,52,0.7)">8</text>
+<path d="M90 394 H670" stroke="rgba(30,40,36,0.24)" stroke-width="1"/>
+<text x="120" y="386" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">3</text>
+<text x="260" y="386" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">2</text>
+<text x="400" y="386" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">9</text>
+<text x="540" y="386" font-family="serif" font-size="24" fill="rgba(178,96,52,0.7)">2</text>
+<path d="M90 436 H670" stroke="rgba(30,40,36,0.24)" stroke-width="1"/>
+<text x="120" y="428" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">7</text>
+<text x="260" y="428" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">6</text>
+<text x="400" y="428" font-family="serif" font-size="24" fill="rgba(30,40,36,0.62)">7</text>
+<text x="540" y="428" font-family="serif" font-size="24" fill="rgba(178,96,52,0.7)">2</text>
+<path d="M660 80 V460" stroke="rgba(178,96,52,0.45)" stroke-width="1.4"/>
+<rect width="900" height="620" fill="url(#vig)"/>
+<rect x="786" y="26" width="88" height="568" fill="rgba(240,234,216,0.94)"/>
+<rect x="26" y="510" width="848" height="84" fill="rgba(240,234,216,0.78)"/>
+<path d="M786 26 V594" stroke="rgba(30,40,36,0.16)" stroke-width="1"/>
+<text x="830" y="150" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(30,40,36,0.72)">同</text><text x="830" y="184" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(30,40,36,0.72)">样</text><text x="830" y="218" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(30,40,36,0.72)">是</text><text x="830" y="252" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(30,40,36,0.72)">数</text>
+<rect x="26" y="26" width="848" height="568" fill="none" stroke="rgba(30,40,36,0.3)" stroke-width="1"/>
+<text x="58" y="556" font-family="serif" font-size="25" fill="rgba(30,40,36,0.88)">账页上的十进位数列，一笔一笔往下记</text>
+<text x="58" y="586" font-family="serif" font-size="13" fill="rgba(30,40,36,0.55)">图版 06 · 小诺（Nova）AI 出版社</text>
+<g transform="translate(686 502)"><rect x="0" y="0" width="58" height="58" rx="4" fill="rgba(178,96,52,0.92)"/><rect x="5" y="5" width="48" height="48" rx="2" fill="none" stroke="rgba(240,234,216,0.85)" stroke-width="1.4"/><text x="29" y="41" text-anchor="middle" font-family="serif" font-size="31" fill="rgba(240,234,216,0.95)">十</text></g>
+</svg>

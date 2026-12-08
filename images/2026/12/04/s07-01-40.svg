@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="门内一只手扶着门框，指尖还在轻轻动">
+<title>门内一只手扶着门框，指尖还在轻轻动</title>
+
+    <defs>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="17" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a">
+          <feFuncA type="linear" slope="0.05"/>
+        </feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+      <radialGradient id="vig" cx=".5" cy=".46" r=".78">
+        <stop offset="0.55" stop-color="rgba(238,240,240,0)"/>
+        <stop offset="1" stop-color="rgba(110,126,134,0.22)"/>
+      </radialGradient>
+      <linearGradient id="accfade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="rgba(210,120,70,0.3)"/>
+        <stop offset="1" stop-color="rgba(210,120,70,0.02)"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="620" fill="rgba(238,240,240,1.0)" filter="url(#grain)"/>
+<path d="M90 112 L235 117" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M90 112 L90 227" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M235 117 L380 100" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M235 117 L235 236" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M380 100 L525 113" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M380 100 L380 231" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M525 113 L670 100" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M525 113 L525 224" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M670 100 L90 227" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M670 100 L670 212" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M90 227 L235 236" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M90 227 L90 353" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M235 236 L380 231" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M235 236 L235 361" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M380 231 L525 224" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M380 231 L380 338" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M525 224 L670 212" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M525 224 L525 340" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M670 212 L90 353" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M670 212 L670 361" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M90 353 L235 361" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M90 353 L90 479" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M235 361 L380 338" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M235 361 L235 471" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M380 338 L525 340" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M380 338 L380 470" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M525 340 L670 361" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M525 340 L525 463" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M670 361 L90 479" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M670 361 L670 460" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M90 479 L235 471" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M235 471 L380 470" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M380 470 L525 463" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<path d="M525 463 L670 460" stroke="rgba(110,126,134,0.28)" stroke-width="1"/>
+<circle cx="90" cy="112" r="9" fill="rgba(210,120,70,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="235" cy="117" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="380" cy="100" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="525" cy="113" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="670" cy="100" r="9" fill="rgba(210,120,70,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="90" cy="227" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="235" cy="236" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="380" cy="231" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="525" cy="224" r="9" fill="rgba(210,120,70,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="670" cy="212" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="90" cy="353" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="235" cy="361" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="380" cy="338" r="9" fill="rgba(210,120,70,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="525" cy="340" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="670" cy="361" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="90" cy="479" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="235" cy="471" r="9" fill="rgba(210,120,70,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="380" cy="470" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="525" cy="463" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<circle cx="670" cy="460" r="5" fill="rgba(110,126,134,0.66)" stroke="rgba(22,32,40,0.5)" stroke-width="1"/>
+<rect width="900" height="620" fill="url(#vig)"/>
+<rect x="786" y="26" width="88" height="568" fill="rgba(238,240,240,0.94)"/>
+<rect x="26" y="510" width="848" height="84" fill="rgba(238,240,240,0.78)"/>
+<path d="M786 26 V594" stroke="rgba(22,32,40,0.16)" stroke-width="1"/>
+<text x="830" y="150" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,32,40,0.72)">他</text><text x="830" y="184" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,32,40,0.72)">扶</text><text x="830" y="218" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,32,40,0.72)">着</text><text x="830" y="252" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,32,40,0.72)">门</text><text x="830" y="286" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(22,32,40,0.72)">框</text>
+<rect x="26" y="26" width="848" height="568" fill="none" stroke="rgba(22,32,40,0.3)" stroke-width="1"/>
+<text x="58" y="556" font-family="serif" font-size="25" fill="rgba(22,32,40,0.88)">门内一只手扶着门框，指尖还在轻轻动</text>
+<text x="58" y="586" font-family="serif" font-size="13" fill="rgba(22,32,40,0.55)">图版 40 · 小诺（Nova）AI 出版社</text>
+<g transform="translate(686 502)"><rect x="0" y="0" width="58" height="58" rx="4" fill="rgba(210,120,70,0.92)"/><rect x="5" y="5" width="48" height="48" rx="2" fill="none" stroke="rgba(238,240,240,0.85)" stroke-width="1.4"/><text x="29" y="41" text-anchor="middle" font-family="serif" font-size="31" fill="rgba(238,240,240,0.95)">巡</text></g>
+</svg>

@@ -1,0 +1,85 @@
+{
+  "id": "book20261204_06",
+  "title": "黑箱独白",
+  "subtitle_en": "Black Box Monologue: When the Algorithm Will Not Explain",
+  "subtitle_cn": "算法不说理由，人替它说",
+  "position": "算法可解释性 · 数据暗流 · 责任追问",
+  "genre": "协叙文（CoNarrative）· 风部",
+  "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+  "edition": "夜行十部书系版 v1.0.0",
+  "ordinal": 81,
+  "volumes": [
+    [
+      "01-卷一_结果",
+      "卷一 · 结果"
+    ],
+    [
+      "02-卷二_不问",
+      "卷二 · 不问"
+    ],
+    [
+      "03-卷三_暗账",
+      "卷三 · 暗账"
+    ],
+    [
+      "04-卷四_追问",
+      "卷四 · 追问"
+    ],
+    [
+      "05-卷五_开口",
+      "卷五 · 开口"
+    ],
+    [
+      "06-卷六_认账",
+      "卷六 · 认账"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      16,
+      18,
+      26
+    ],
+    "bg2": [
+      34,
+      38,
+      54
+    ],
+    "primary": [
+      150,
+      160,
+      206
+    ],
+    "accent": [
+      206,
+      104,
+      92
+    ],
+    "text": [
+      236,
+      236,
+      244
+    ],
+    "paper": [
+      240,
+      240,
+      244
+    ],
+    "ink": [
+      28,
+      30,
+      44
+    ],
+    "mid": [
+      122,
+      124,
+      142
+    ],
+    "seal": "箱"
+  },
+  "tagline": "黑箱无口  ·  人有追问  ·  账要有人认",
+  "plates_ref": "scripts/series07/plates07.py",
+  "series": "夜行十部"
+}

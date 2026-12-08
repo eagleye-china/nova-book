@@ -1,0 +1,85 @@
+{
+  "id": "book20261204_09",
+  "title": "尺上有度",
+  "subtitle_en": "Above the Standard: The Extra Measure Beyond the Rule",
+  "subtitle_cn": "比标准多出来的那一点",
+  "position": "标准工程 · 质量刻度 · 经验的分寸",
+  "genre": "协叙文（CoNarrative）· 道部",
+  "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+  "edition": "夜行十部书系版 v1.0.0",
+  "ordinal": 84,
+  "volumes": [
+    [
+      "01-卷一_达标",
+      "卷一 · 达标"
+    ],
+    [
+      "02-卷二_多一分",
+      "卷二 · 多一分"
+    ],
+    [
+      "03-卷三_边界",
+      "卷三 · 边界"
+    ],
+    [
+      "04-卷四_争执",
+      "卷四 · 争执"
+    ],
+    [
+      "05-卷五_定度",
+      "卷五 · 定度"
+    ],
+    [
+      "06-卷六_之上",
+      "卷六 · 之上"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      16,
+      22,
+      24
+    ],
+    "bg2": [
+      36,
+      48,
+      48
+    ],
+    "primary": [
+      124,
+      190,
+      172
+    ],
+    "accent": [
+      206,
+      150,
+      72
+    ],
+    "text": [
+      234,
+      240,
+      236
+    ],
+    "paper": [
+      238,
+      242,
+      238
+    ],
+    "ink": [
+      26,
+      38,
+      38
+    ],
+    "mid": [
+      112,
+      134,
+      128
+    ],
+    "seal": "衡"
+  },
+  "tagline": "按尺而行  ·  不止于尺  ·  分寸在人",
+  "plates_ref": "scripts/series07/plates07.py",
+  "series": "夜行十部"
+}

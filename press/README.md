@@ -1,7 +1,7 @@
 # Nova · AI 出版社 · 品牌资产包（`press/`）
 
 <!-- AUTOGEN:BASELINE:BEGIN -->
-> 账实随事实源自动派生：**七十七部 · 2,454,166 汉字 · 77 部全部封版**（`python scripts/sync_metrics.py --check` 守门，禁手改数字）。
+> 账实随事实源自动派生：**八十九部 · 4,186,005 汉字 · 89 部全部封版**（`python scripts/sync_metrics.py --check` 守门，禁手改数字）。
 > 由 CSA「建文件夹 / 出横版 PNG 与书脊套系 / 接入 about 页」明示建立；13:2x 追加 CSA 拍板《庄子》封版，全套资产按全封版重渲。
 > 本目录为出版社品牌资产的**单一收敛点**；`pyside-nova/lacks/` 下的 v1.0.0 手机版稿与 `NovaAI.png` 属史料，逐字不回改。
 <!-- AUTOGEN:BASELINE:END -->
@@ -13,24 +13,24 @@
 | --- | --- | --- |
 | `Nova-AI出版社-封面-v2.0.0.html` | 现行封面设计源（响应式：竖版 9:16 / 横版 16:9；13:2x 同版账实校准） | 单文件零外部依赖 |
 | `Nova-AI出版社-封面-横版.png` | 由上述 HTML 经 Chrome 渲染的横版封面 | 2080 × 1172 |
-| `Nova-书脊套系.html` | 77 部书脊陈列预览源（可离线打开 / 打印） | — |
+| `Nova-书脊套系.html` | 89 部书脊陈列预览源（可离线打开 / 打印） | — |
 | `Nova-书脊套系-合排.png` | 书脊合排陈列图 | 2608 × 2204 |
-| `spines/NN-书名.svg` | 77 张独立书脊矢量稿（逐字竖排，不依赖 `writing-mode`） | 77 |
-| `spines/NN-书名.png` | 77 张独立书脊位图（由各自 SVG 渲染，成对同源） | 77 |
+| `spines/NN-书名.svg` | 89 张独立书脊矢量稿（逐字竖排，不依赖 `writing-mode`） | 89 |
+| `spines/NN-书名.png` | 89 张独立书脊位图（由各自 SVG 渲染，成对同源） | 89 |
 | `about.md` | 站点 about 页的**逐字交付镜像** | 生效页为 `books/about.md` |
 | `tools/render_assets.py` | 资产生成器（事实源驱动 / 可重跑复现） | ruff 全净 |
 <!-- AUTOGEN:ASSET_ROWS:END -->
 
 <!-- AUTOGEN:SHELF_NOTE:BEGIN -->
 **书脊厚度映射**：`w = 34 + 76 × sqrt(实测汉字 / 最大实测汉字)`，一册一厚度；
-第 02 部《大国铝基》825,392 字最厚，第 37 部《一身功夫》2,023 字最薄；77 部全部封版。
+第 02 部《大国铝基》825,392 字最厚，第 37 部《一身功夫》2,023 字最薄；89 部全部封版。
 <!-- AUTOGEN:SHELF_NOTE:END -->
 
 ## 唯一事实源
 
 <!-- AUTOGEN:SOURCES:BEGIN -->
-- 书目与状态：`books/catalog.json`（77 册 / 77 `sealed`，全部封版）
-- 逐部实测汉字：`reports/wordcount.json` → `source_total`，合计 **2,454,166**
+- 书目与状态：`books/catalog.json`（89 册 / 89 `sealed`，全部封版）
+- 逐部实测汉字：`reports/wordcount.json` → `source_total`，合计 **4,186,005**
 - 著作寄语：`docs/PUBLISH.md` §10.1（中英双语四句，现行）；UI 同源 `src/nova_book/studio/bridge.py`
 - 身份主色：pyside-nova `NovaTheme.primary` → `#5B6EF5`
 - 站点地址：`mkdocs.yml` → `https://eagleye-china.github.io/Nova-Book/`

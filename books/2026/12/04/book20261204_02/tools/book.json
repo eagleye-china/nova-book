@@ -1,0 +1,21 @@
+{
+  "id": "book20261204_02",
+  "title": "不默之桥——PySide6 与 QML 的工程化交付",
+  "source_title": "PySide6 QML 工程化实践：从架构设计到企业级交付",
+  "subtitle_en": "The Unsilent Bridge: Engineering PySide6 + QML from Architecture to Delivery",
+  "subtitle_cn": "不默之桥：桥接有契约，信号无默声",
+  "position": "桌面工程化 · 桥接契约 · 信号—槽—属性 · 企业级交付",
+  "edition": "旗舰版 v1.0.0",
+  "ordinal": 79,
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "symbol": "bridge",
+  "palette": {
+    "bg1": [10, 16, 28],
+    "bg2": [18, 34, 44],
+    "primary": [86, 176, 166],
+    "accent": [214, 138, 66],
+    "text": [232, 240, 238],
+    "seal": "契"
+  },
+  "tagline": "桥接有契  ·  信号无默  ·  交付可证"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "book20261204_10",
+  "title": "炉火不熄",
+  "subtitle_en": "The Furnace Never Sleeps: Masters and Their Last Apprentice",
+  "subtitle_cn": "老师傅和他们的最后一个徒弟",
+  "position": "智造传承 · 匠人经验 · 两代人",
+  "genre": "协叙文（CoNarrative）· 道部",
+  "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+  "edition": "夜行十部书系版 v1.0.0",
+  "ordinal": 85,
+  "volumes": [
+    [
+      "01-卷一_接火",
+      "卷一 · 接火"
+    ],
+    [
+      "02-卷二_学徒",
+      "卷二 · 学徒"
+    ],
+    [
+      "03-卷三_守炉",
+      "卷三 · 守炉"
+    ],
+    [
+      "04-卷四_改法",
+      "卷四 · 改法"
+    ],
+    [
+      "05-卷五_交班",
+      "卷五 · 交班"
+    ],
+    [
+      "06-卷六_不熄",
+      "卷六 · 不熄"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      26,
+      18,
+      14
+    ],
+    "bg2": [
+      54,
+      38,
+      28
+    ],
+    "primary": [
+      224,
+      150,
+      86
+    ],
+    "accent": [
+      196,
+      72,
+      48
+    ],
+    "text": [
+      246,
+      238,
+      230
+    ],
+    "paper": [
+      244,
+      236,
+      226
+    ],
+    "ink": [
+      42,
+      30,
+      22
+    ],
+    "mid": [
+      148,
+      122,
+      104
+    ],
+    "seal": "烛"
+  },
+  "tagline": "炉火不熄  ·  手艺有继  ·  人不断",
+  "plates_ref": "scripts/series07/plates07.py",
+  "series": "夜行十部"
+}

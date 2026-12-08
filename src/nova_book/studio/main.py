@@ -89,7 +89,7 @@ from PySide6.QtCore import (  # noqa: E402
 )
 from PySide6.QtGui import QGuiApplication, QIcon  # noqa: E402
 from PySide6.QtQml import QQmlApplicationEngine  # noqa: E402
-from pyside_nova import init_nova  # noqa: E402
+from pyside_nova import init_nova
 
 _SINGLE_KEY = "nova_studio_single_instance"
 _APP_ID = "NovaPress.NovaStudio.1"
