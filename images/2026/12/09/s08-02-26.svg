@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="一只梯形篮身，上沿跨着一道提梁弧线，篮身横着六道编织线">
+<title>一只梯形篮身，上沿跨着一道提梁弧线，篮身横着六道编织线</title>
+
+    <defs>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="17" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a">
+          <feFuncA type="linear" slope="0.05"/>
+        </feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+      <radialGradient id="vig" cx=".5" cy=".46" r=".78">
+        <stop offset="0.55" stop-color="rgba(246,236,222,0)"/>
+        <stop offset="1" stop-color="rgba(134,96,78,0.22)"/>
+      </radialGradient>
+      <linearGradient id="accfade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="rgba(184,72,48,0.3)"/>
+        <stop offset="1" stop-color="rgba(184,72,48,0.02)"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="620" fill="rgba(246,236,222,1.0)" filter="url(#grain)"/>
+<path d="M250 430 Q390 470 530 430 L500 250 H280 Z" fill="rgba(134,96,78,0.18)" stroke="rgba(40,24,20,0.5)" stroke-width="2"/>
+<path d="M290 250 Q390 130 490 250" fill="none" stroke="rgba(184,72,48,0.55)" stroke-width="5"/>
+<path d="M270 280 H530" stroke="rgba(40,24,20,0.25)" stroke-width="2"/>
+<path d="M276 306 H524" stroke="rgba(40,24,20,0.25)" stroke-width="2"/>
+<path d="M282 332 H518" stroke="rgba(40,24,20,0.25)" stroke-width="2"/>
+<path d="M288 358 H512" stroke="rgba(40,24,20,0.25)" stroke-width="2"/>
+<path d="M294 384 H506" stroke="rgba(40,24,20,0.25)" stroke-width="2"/>
+<path d="M300 410 H500" stroke="rgba(40,24,20,0.25)" stroke-width="2"/>
+<rect width="900" height="620" fill="url(#vig)"/>
+<rect x="786" y="26" width="88" height="568" fill="rgba(246,236,222,0.94)"/>
+<rect x="26" y="510" width="848" height="84" fill="rgba(246,236,222,0.78)"/>
+<path d="M786 26 V594" stroke="rgba(40,24,20,0.16)" stroke-width="1"/>
+<text x="830" y="150" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">一</text><text x="830" y="184" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">捆</text><text x="830" y="218" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">柴</text><text x="830" y="252" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">解</text><text x="830" y="286" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">开</text><text x="830" y="320" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">绳</text>
+<rect x="26" y="26" width="848" height="568" fill="none" stroke="rgba(40,24,20,0.3)" stroke-width="1"/>
+<text x="58" y="556" font-family="serif" font-size="25" fill="rgba(40,24,20,0.88)">一只梯形篮身，上沿跨着一道提梁弧线，篮身横着六道编织线</text>
+<text x="58" y="586" font-family="serif" font-size="13" fill="rgba(40,24,20,0.55)">图版 26 · 小诺（Nova）AI 出版社</text>
+<g transform="translate(686 502)"><rect x="0" y="0" width="58" height="58" rx="4" fill="rgba(184,72,48,0.92)"/><rect x="5" y="5" width="48" height="48" rx="2" fill="none" stroke="rgba(246,236,222,0.85)" stroke-width="1.4"/><text x="29" y="41" text-anchor="middle" font-family="serif" font-size="31" fill="rgba(246,236,222,0.95)">炙</text></g>
+</svg>

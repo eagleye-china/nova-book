@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="浅底上九束斜立的麦穗，穗头缀着椭圆点">
+<title>浅底上九束斜立的麦穗，穗头缀着椭圆点</title>
+
+    <defs>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="17" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a">
+          <feFuncA type="linear" slope="0.05"/>
+        </feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+      <radialGradient id="vig" cx=".5" cy=".46" r=".78">
+        <stop offset="0.55" stop-color="rgba(244,240,228,0)"/>
+        <stop offset="1" stop-color="rgba(120,130,104,0.22)"/>
+      </radialGradient>
+      <linearGradient id="accfade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="rgba(176,92,58,0.3)"/>
+        <stop offset="1" stop-color="rgba(176,92,58,0.02)"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="620" fill="rgba(244,240,228,1.0)" filter="url(#grain)"/>
+<path d="M90 500 Q104 362.5 107 225" fill="none" stroke="rgba(120,130,104,0.55)" stroke-width="3"/>
+<ellipse cx="85" cy="225" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="84" cy="251" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="86" cy="277" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="89" cy="303" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="84" cy="329" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="89" cy="355" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="90" cy="381" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<path d="M174 500 Q188 342.5 167 185" fill="none" stroke="rgba(120,130,104,0.55)" stroke-width="3"/>
+<ellipse cx="169" cy="185" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="172" cy="211" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="171" cy="237" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="177" cy="263" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="174" cy="289" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="181" cy="315" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="178" cy="341" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<path d="M258 500 Q272 337.0 260 174" fill="none" stroke="rgba(120,130,104,0.55)" stroke-width="3"/>
+<ellipse cx="251" cy="174" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="253" cy="200" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="251" cy="226" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="250" cy="252" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="257" cy="278" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="258" cy="304" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="253" cy="330" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<path d="M342 500 Q356 349.0 330 198" fill="none" stroke="rgba(120,130,104,0.55)" stroke-width="3"/>
+<ellipse cx="338" cy="198" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="347" cy="224" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="334" cy="250" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="346" cy="276" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="347" cy="302" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="336" cy="328" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="346" cy="354" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<path d="M426 500 Q440 370.5 432 241" fill="none" stroke="rgba(120,130,104,0.55)" stroke-width="3"/>
+<ellipse cx="430" cy="241" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="431" cy="267" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="418" cy="293" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="419" cy="319" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="418" cy="345" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="432" cy="371" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="429" cy="397" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<path d="M510 500 Q524 322.5 505 145" fill="none" stroke="rgba(120,130,104,0.55)" stroke-width="3"/>
+<ellipse cx="506" cy="145" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="504" cy="171" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="511" cy="197" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="509" cy="223" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="506" cy="249" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="517" cy="275" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="504" cy="301" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<path d="M594 500 Q608 364.5 577 229" fill="none" stroke="rgba(120,130,104,0.55)" stroke-width="3"/>
+<ellipse cx="591" cy="229" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="597" cy="255" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="596" cy="281" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="589" cy="307" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="597" cy="333" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="598" cy="359" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="601" cy="385" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<path d="M678 500 Q692 377.5 670 255" fill="none" stroke="rgba(120,130,104,0.55)" stroke-width="3"/>
+<ellipse cx="683" cy="255" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="675" cy="281" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="679" cy="307" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="677" cy="333" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="685" cy="359" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="674" cy="385" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="686" cy="411" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<path d="M762 500 Q776 369.0 782 238" fill="none" stroke="rgba(120,130,104,0.55)" stroke-width="3"/>
+<ellipse cx="758" cy="238" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="759" cy="264" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="770" cy="290" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="756" cy="316" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="763" cy="342" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="763" cy="368" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<ellipse cx="761" cy="394" rx="6" ry="12" fill="rgba(176,92,58,0.55)" stroke="rgba(32,38,28,0.4)" stroke-width="1"/>
+<rect width="900" height="620" fill="url(#vig)"/>
+<rect x="786" y="26" width="88" height="568" fill="rgba(244,240,228,0.94)"/>
+<rect x="26" y="510" width="848" height="84" fill="rgba(244,240,228,0.78)"/>
+<path d="M786 26 V594" stroke="rgba(32,38,28,0.16)" stroke-width="1"/>
+<text x="830" y="150" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(32,38,28,0.72)">我</text><text x="830" y="184" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(32,38,28,0.72)">回</text><text x="830" y="218" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(32,38,28,0.72)">到</text><text x="830" y="252" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(32,38,28,0.72)">塬</text><text x="830" y="286" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(32,38,28,0.72)">上</text>
+<rect x="26" y="26" width="848" height="568" fill="none" stroke="rgba(32,38,28,0.3)" stroke-width="1"/>
+<text x="58" y="556" font-family="serif" font-size="25" fill="rgba(32,38,28,0.88)">浅底上九束斜立的麦穗，穗头缀着椭圆点</text>
+<text x="58" y="586" font-family="serif" font-size="13" fill="rgba(32,38,28,0.55)">图版 43 · 小诺（Nova）AI 出版社</text>
+<g transform="translate(686 502)"><rect x="0" y="0" width="58" height="58" rx="4" fill="rgba(176,92,58,0.92)"/><rect x="5" y="5" width="48" height="48" rx="2" fill="none" stroke="rgba(244,240,228,0.85)" stroke-width="1.4"/><text x="29" y="41" text-anchor="middle" font-family="serif" font-size="31" fill="rgba(244,240,228,0.95)">丝</text></g>
+</svg>

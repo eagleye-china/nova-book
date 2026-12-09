@@ -75,9 +75,11 @@ def list_book_dirs(root: Path) -> list[Path]:
 COVER_RE = re.compile(r"cover(\d{8})_\d+")
 PLATE_RE = re.compile(r"s0[2-6]-\d{2}-\d{2}\.svg|zhuangzi-\d{2}\.svg")
 PLATE_RE_07 = re.compile(r"s07-\d{2}-\d{2}\.svg")
+PLATE_RE_08 = re.compile(r"s08-\d{2}-\d{2}\.svg")
 GALLERY_DATE = "2026/12/01"
 PLATE_DATE = "2026/12/02"
 PLATE_DATE_07 = "2026/12/04"
+PLATE_DATE_08 = "2026/12/09"
 
 
 def image_date(name: str) -> str:
@@ -93,6 +95,8 @@ def image_date(name: str) -> str:
         return PLATE_DATE
     if PLATE_RE_07.fullmatch(name):
         return PLATE_DATE_07
+    if PLATE_RE_08.fullmatch(name):
+        return PLATE_DATE_08
     raise ValueError(f"无法推导图片归档日期：{name}")
 
 

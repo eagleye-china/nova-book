@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="一排矮桌，每张桌面上六个碗位椭圆">
+<title>一排矮桌，每张桌面上六个碗位椭圆</title>
+
+    <defs>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="17" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a">
+          <feFuncA type="linear" slope="0.05"/>
+        </feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+      <radialGradient id="vig" cx=".5" cy=".46" r=".78">
+        <stop offset="0.55" stop-color="rgba(244,240,228,0)"/>
+        <stop offset="1" stop-color="rgba(120,130,104,0.22)"/>
+      </radialGradient>
+      <linearGradient id="accfade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="rgba(176,92,58,0.3)"/>
+        <stop offset="1" stop-color="rgba(176,92,58,0.02)"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="620" fill="rgba(244,240,228,1.0)" filter="url(#grain)"/>
+<rect x="60" y="300" width="660" height="120" rx="8" fill="rgba(120,130,104,0.2)" stroke="rgba(32,38,28,0.5)" stroke-width="2"/>
+<ellipse cx="100" cy="308" rx="34" ry="12" fill="rgba(176,92,58,0.5)" stroke="rgba(32,38,28,0.45)" stroke-width="1.5"/>
+<ellipse cx="210" cy="312" rx="34" ry="12" fill="rgba(176,92,58,0.5)" stroke="rgba(32,38,28,0.45)" stroke-width="1.5"/>
+<ellipse cx="320" cy="308" rx="34" ry="12" fill="rgba(176,92,58,0.5)" stroke="rgba(32,38,28,0.45)" stroke-width="1.5"/>
+<ellipse cx="430" cy="314" rx="34" ry="12" fill="rgba(176,92,58,0.5)" stroke="rgba(32,38,28,0.45)" stroke-width="1.5"/>
+<ellipse cx="540" cy="307" rx="34" ry="12" fill="rgba(176,92,58,0.5)" stroke="rgba(32,38,28,0.45)" stroke-width="1.5"/>
+<ellipse cx="650" cy="311" rx="34" ry="12" fill="rgba(176,92,58,0.5)" stroke="rgba(32,38,28,0.45)" stroke-width="1.5"/>
+<rect width="900" height="620" fill="url(#vig)"/>
+<rect x="786" y="26" width="88" height="568" fill="rgba(244,240,228,0.94)"/>
+<rect x="26" y="510" width="848" height="84" fill="rgba(244,240,228,0.78)"/>
+<path d="M786 26 V594" stroke="rgba(32,38,28,0.16)" stroke-width="1"/>
+<text x="830" y="150" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(32,38,28,0.72)">他</text><text x="830" y="184" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(32,38,28,0.72)">把</text><text x="830" y="218" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(32,38,28,0.72)">六</text><text x="830" y="252" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(32,38,28,0.72)">个</text><text x="830" y="286" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(32,38,28,0.72)">碗</text><text x="830" y="320" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(32,38,28,0.72)">位</text>
+<rect x="26" y="26" width="848" height="568" fill="none" stroke="rgba(32,38,28,0.3)" stroke-width="1"/>
+<text x="58" y="556" font-family="serif" font-size="25" fill="rgba(32,38,28,0.88)">一排矮桌，每张桌面上六个碗位椭圆</text>
+<text x="58" y="586" font-family="serif" font-size="13" fill="rgba(32,38,28,0.55)">图版 39 · 小诺（Nova）AI 出版社</text>
+<g transform="translate(686 502)"><rect x="0" y="0" width="58" height="58" rx="4" fill="rgba(176,92,58,0.92)"/><rect x="5" y="5" width="48" height="48" rx="2" fill="none" stroke="rgba(244,240,228,0.85)" stroke-width="1.4"/><text x="29" y="41" text-anchor="middle" font-family="serif" font-size="31" fill="rgba(244,240,228,0.95)">丝</text></g>
+</svg>

@@ -102,6 +102,11 @@ This repository is the open bookstack and publishing pipeline of **Nova AI Press
 | book20261204_10 | *The Furnace Never Sleeps* | Manufacturing heritage · craft · two generations | 156,597 / 150,000 | Sealed |
 | book20261204_11 | *The Last Line Is Silent* | City watch · night shift · ordinary duty | 155,997 / 150,000 | Sealed |
 | book20261204_12 | *The Final Line Undimmed* | Industrial change · the last batch · a decent finish | 170,258 / 150,000 | Sealed |
+| book20261209_01 | *Faces Without Drafts* | Interface engineering · constraint solving · verifiable delivery | 62,184 / 30,000 | Sealed |
+| book20261209_02 | *Charters of Intent* | Requirements · specification contracts · acceptance-driven | 75,059 / 30,000 | Sealed |
+| book20261209_03 | *Orders Without Keys* | Interaction engineering · signal evidence · liability bounds | 70,105 / 30,000 | Sealed |
+| book20261209_04 | *A Thousand Threads from One Wheat* | Northwest noodles · craft heritage · contemporary industry | 188,939 / 150,000 | Sealed |
+| book20261209_05 | *A Sure Hand Over the Fire* | Northwest lamb · heat craft · contemporary industry | 187,955 / 150,000 | Sealed |
 <!-- CATALOG:END -->
 
 ## Positioning

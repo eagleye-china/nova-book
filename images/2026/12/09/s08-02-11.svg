@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="浅底上一块矩形，矩形里落着疏密不同的圆点">
+<title>浅底上一块矩形，矩形里落着疏密不同的圆点</title>
+
+    <defs>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="17" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a">
+          <feFuncA type="linear" slope="0.05"/>
+        </feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+      <radialGradient id="vig" cx=".5" cy=".46" r=".78">
+        <stop offset="0.55" stop-color="rgba(246,236,222,0)"/>
+        <stop offset="1" stop-color="rgba(134,96,78,0.22)"/>
+      </radialGradient>
+      <linearGradient id="accfade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="rgba(184,72,48,0.3)"/>
+        <stop offset="1" stop-color="rgba(184,72,48,0.02)"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="620" fill="rgba(246,236,222,1.0)" filter="url(#grain)"/>
+<rect x="40" y="80" width="690" height="380" rx="6" fill="rgba(134,96,78,0.09)"/>
+<circle cx="175" cy="151" r="2" fill="rgba(184,72,48,0.3)"/>
+<circle cx="496" cy="272" r="5" fill="rgba(184,72,48,0.32)"/>
+<circle cx="378" cy="387" r="6" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="227" cy="398" r="7" fill="rgba(184,72,48,0.36)"/>
+<circle cx="106" cy="298" r="4" fill="rgba(184,72,48,0.38)"/>
+<circle cx="667" cy="377" r="5" fill="rgba(184,72,48,0.3)"/>
+<circle cx="74" cy="143" r="6" fill="rgba(184,72,48,0.32)"/>
+<circle cx="561" cy="100" r="7" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="618" cy="267" r="6" fill="rgba(184,72,48,0.36)"/>
+<circle cx="69" cy="148" r="3" fill="rgba(184,72,48,0.38)"/>
+<circle cx="259" cy="310" r="4" fill="rgba(184,72,48,0.3)"/>
+<circle cx="316" cy="382" r="7" fill="rgba(184,72,48,0.32)"/>
+<circle cx="218" cy="162" r="2" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="230" cy="384" r="5" fill="rgba(184,72,48,0.36)"/>
+<circle cx="180" cy="180" r="2" fill="rgba(184,72,48,0.38)"/>
+<circle cx="198" cy="357" r="7" fill="rgba(184,72,48,0.3)"/>
+<circle cx="401" cy="157" r="6" fill="rgba(184,72,48,0.32)"/>
+<circle cx="245" cy="336" r="5" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="126" cy="392" r="6" fill="rgba(184,72,48,0.36)"/>
+<circle cx="255" cy="351" r="3" fill="rgba(184,72,48,0.38)"/>
+<circle cx="207" cy="418" r="6" fill="rgba(184,72,48,0.3)"/>
+<circle cx="282" cy="346" r="5" fill="rgba(184,72,48,0.32)"/>
+<circle cx="65" cy="274" r="6" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="334" cy="349" r="5" fill="rgba(184,72,48,0.36)"/>
+<circle cx="212" cy="157" r="6" fill="rgba(184,72,48,0.38)"/>
+<circle cx="639" cy="292" r="3" fill="rgba(184,72,48,0.3)"/>
+<circle cx="69" cy="220" r="4" fill="rgba(184,72,48,0.32)"/>
+<circle cx="571" cy="122" r="5" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="501" cy="215" r="4" fill="rgba(184,72,48,0.36)"/>
+<circle cx="586" cy="215" r="3" fill="rgba(184,72,48,0.38)"/>
+<circle cx="462" cy="406" r="2" fill="rgba(184,72,48,0.3)"/>
+<circle cx="646" cy="418" r="7" fill="rgba(184,72,48,0.32)"/>
+<circle cx="674" cy="333" r="2" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="644" cy="320" r="3" fill="rgba(184,72,48,0.36)"/>
+<circle cx="244" cy="411" r="2" fill="rgba(184,72,48,0.38)"/>
+<circle cx="450" cy="184" r="3" fill="rgba(184,72,48,0.3)"/>
+<circle cx="82" cy="230" r="4" fill="rgba(184,72,48,0.32)"/>
+<circle cx="188" cy="184" r="5" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="195" cy="240" r="6" fill="rgba(184,72,48,0.36)"/>
+<circle cx="259" cy="421" r="5" fill="rgba(184,72,48,0.38)"/>
+<circle cx="515" cy="102" r="6" fill="rgba(184,72,48,0.3)"/>
+<circle cx="518" cy="206" r="3" fill="rgba(184,72,48,0.32)"/>
+<circle cx="124" cy="188" r="4" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="432" cy="434" r="3" fill="rgba(184,72,48,0.36)"/>
+<circle cx="415" cy="117" r="6" fill="rgba(184,72,48,0.38)"/>
+<circle cx="73" cy="370" r="5" fill="rgba(184,72,48,0.3)"/>
+<circle cx="545" cy="327" r="4" fill="rgba(184,72,48,0.32)"/>
+<circle cx="699" cy="200" r="3" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="405" cy="307" r="6" fill="rgba(184,72,48,0.36)"/>
+<circle cx="395" cy="309" r="7" fill="rgba(184,72,48,0.38)"/>
+<circle cx="198" cy="178" r="2" fill="rgba(184,72,48,0.3)"/>
+<circle cx="374" cy="341" r="5" fill="rgba(184,72,48,0.32)"/>
+<circle cx="105" cy="111" r="2" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="440" cy="256" r="3" fill="rgba(184,72,48,0.36)"/>
+<circle cx="368" cy="341" r="2" fill="rgba(184,72,48,0.38)"/>
+<circle cx="182" cy="158" r="3" fill="rgba(184,72,48,0.3)"/>
+<circle cx="145" cy="284" r="2" fill="rgba(184,72,48,0.32)"/>
+<circle cx="393" cy="349" r="3" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="245" cy="170" r="6" fill="rgba(184,72,48,0.36)"/>
+<circle cx="523" cy="245" r="5" fill="rgba(184,72,48,0.38)"/>
+<circle cx="453" cy="358" r="6" fill="rgba(184,72,48,0.3)"/>
+<circle cx="426" cy="249" r="5" fill="rgba(184,72,48,0.32)"/>
+<circle cx="139" cy="114" r="4" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="143" cy="192" r="7" fill="rgba(184,72,48,0.36)"/>
+<circle cx="227" cy="113" r="4" fill="rgba(184,72,48,0.38)"/>
+<circle cx="589" cy="333" r="7" fill="rgba(184,72,48,0.3)"/>
+<circle cx="699" cy="370" r="6" fill="rgba(184,72,48,0.32)"/>
+<circle cx="451" cy="335" r="5" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="440" cy="306" r="4" fill="rgba(184,72,48,0.36)"/>
+<circle cx="269" cy="255" r="5" fill="rgba(184,72,48,0.38)"/>
+<circle cx="634" cy="431" r="2" fill="rgba(184,72,48,0.3)"/>
+<circle cx="521" cy="423" r="5" fill="rgba(184,72,48,0.32)"/>
+<circle cx="646" cy="224" r="2" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="168" cy="211" r="3" fill="rgba(184,72,48,0.36)"/>
+<circle cx="601" cy="350" r="6" fill="rgba(184,72,48,0.38)"/>
+<circle cx="455" cy="405" r="5" fill="rgba(184,72,48,0.3)"/>
+<circle cx="659" cy="237" r="6" fill="rgba(184,72,48,0.32)"/>
+<circle cx="692" cy="402" r="7" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="152" cy="139" r="4" fill="rgba(184,72,48,0.36)"/>
+<circle cx="77" cy="317" r="7" fill="rgba(184,72,48,0.38)"/>
+<circle cx="197" cy="434" r="6" fill="rgba(184,72,48,0.3)"/>
+<circle cx="313" cy="270" r="3" fill="rgba(184,72,48,0.32)"/>
+<circle cx="599" cy="138" r="4" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="174" cy="372" r="5" fill="rgba(184,72,48,0.36)"/>
+<circle cx="565" cy="160" r="4" fill="rgba(184,72,48,0.38)"/>
+<circle cx="195" cy="124" r="3" fill="rgba(184,72,48,0.3)"/>
+<circle cx="687" cy="179" r="4" fill="rgba(184,72,48,0.32)"/>
+<circle cx="483" cy="269" r="3" fill="rgba(184,72,48,0.33999999999999997)"/>
+<circle cx="147" cy="395" r="2" fill="rgba(184,72,48,0.36)"/>
+<circle cx="428" cy="290" r="7" fill="rgba(184,72,48,0.38)"/>
+<rect width="900" height="620" fill="url(#vig)"/>
+<rect x="786" y="26" width="88" height="568" fill="rgba(246,236,222,0.94)"/>
+<rect x="26" y="510" width="848" height="84" fill="rgba(246,236,222,0.78)"/>
+<path d="M786 26 V594" stroke="rgba(40,24,20,0.16)" stroke-width="1"/>
+<text x="830" y="150" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">指</text><text x="830" y="184" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">节</text><text x="830" y="218" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">敲</text><text x="830" y="252" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">过</text><text x="830" y="286" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">两</text><text x="830" y="320" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">下</text><text x="830" y="354" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">就</text><text x="830" y="388" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">走</text><text x="830" y="422" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(40,24,20,0.72)">了</text>
+<rect x="26" y="26" width="848" height="568" fill="none" stroke="rgba(40,24,20,0.3)" stroke-width="1"/>
+<text x="58" y="556" font-family="serif" font-size="25" fill="rgba(40,24,20,0.88)">浅底上一块矩形，矩形里落着疏密不同的圆点</text>
+<text x="58" y="586" font-family="serif" font-size="13" fill="rgba(40,24,20,0.55)">图版 11 · 小诺（Nova）AI 出版社</text>
+<g transform="translate(686 502)"><rect x="0" y="0" width="58" height="58" rx="4" fill="rgba(184,72,48,0.92)"/><rect x="5" y="5" width="48" height="48" rx="2" fill="none" stroke="rgba(246,236,222,0.85)" stroke-width="1.4"/><text x="29" y="41" text-anchor="middle" font-family="serif" font-size="31" fill="rgba(246,236,222,0.95)">炙</text></g>
+</svg>
