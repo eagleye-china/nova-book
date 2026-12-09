@@ -8066,14 +8066,14 @@
   },
   "book20261209_01": {
     "target": 30000,
-    "source_total": 62184,
+    "source_total": 62190,
     "source_file_count": 21,
     "gap": 0,
     "reached": true,
     "files": [
       {
         "path": "books/2026/12/09/book20261209_01/00-卷首/00_封面.md",
-        "han": 25
+        "han": 31
       },
       {
         "path": "books/2026/12/09/book20261209_01/00-卷首/01_扉页.md",
@@ -8158,19 +8158,19 @@
     ],
     "merged": {
       "path": "articles/2026/12/09/book20261209_01_AllInOne.md",
-      "han": 62520
+      "han": 62526
     }
   },
   "book20261209_02": {
     "target": 30000,
-    "source_total": 75059,
+    "source_total": 75065,
     "source_file_count": 21,
     "gap": 0,
     "reached": true,
     "files": [
       {
         "path": "books/2026/12/09/book20261209_02/00-卷首/00_封面.md",
-        "han": 25
+        "han": 31
       },
       {
         "path": "books/2026/12/09/book20261209_02/00-卷首/01_扉页.md",
@@ -8255,19 +8255,19 @@
     ],
     "merged": {
       "path": "articles/2026/12/09/book20261209_02_AllInOne.md",
-      "han": 75389
+      "han": 75395
     }
   },
   "book20261209_03": {
     "target": 30000,
-    "source_total": 70105,
+    "source_total": 70111,
     "source_file_count": 21,
     "gap": 0,
     "reached": true,
     "files": [
       {
         "path": "books/2026/12/09/book20261209_03/00-卷首/00_封面.md",
-        "han": 26
+        "han": 32
       },
       {
         "path": "books/2026/12/09/book20261209_03/00-卷首/01_扉页.md",
@@ -8352,7 +8352,7 @@
     ],
     "merged": {
       "path": "articles/2026/12/09/book20261209_03_AllInOne.md",
-      "han": 70431
+      "han": 70437
     }
   },
   "book20261209_04": {
