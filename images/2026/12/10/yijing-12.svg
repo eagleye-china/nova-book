@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="如实为健 · 横竖交心">
+<title>如实为健 · 横竖交心</title>
+
+    <defs>
+      <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#12283a"/>
+        <stop offset=".55" stop-color="#1c4054"/>
+        <stop offset="1" stop-color="#0a1a26"/>
+      </linearGradient>
+      <radialGradient id="halo">
+        <stop offset="0" stop-color="#f0ecde" stop-opacity=".22"/>
+        <stop offset="1" stop-color="#469ca8" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" seed="31" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a"><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+    </defs>
+    <rect width="900" height="620" fill="url(#paper)" filter="url(#grain)"/>
+<circle cx="450" cy="310" r="300" fill="url(#halo)"/>
+<path d="M120 310 H780" stroke="#f0ecde" stroke-width="14" stroke-linecap="square"/>
+        <path d="M450 80 V540" stroke="#d6ae60" stroke-width="14" stroke-linecap="square"/>
+        <circle cx="450" cy="310" r="30" fill="#469ca8"/>
+        <g fill="#f0ecde" opacity=".85">
+          <circle cx="150" cy="110" r="9"/>
+          <circle cx="750" cy="110" r="9"/>
+          <circle cx="150" cy="510" r="9"/>
+          <circle cx="750" cy="510" r="9"/>
+        </g>
+    <g>
+<text x="56" y="150" font-family="serif" font-size="24" fill="#d6ae60" opacity=".82">如</text>
+<text x="56" y="184" font-family="serif" font-size="24" fill="#d6ae60" opacity=".82">实</text>
+<text x="56" y="218" font-family="serif" font-size="24" fill="#d6ae60" opacity=".82">为</text>
+<text x="56" y="252" font-family="serif" font-size="24" fill="#d6ae60" opacity=".82">健</text>
+    </g>
+
+    <g transform="translate(796 504)">
+      <rect x="0" y="0" width="56" height="56" rx="4" fill="#a83430"/>
+      <rect x="5" y="5" width="46" height="46" rx="2" fill="none" stroke="#f0ecde" stroke-width="1.6"/>
+      <text x="28" y="39" text-anchor="middle" font-family="serif" font-size="32" fill="#f0ecde">爻</text>
+    </g>
+    <text x="66" y="66" font-family="serif" font-size="21" fill="#f0ecde" opacity=".9">如实为健 · 横竖交心</text>
+    <text x="66" y="92" font-family="serif" font-size="13" fill="#d6ae60" opacity=".85">
+      图版 12 / 十二 · 小诺（Nova）AI 出版社
+    </text>
+    <rect x="32" y="32" width="836" height="556" fill="none"
+          stroke="#d6ae60" stroke-width="1" opacity=".38"/>
+    </svg>

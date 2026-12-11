@@ -807,6 +807,7 @@
   {"id": "book20261209_02", "title_zh": "以意立契", "title_en": "Charters of Intent", "subject_zh": "需求工程 · 规格契约 · 验收驱动", "subject_en": "Requirements · specification contracts · acceptance-driven", "status": "sealed", "entry": "2026/12/09/book20261209_02/00-卷首/卷首语.md"},
   {"id": "book20261209_03", "title_zh": "心令无键", "title_en": "Orders Without Keys", "subject_zh": "交互工程 · 信号证据 · 责任边界", "subject_en": "Interaction engineering · signal evidence · liability bounds", "status": "sealed", "entry": "2026/12/09/book20261209_03/00-卷首/卷首语.md"},
   {"id": "book20261209_04", "title_zh": "一麦千丝", "title_en": "A Thousand Threads from One Wheat", "subject_zh": "西北面食 · 手艺传承 · 当代产业纪实", "subject_en": "Northwest noodles · craft heritage · contemporary industry", "status": "sealed", "entry": "2026/12/09/book20261209_04/00-卷首/卷首语.md"},
-  {"id": "book20261209_05", "title_zh": "掌上有准", "title_en": "A Sure Hand Over the Fire", "subject_zh": "西北肉食 · 火候手艺 · 当代产业纪实", "subject_en": "Northwest lamb · heat craft · contemporary industry", "status": "sealed", "entry": "2026/12/09/book20261209_05/00-卷首/卷首语.md"}
+  {"id": "book20261209_05", "title_zh": "掌上有准", "title_en": "A Sure Hand Over the Fire", "subject_zh": "西北肉食 · 火候手艺 · 当代产业纪实", "subject_en": "Northwest lamb · heat craft · contemporary industry", "status": "sealed", "entry": "2026/12/09/book20261209_05/00-卷首/卷首语.md"},
+  {"id": "book20261210_01", "title_zh": "小诺读易经", "title_en": "Nova Reads the Book of Changes", "subject_zh": "经典新读 · 六卷十二章 · 每章一图 · 确定性矢量图版", "subject_en": "Classic re-reading · six volumes and twelve chapters · one plate per chapter · deterministic vector plates", "status": "writing", "entry": "2026/12/10/book20261210_01/00-卷首/卷首语.md"}
   ]
 }

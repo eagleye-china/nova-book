@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="六位相与 · 三层连线">
+<title>六位相与 · 三层连线</title>
+
+    <defs>
+      <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#12283a"/>
+        <stop offset=".55" stop-color="#1c4054"/>
+        <stop offset="1" stop-color="#0a1a26"/>
+      </linearGradient>
+      <radialGradient id="halo">
+        <stop offset="0" stop-color="#f0ecde" stop-opacity=".22"/>
+        <stop offset="1" stop-color="#469ca8" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" seed="31" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a"><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+    </defs>
+    <rect width="900" height="620" fill="url(#paper)" filter="url(#grain)"/>
+<circle cx="450" cy="310" r="300" fill="url(#halo)"/>
+<g stroke="#f0ecde" stroke-width="12" stroke-linecap="square">
+          <path d="M230 150 H670"/>
+          <path d="M230 200 H670"/>
+          <path d="M230 290 H670"/>
+          <path d="M230 340 H670"/>
+          <path d="M230 430 H670"/>
+          <path d="M230 480 H670"/>
+        </g>
+        <g stroke="#469ca8" stroke-width="2" fill="none" opacity=".75">
+          <path d="M170 175 V200 M170 315 V340 M170 455 V480"/>
+          <path d="M730 175 V200 M730 315 V340 M730 455 V480"/>
+        </g>
+        <path d="M170 200 H730 M170 340 H730 M170 480 H730"
+              stroke="#d6ae60" stroke-width="1.2" opacity=".4"/>
+    <g>
+<text x="56" y="150" font-family="serif" font-size="24" fill="#d6ae60" opacity=".82">六</text>
+<text x="56" y="184" font-family="serif" font-size="24" fill="#d6ae60" opacity=".82">位</text>
+<text x="56" y="218" font-family="serif" font-size="24" fill="#d6ae60" opacity=".82">相</text>
+<text x="56" y="252" font-family="serif" font-size="24" fill="#d6ae60" opacity=".82">与</text>
+    </g>
+
+    <g transform="translate(796 504)">
+      <rect x="0" y="0" width="56" height="56" rx="4" fill="#a83430"/>
+      <rect x="5" y="5" width="46" height="46" rx="2" fill="none" stroke="#f0ecde" stroke-width="1.6"/>
+      <text x="28" y="39" text-anchor="middle" font-family="serif" font-size="32" fill="#f0ecde">爻</text>
+    </g>
+    <text x="66" y="66" font-family="serif" font-size="21" fill="#f0ecde" opacity=".9">六位相与 · 三层连线</text>
+    <text x="66" y="92" font-family="serif" font-size="13" fill="#d6ae60" opacity=".85">
+      图版 10 / 十二 · 小诺（Nova）AI 出版社
+    </text>
+    <rect x="32" y="32" width="836" height="556" fill="none"
+          stroke="#d6ae60" stroke-width="1" opacity=".38"/>
+    </svg>

@@ -1,0 +1,40 @@
+{
+  "id": "book20261210_01",
+  "title": "小诺读易经",
+  "subtitle_en": "Nova Reads the Book of Changes · Twelve Calibrations",
+  "subtitle_cn": "卦爻十二观 · 六卷十二章 · 工程对读",
+  "position": "图文并茂 · 六卷十二章 · 每章一图 · 确定性矢量图版",
+  "edition": "图文并茂版 v1.0.0",
+  "ordinal": 95,
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "symbol": "爻",
+  "source_title": null,
+  "palette": {
+    "bg1": [
+      10,
+      26,
+      38
+    ],
+    "bg2": [
+      22,
+      64,
+      84
+    ],
+    "primary": [
+      214,
+      174,
+      96
+    ],
+    "accent": [
+      70,
+      156,
+      168
+    ],
+    "text": [
+      240,
+      236,
+      222
+    ]
+  },
+  "tagline": "一字一实测  ·  一稿一门禁  ·  不借名不注水"
+}

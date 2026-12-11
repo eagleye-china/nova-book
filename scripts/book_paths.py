@@ -71,15 +71,18 @@ def list_book_dirs(root: Path) -> list[Path]:
 #   · 封面统一 cover<YYYYMMDD>_NN.png（书号 book→cover）→ 名字内嵌日期
 #   · 书系章图 s02~s06-XX-YY.svg、庄子图版 zhuangzi-NN.svg → 全部属 2026/12/02
 #   · gallery/ 画廊截图 → 第七部技术专著 book20261201_01，属 2026/12/01
+#   · 《小诺读易经》图版 yijing-NN.svg → 第 95 部 book20261210_01，属 2026/12/10
 # ---------------------------------------------------------------------------
 COVER_RE = re.compile(r"cover(\d{8})_\d+")
 PLATE_RE = re.compile(r"s0[2-6]-\d{2}-\d{2}\.svg|zhuangzi-\d{2}\.svg")
 PLATE_RE_07 = re.compile(r"s07-\d{2}-\d{2}\.svg")
 PLATE_RE_08 = re.compile(r"s08-\d{2}-\d{2}\.svg")
+PLATE_RE_10 = re.compile(r"yijing-\d{2}\.svg")
 GALLERY_DATE = "2026/12/01"
 PLATE_DATE = "2026/12/02"
 PLATE_DATE_07 = "2026/12/04"
 PLATE_DATE_08 = "2026/12/09"
+PLATE_DATE_10 = "2026/12/10"
 
 
 def image_date(name: str) -> str:
@@ -97,6 +100,8 @@ def image_date(name: str) -> str:
         return PLATE_DATE_07
     if PLATE_RE_08.fullmatch(name):
         return PLATE_DATE_08
+    if PLATE_RE_10.fullmatch(name):
+        return PLATE_DATE_10
     raise ValueError(f"无法推导图片归档日期：{name}")
 
 
