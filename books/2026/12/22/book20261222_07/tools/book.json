@@ -1,0 +1,85 @@
+{
+  "id": "book20261222_07",
+  "title": "小诺读三十六计",
+  "subtitle_en": "Nova Reads the Thirty-Six Stratagems · Six Readings of a Turn",
+  "subtitle_cn": "转圜六法 · 只借刻度，不借人事",
+  "position": "经典新读 · 转圜与机变 · 当代原创叙事",
+  "genre": "协叙文（CoNarrative）· 书系叙事体",
+  "scale_ref": "题名刻度约 10 万字 → 六卷三十四章",
+  "edition": "七部读法书系版 v1.0.0",
+  "ordinal": 102,
+  "volumes": [
+    [
+      "01-卷一_识转",
+      "卷一 · 识转"
+    ],
+    [
+      "02-卷二_借转",
+      "卷二 · 借转"
+    ],
+    [
+      "03-卷三_缓转",
+      "卷三 · 缓转"
+    ],
+    [
+      "04-卷四_逆转",
+      "卷四 · 逆转"
+    ],
+    [
+      "05-卷五_连转",
+      "卷五 · 连转"
+    ],
+    [
+      "06-卷六_转后",
+      "卷六 · 转后"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      24,
+      20,
+      34
+    ],
+    "bg2": [
+      56,
+      44,
+      74
+    ],
+    "primary": [
+      190,
+      166,
+      214
+    ],
+    "accent": [
+      178,
+      96,
+      88
+    ],
+    "text": [
+      240,
+      236,
+      246
+    ],
+    "paper": [
+      242,
+      238,
+      246
+    ],
+    "ink": [
+      34,
+      28,
+      44
+    ],
+    "mid": [
+      128,
+      112,
+      146
+    ],
+    "seal": "转"
+  },
+  "tagline": "势不可用尽  ·  转弯留痕  ·  有据可查",
+  "plates_ref": "scripts/series09/plates09.py",
+  "series": "七部读法"
+}

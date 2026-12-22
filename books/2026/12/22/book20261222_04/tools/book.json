@@ -1,0 +1,85 @@
+{
+  "id": "book20261222_04",
+  "title": "小诺读西游记",
+  "subtitle_en": "Nova Reads the Journey to the West · Six Readings of a Road",
+  "subtitle_cn": "路途六记 · 只借刻度，不借人事",
+  "position": "经典新读 · 路途与进程 · 当代原创叙事",
+  "genre": "协叙文（CoNarrative）· 书系叙事体",
+  "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+  "edition": "七部读法书系版 v1.0.0",
+  "ordinal": 99,
+  "volumes": [
+    [
+      "01-卷一_起程",
+      "卷一 · 起程"
+    ],
+    [
+      "02-卷二_问路",
+      "卷二 · 问路"
+    ],
+    [
+      "03-卷三_择路",
+      "卷三 · 择路"
+    ],
+    [
+      "04-卷四_险路",
+      "卷四 · 险路"
+    ],
+    [
+      "05-卷五_同路",
+      "卷五 · 同路"
+    ],
+    [
+      "06-卷六_归程",
+      "卷六 · 归程"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      30,
+      26,
+      18
+    ],
+    "bg2": [
+      66,
+      58,
+      38
+    ],
+    "primary": [
+      218,
+      188,
+      118
+    ],
+    "accent": [
+      166,
+      118,
+      66
+    ],
+    "text": [
+      244,
+      238,
+      222
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "ink": [
+      42,
+      36,
+      24
+    ],
+    "mid": [
+      140,
+      128,
+      96
+    ],
+    "seal": "程"
+  },
+  "tagline": "路要一步一步  ·  关口有据  ·  同行有数",
+  "plates_ref": "scripts/series09/plates09.py",
+  "series": "七部读法"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "book20261222_03",
+  "title": "小诺读水浒传",
+  "subtitle_en": "Nova Reads the Water Margin · Six Readings of a Confluence",
+  "subtitle_cn": "众流六合 · 只借刻度，不借人事",
+  "position": "经典新读 · 众流与聚合 · 当代原创叙事",
+  "genre": "协叙文（CoNarrative）· 书系叙事体",
+  "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+  "edition": "七部读法书系版 v1.0.0",
+  "ordinal": 98,
+  "volumes": [
+    [
+      "01-卷一_细流",
+      "卷一 · 细流"
+    ],
+    [
+      "02-卷二_同途",
+      "卷二 · 同途"
+    ],
+    [
+      "03-卷三_汇聚",
+      "卷三 · 汇聚"
+    ],
+    [
+      "04-卷四_分流",
+      "卷四 · 分流"
+    ],
+    [
+      "05-卷五_共济",
+      "卷五 · 共济"
+    ],
+    [
+      "06-卷六_归海",
+      "卷六 · 归海"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      16,
+      26,
+      42
+    ],
+    "bg2": [
+      34,
+      62,
+      86
+    ],
+    "primary": [
+      122,
+      186,
+      196
+    ],
+    "accent": [
+      72,
+      116,
+      168
+    ],
+    "text": [
+      234,
+      240,
+      244
+    ],
+    "paper": [
+      236,
+      242,
+      246
+    ],
+    "ink": [
+      24,
+      36,
+      52
+    ],
+    "mid": [
+      104,
+      136,
+      160
+    ],
+    "seal": "汇"
+  },
+  "tagline": "流各有源  ·  聚合有价  ·  去向可问",
+  "plates_ref": "scripts/series09/plates09.py",
+  "series": "七部读法"
+}

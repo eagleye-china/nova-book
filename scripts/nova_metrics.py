@@ -22,14 +22,30 @@ _DIGITS = "零一二三四五六七八九"
 
 
 def cn_num(n: int) -> str:
-    """0~99 的汉字数字；越界即报，避免静默产出错误文案。"""
-    if not 0 <= n <= 99:
-        raise ValueError(f"中文数字仅支持 0..99，收到 {n}")
+    """0~999 的汉字数字；越界即报，避免静默产出错误文案。
+
+    12-22 七部立项后书目达 102 部，原 0..99 上限在 sync_metrics 处溢出，
+    按「刻度要改，先改法源」把上限扩到百位；百位后段沿用口语规范：
+    102→一百零二、110→一百一十、120→一百二十、999→九百九十九。
+    """
+    if not 0 <= n <= 999:
+        raise ValueError(f"中文数字仅支持 0..999，收到 {n}")
     if n < 10:
         return _DIGITS[n]
-    tens, ones = divmod(n, 10)
-    head = "十" if tens == 1 else _DIGITS[tens] + "十"
-    return head + (_DIGITS[ones] if ones else "")
+    if n < 100:
+        tens, ones = divmod(n, 10)
+        head = "十" if tens == 1 else _DIGITS[tens] + "十"
+        return head + (_DIGITS[ones] if ones else "")
+    hundreds, rest = divmod(n, 100)
+    head = _DIGITS[hundreds] + "百"
+    if rest == 0:
+        return head
+    if rest < 10:
+        return head + "零" + _DIGITS[rest]
+    if rest < 20:
+        return head + "一十" + (_DIGITS[rest - 10] if rest > 10 else "")
+    tens, ones = divmod(rest, 10)
+    return head + _DIGITS[tens] + "十" + (_DIGITS[ones] if ones else "")
 
 
 @dataclass(frozen=True)

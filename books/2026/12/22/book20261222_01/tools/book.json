@@ -1,0 +1,85 @@
+{
+  "id": "book20261222_01",
+  "title": "小诺读三国演义",
+  "subtitle_en": "Nova Reads the Three Kingdoms · Six Calibrations of a Situation",
+  "subtitle_cn": "局面六观 · 只借刻度，不借人事",
+  "position": "经典新读 · 局面与权衡 · 当代原创叙事",
+  "genre": "协叙文（CoNarrative）· 书系叙事体",
+  "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+  "edition": "七部读法书系版 v1.0.0",
+  "ordinal": 96,
+  "volumes": [
+    [
+      "01-卷一_开局",
+      "卷一 · 开局"
+    ],
+    [
+      "02-卷二_观局",
+      "卷二 · 观局"
+    ],
+    [
+      "03-卷三_入局",
+      "卷三 · 入局"
+    ],
+    [
+      "04-卷四_拆局",
+      "卷四 · 拆局"
+    ],
+    [
+      "05-卷五_持局",
+      "卷五 · 持局"
+    ],
+    [
+      "06-卷六_收局",
+      "卷六 · 收局"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      18,
+      26,
+      30
+    ],
+    "bg2": [
+      40,
+      58,
+      62
+    ],
+    "primary": [
+      198,
+      166,
+      102
+    ],
+    "accent": [
+      168,
+      84,
+      62
+    ],
+    "text": [
+      240,
+      236,
+      222
+    ],
+    "paper": [
+      244,
+      240,
+      228
+    ],
+    "ink": [
+      30,
+      38,
+      34
+    ],
+    "mid": [
+      116,
+      132,
+      120
+    ],
+    "seal": "局"
+  },
+  "tagline": "局有边界  ·  权衡有据  ·  来路可查",
+  "plates_ref": "scripts/series09/plates09.py",
+  "series": "七部读法"
+}

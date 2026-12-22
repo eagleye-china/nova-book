@@ -1,0 +1,85 @@
+{
+  "id": "book20261222_06",
+  "title": "小诺读道德经",
+  "subtitle_en": "Nova Reads the Dao De Jing · Six Readings of Simplicity",
+  "subtitle_cn": "质朴六损 · 只借刻度，不借人事",
+  "position": "经典新读 · 质朴与减法 · 当代原创叙事",
+  "genre": "协叙文（CoNarrative）· 书系叙事体",
+  "scale_ref": "题名刻度约 10 万字 → 六卷三十四章",
+  "edition": "七部读法书系版 v1.0.0",
+  "ordinal": 101,
+  "volumes": [
+    [
+      "01-卷一_见朴",
+      "卷一 · 见朴"
+    ],
+    [
+      "02-卷二_损之",
+      "卷二 · 损之"
+    ],
+    [
+      "03-卷三_守中",
+      "卷三 · 守中"
+    ],
+    [
+      "04-卷四_不争",
+      "卷四 · 不争"
+    ],
+    [
+      "05-卷五_若水",
+      "卷五 · 若水"
+    ],
+    [
+      "06-卷六_归朴",
+      "卷六 · 归朴"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      30,
+      30,
+      28
+    ],
+    "bg2": [
+      62,
+      62,
+      56
+    ],
+    "primary": [
+      214,
+      210,
+      196
+    ],
+    "accent": [
+      140,
+      136,
+      120
+    ],
+    "text": [
+      242,
+      240,
+      232
+    ],
+    "paper": [
+      246,
+      244,
+      236
+    ],
+    "ink": [
+      40,
+      40,
+      36
+    ],
+    "mid": [
+      148,
+      146,
+      136
+    ],
+    "seal": "朴"
+  },
+  "tagline": "少即是够  ·  减到能用  ·  不添虚饰",
+  "plates_ref": "scripts/series09/plates09.py",
+  "series": "七部读法"
+}

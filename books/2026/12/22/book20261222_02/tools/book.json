@@ -1,0 +1,85 @@
+{
+  "id": "book20261222_02",
+  "title": "小诺读红楼梦",
+  "subtitle_en": "Nova Reads the Dream of the Red Chamber · Six Readings of a Trace",
+  "subtitle_cn": "旧痕六辨 · 只借刻度，不借人事",
+  "position": "经典新读 · 旧痕与人事 · 当代原创叙事",
+  "genre": "协叙文（CoNarrative）· 书系叙事体",
+  "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+  "edition": "七部读法书系版 v1.0.0",
+  "ordinal": 97,
+  "volumes": [
+    [
+      "01-卷一_旧痕",
+      "卷一 · 旧痕"
+    ],
+    [
+      "02-卷二_寻痕",
+      "卷二 · 寻痕"
+    ],
+    [
+      "03-卷三_辨痕",
+      "卷三 · 辨痕"
+    ],
+    [
+      "04-卷四_留痕",
+      "卷四 · 留痕"
+    ],
+    [
+      "05-卷五_护痕",
+      "卷五 · 护痕"
+    ],
+    [
+      "06-卷六_痕外",
+      "卷六 · 痕外"
+    ]
+  ],
+  "symbol": "glyph",
+  "font_cn": "C:/Windows/Fonts/msyhbd.ttc",
+  "palette": {
+    "bg1": [
+      34,
+      20,
+      26
+    ],
+    "bg2": [
+      70,
+      44,
+      52
+    ],
+    "primary": [
+      214,
+      158,
+      150
+    ],
+    "accent": [
+      150,
+      72,
+      86
+    ],
+    "text": [
+      244,
+      236,
+      230
+    ],
+    "paper": [
+      246,
+      238,
+      232
+    ],
+    "ink": [
+      44,
+      30,
+      34
+    ],
+    "mid": [
+      142,
+      112,
+      118
+    ],
+    "seal": "痕"
+  },
+  "tagline": "痕有来处  ·  人事有凭  ·  不替人断",
+  "plates_ref": "scripts/series09/plates09.py",
+  "series": "七部读法"
+}
