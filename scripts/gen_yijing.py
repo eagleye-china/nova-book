@@ -21,7 +21,7 @@
     python scripts/gen_yijing.py            # 生成全书（幂等，重跑字节一致）
     python scripts/gen_yijing.py --check    # 只读幂等校验，零写盘
 
-边界：状态保持 writing；writing → sealed 须 CSA 拍板。零 commit / push / tag / PyPI。
+边界：状态 sealed（12-23 CSA「请写完」明示拍板，writing → sealed）；封版后仅错字级勘误并经 ERRATA.md 登记。零 commit / push / tag / PyPI。
 """
 
 from __future__ import annotations
@@ -127,7 +127,7 @@ def front_matter() -> dict[str, str]:
             "- 结构：六卷 · 十二章 · 卷首六篇 · 十二幅图版\n"
             "- 文体：协叙文（CoNarrative）\n"
             "- 体量：以 `scripts/wordcount.py` 实测为准\n"
-            "- 状态：著述中（`writing → sealed` 须 CSA 拍板；寄语「封神既定」为品牌立意，非状态声明）\n\n"
+            "- 状态：已封版（12-23 经 CSA 拍板 `writing → sealed`；寄语「封神既定」为品牌立意，非状态声明）\n\n"
             "**原创声明**（见《著书宪法》§3，逐字照录三条绝对禁令）：\n\n"
             "> 不取材：不摘录、不改写、不拼接任何既有作品的文字。\n"
             "> 不改编：不复述既有作品的情节线、人物关系、世界观设定。\n"
@@ -140,8 +140,8 @@ def front_matter() -> dict[str, str]:
             "`scripts/yijing_plates.py` 确定性生成，零外部素材、零随机数、"
             "重跑字节一致；设色只用玄、赭金、青碧、素四族，与封面 palette 同源，"
             "右下角单字朱印「爻」为全书统一落款。\n\n"
-            "**状态声明**：本册处于「著述中」。本地门禁全绿即停手；"
-            "commit / push / tag / PyPI / 站点发布归 CSA 决策，著述流程不代发布。\n"
+            "**状态声明**：本册已封版（12-23 经 CSA 拍板）；封版后仅错字级勘误并经 "
+            "`ERRATA.md` append-only 登记。commit / push / tag / PyPI / 站点发布归 CSA 决策，著述流程不代发布。\n"
         ),
         "开篇寄语.md": (
             "# 开篇寄语 · 为什么要给《易》配十二幅图\n\n"
@@ -318,7 +318,7 @@ def build(check_only: bool) -> int:
         return 0
 
     print(f"✅ 《{BOOK_JSON['title']}》著成：{len(CHAPTERS)} 章 · 卷首 6 篇 · "
-          f"图版 12 幅 · 封面 1 张 · 合订本 1 部（状态：著述中）")
+          f"图版 12 幅 · 封面 1 张 · 合订本 1 部（状态：已封版）")
     return 0
 
 

@@ -8831,7 +8831,7 @@
   },
   "book20261210_01": {
     "target": 15000,
-    "source_total": 19209,
+    "source_total": 19214,
     "source_file_count": 18,
     "gap": 0,
     "reached": true,
@@ -8846,7 +8846,7 @@
       },
       {
         "path": "books/2026/12/10/book20261210_01/00-卷首/02_版权页.md",
-        "han": 445
+        "han": 450
       },
       {
         "path": "books/2026/12/10/book20261210_01/00-卷首/全书纲领.md",
@@ -8911,7 +8911,7 @@
     ],
     "merged": {
       "path": "articles/2026/12/10/book20261210_01_AllInOne.md",
-      "han": 19524
+      "han": 19529
     }
   },
   "book20261222_01": {

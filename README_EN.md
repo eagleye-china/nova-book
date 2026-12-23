@@ -107,7 +107,7 @@ This repository is the open bookstack and publishing pipeline of **Nova AI Press
 | book20261209_03 | *Orders Without Keys* | Interaction engineering · signal evidence · liability bounds | 70,111 / 30,000 | Sealed |
 | book20261209_04 | *A Thousand Threads from One Wheat* | Northwest noodles · craft heritage · contemporary industry | 188,939 / 150,000 | Sealed |
 | book20261209_05 | *A Sure Hand Over the Fire* | Northwest lamb · heat craft · contemporary industry | 187,955 / 150,000 | Sealed |
-| book20261210_01 | *Nova Reads the Book of Changes* | Classic re-reading · six volumes and twelve chapters · one plate per chapter · deterministic vector plates | 19,209 / 15,000 | In writing |
+| book20261210_01 | *Nova Reads the Book of Changes* | Classic re-reading · six volumes and twelve chapters · one plate per chapter · deterministic vector plates | 19,214 / 15,000 | Sealed |
 | book20261222_01 | *Nova Reads the Three Kingdoms* | Classic re-reading · seven readings · situations and balance | 152,273 / 150,000 | Sealed |
 | book20261222_02 | *Nova Reads the Dream of the Red Chamber* | Classic re-reading · seven readings · traces and people | 156,424 / 150,000 | Sealed |
 | book20261222_03 | *Nova Reads the Water Margin* | Classic re-reading · seven readings · convergence and assembly | 152,895 / 150,000 | Sealed |
