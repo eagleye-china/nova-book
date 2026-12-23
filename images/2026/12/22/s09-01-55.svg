@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="一架天平两盘各悬一枚同形小点，三格纸旁两页空白相对，空框一页仍空在线外、盘外一枚浅页角悬空、承接未认">
+<title>一架天平两盘各悬一枚同形小点，三格纸旁两页空白相对，空框一页仍空在线外、盘外一枚浅页角悬空、承接未认</title>
+
+    <defs>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="17" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a">
+          <feFuncA type="linear" slope="0.05"/>
+        </feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+      <radialGradient id="vig" cx=".5" cy=".46" r=".78">
+        <stop offset="0.55" stop-color="rgba(244,240,228,0)"/>
+        <stop offset="1" stop-color="rgba(116,132,120,0.22)"/>
+      </radialGradient>
+      <linearGradient id="accfade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="rgba(168,84,62,0.3)"/>
+        <stop offset="1" stop-color="rgba(168,84,62,0.02)"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="620" fill="rgba(244,240,228,1.0)" filter="url(#grain)"/>
+<path d="M180 250 H600" stroke="rgba(30,38,34,0.6)" stroke-width="7"/>
+<path d="M390 250 L360 430 H420 Z" fill="rgba(116,132,120,0.3)" stroke="rgba(30,38,34,0.5)" stroke-width="2"/>
+<path d="M240 250 V349" stroke="rgba(30,38,34,0.35)" stroke-width="2"/>
+<path d="M188 349 Q240 389 292 349 Z" fill="rgba(168,84,62,0.38)" stroke="rgba(30,38,34,0.5)" stroke-width="2"/>
+<path d="M540 250 V399" stroke="rgba(30,38,34,0.35)" stroke-width="2"/>
+<path d="M488 399 Q540 439 592 399 Z" fill="rgba(168,84,62,0.38)" stroke="rgba(30,38,34,0.5)" stroke-width="2"/>
+<circle cx="237" cy="171" r="5" fill="rgba(168,84,62,0.35)"/>
+<circle cx="476" cy="162" r="4" fill="rgba(168,84,62,0.35)"/>
+<circle cx="357" cy="168" r="5" fill="rgba(168,84,62,0.35)"/>
+<circle cx="230" cy="158" r="8" fill="rgba(168,84,62,0.35)"/>
+<rect width="900" height="620" fill="url(#vig)"/>
+<rect x="786" y="26" width="88" height="568" fill="rgba(244,240,228,0.94)"/>
+<rect x="26" y="510" width="848" height="84" fill="rgba(244,240,228,0.78)"/>
+<path d="M786 26 V594" stroke="rgba(30,38,34,0.16)" stroke-width="1"/>
+<text x="830" y="150" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(30,38,34,0.72)">空</text><text x="830" y="184" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(30,38,34,0.72)">框</text><text x="830" y="218" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(30,38,34,0.72)">犹</text><text x="830" y="252" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(30,38,34,0.72)">自</text><text x="830" y="286" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(30,38,34,0.72)">空</text>
+<rect x="26" y="26" width="848" height="568" fill="none" stroke="rgba(30,38,34,0.3)" stroke-width="1"/>
+<text x="58" y="556" font-family="serif" font-size="25" fill="rgba(30,38,34,0.88)">一架天平两盘各悬一枚同形小点，三格纸旁两页空白相对，空框一页仍空在线外、盘外一枚浅页角悬空、承接未认</text>
+<text x="58" y="586" font-family="serif" font-size="13" fill="rgba(30,38,34,0.55)">图版 55 · 小诺（Nova）AI 出版社</text>
+<g transform="translate(686 502)"><rect x="0" y="0" width="58" height="58" rx="4" fill="rgba(168,84,62,0.92)"/><rect x="5" y="5" width="48" height="48" rx="2" fill="none" stroke="rgba(244,240,228,0.85)" stroke-width="1.4"/><text x="29" y="41" text-anchor="middle" font-family="serif" font-size="31" fill="rgba(244,240,228,0.95)">局</text></g>
+</svg>

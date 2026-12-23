@@ -10,8 +10,8 @@ from __future__ import annotations
 from importlib import import_module
 from pathlib import Path
 
-AVAILABLE_CHAPTERS = 2   # 当前章节法源数；随连续推进逐章递增，不预编造
-TARGET_CHAPTERS = 34    # 体量刻度对应目标章数（未齐不得宣称完稿）
+AVAILABLE_CHAPTERS = 48   # 当前章节法源数；随连续推进逐章递增，不预编造
+TARGET_CHAPTERS = 50    # 体量刻度对应目标章数（未齐不得宣称完稿）
 PLANNED_HAN = 100000
 CHAPTERS_GLOB = "b07c[0-9][0-9].py"
 
@@ -44,8 +44,8 @@ BOOK = {
     "subtitle_cn": "转圜六法 · 只借刻度，不借人事",
     "position": "经典新读 · 转圜与机变 · 当代原创叙事",
     "genre": "协叙文（CoNarrative）· 书系叙事体",
-    "edition": "七部读法书系版 v1.0.0",
-    "scale_ref": "题名刻度约 10 万字 → 六卷三十四章",
+    "edition": "七部读法书系版 v1.1.0",
+    "scale_ref": "题名刻度约 10 万字 → 六卷五十章",
     "tagline": "势不可用尽  ·  转弯留痕  ·  有据可查",
     "symbol": "转",
     "palette": {

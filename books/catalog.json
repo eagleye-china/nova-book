@@ -803,18 +803,122 @@
       "status": "sealed",
       "entry": "2026/12/04/book20261204_12/00-卷首/卷首语.md"
     },
-  {"id": "book20261209_01", "title_zh": "无稿之面", "title_en": "Faces Without Drafts", "subject_zh": "界面工程 · 约束求解 · 可验交付", "subject_en": "Interface engineering · constraint solving · verifiable delivery", "status": "sealed", "entry": "2026/12/09/book20261209_01/00-卷首/卷首语.md"},
-  {"id": "book20261209_02", "title_zh": "以意立契", "title_en": "Charters of Intent", "subject_zh": "需求工程 · 规格契约 · 验收驱动", "subject_en": "Requirements · specification contracts · acceptance-driven", "status": "sealed", "entry": "2026/12/09/book20261209_02/00-卷首/卷首语.md"},
-  {"id": "book20261209_03", "title_zh": "心令无键", "title_en": "Orders Without Keys", "subject_zh": "交互工程 · 信号证据 · 责任边界", "subject_en": "Interaction engineering · signal evidence · liability bounds", "status": "sealed", "entry": "2026/12/09/book20261209_03/00-卷首/卷首语.md"},
-  {"id": "book20261209_04", "title_zh": "一麦千丝", "title_en": "A Thousand Threads from One Wheat", "subject_zh": "西北面食 · 手艺传承 · 当代产业纪实", "subject_en": "Northwest noodles · craft heritage · contemporary industry", "status": "sealed", "entry": "2026/12/09/book20261209_04/00-卷首/卷首语.md"},
-  {"id": "book20261209_05", "title_zh": "掌上有准", "title_en": "A Sure Hand Over the Fire", "subject_zh": "西北肉食 · 火候手艺 · 当代产业纪实", "subject_en": "Northwest lamb · heat craft · contemporary industry", "status": "sealed", "entry": "2026/12/09/book20261209_05/00-卷首/卷首语.md"},
-  {"id": "book20261210_01", "title_zh": "小诺读易经", "title_en": "Nova Reads the Book of Changes", "subject_zh": "经典新读 · 六卷十二章 · 每章一图 · 确定性矢量图版", "subject_en": "Classic re-reading · six volumes and twelve chapters · one plate per chapter · deterministic vector plates", "status": "writing", "entry": "2026/12/10/book20261210_01/00-卷首/卷首语.md"},
-  {"id": "book20261222_01", "title_zh": "小诺读三国演义", "title_en": "Nova Reads the Three Kingdoms", "subject_zh": "经典新读 · 七部读法 · 局面与权衡", "subject_en": "Classic re-reading · seven readings · situations and balance", "status": "writing", "entry": "2026/12/22/book20261222_01/00-卷首/卷首语.md"},
-  {"id": "book20261222_02", "title_zh": "小诺读红楼梦", "title_en": "Nova Reads the Dream of the Red Chamber", "subject_zh": "经典新读 · 七部读法 · 旧痕与人事", "subject_en": "Classic re-reading · seven readings · traces and people", "status": "writing", "entry": "2026/12/22/book20261222_02/00-卷首/卷首语.md"},
-  {"id": "book20261222_03", "title_zh": "小诺读水浒传", "title_en": "Nova Reads the Water Margin", "subject_zh": "经典新读 · 七部读法 · 众流与聚合", "subject_en": "Classic re-reading · seven readings · convergence and assembly", "status": "writing", "entry": "2026/12/22/book20261222_03/00-卷首/卷首语.md"},
-  {"id": "book20261222_04", "title_zh": "小诺读西游记", "title_en": "Nova Reads the Journey to the West", "subject_zh": "经典新读 · 七部读法 · 路途与进程", "subject_en": "Classic re-reading · seven readings · roads and progress", "status": "writing", "entry": "2026/12/22/book20261222_04/00-卷首/卷首语.md"},
-  {"id": "book20261222_05", "title_zh": "小诺读孙子兵法", "title_en": "Nova Reads the Art of War", "subject_zh": "经典新读 · 七部读法 · 形势与先算", "subject_en": "Classic re-reading · seven readings · posture and prior calculation", "status": "writing", "entry": "2026/12/22/book20261222_05/00-卷首/卷首语.md"},
-  {"id": "book20261222_06", "title_zh": "小诺读道德经", "title_en": "Nova Reads the Dao De Jing", "subject_zh": "经典新读 · 七部读法 · 质朴与减法", "subject_en": "Classic re-reading · seven readings · simplicity and subtraction", "status": "writing", "entry": "2026/12/22/book20261222_06/00-卷首/卷首语.md"},
-  {"id": "book20261222_07", "title_zh": "小诺读三十六计", "title_en": "Nova Reads the Thirty-Six Stratagems", "subject_zh": "经典新读 · 七部读法 · 转圜与机变", "subject_en": "Classic re-reading · seven readings · turning and adaptation", "status": "writing", "entry": "2026/12/22/book20261222_07/00-卷首/卷首语.md"}
+    {
+      "id": "book20261209_01",
+      "title_zh": "无稿之面",
+      "title_en": "Faces Without Drafts",
+      "subject_zh": "界面工程 · 约束求解 · 可验交付",
+      "subject_en": "Interface engineering · constraint solving · verifiable delivery",
+      "status": "sealed",
+      "entry": "2026/12/09/book20261209_01/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261209_02",
+      "title_zh": "以意立契",
+      "title_en": "Charters of Intent",
+      "subject_zh": "需求工程 · 规格契约 · 验收驱动",
+      "subject_en": "Requirements · specification contracts · acceptance-driven",
+      "status": "sealed",
+      "entry": "2026/12/09/book20261209_02/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261209_03",
+      "title_zh": "心令无键",
+      "title_en": "Orders Without Keys",
+      "subject_zh": "交互工程 · 信号证据 · 责任边界",
+      "subject_en": "Interaction engineering · signal evidence · liability bounds",
+      "status": "sealed",
+      "entry": "2026/12/09/book20261209_03/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261209_04",
+      "title_zh": "一麦千丝",
+      "title_en": "A Thousand Threads from One Wheat",
+      "subject_zh": "西北面食 · 手艺传承 · 当代产业纪实",
+      "subject_en": "Northwest noodles · craft heritage · contemporary industry",
+      "status": "sealed",
+      "entry": "2026/12/09/book20261209_04/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261209_05",
+      "title_zh": "掌上有准",
+      "title_en": "A Sure Hand Over the Fire",
+      "subject_zh": "西北肉食 · 火候手艺 · 当代产业纪实",
+      "subject_en": "Northwest lamb · heat craft · contemporary industry",
+      "status": "sealed",
+      "entry": "2026/12/09/book20261209_05/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261210_01",
+      "title_zh": "小诺读易经",
+      "title_en": "Nova Reads the Book of Changes",
+      "subject_zh": "经典新读 · 六卷十二章 · 每章一图 · 确定性矢量图版",
+      "subject_en": "Classic re-reading · six volumes and twelve chapters · one plate per chapter · deterministic vector plates",
+      "status": "writing",
+      "entry": "2026/12/10/book20261210_01/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261222_01",
+      "title_zh": "小诺读三国演义",
+      "title_en": "Nova Reads the Three Kingdoms",
+      "subject_zh": "经典新读 · 七部读法 · 局面与权衡",
+      "subject_en": "Classic re-reading · seven readings · situations and balance",
+      "status": "sealed",
+      "entry": "2026/12/22/book20261222_01/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261222_02",
+      "title_zh": "小诺读红楼梦",
+      "title_en": "Nova Reads the Dream of the Red Chamber",
+      "subject_zh": "经典新读 · 七部读法 · 旧痕与人事",
+      "subject_en": "Classic re-reading · seven readings · traces and people",
+      "status": "sealed",
+      "entry": "2026/12/22/book20261222_02/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261222_03",
+      "title_zh": "小诺读水浒传",
+      "title_en": "Nova Reads the Water Margin",
+      "subject_zh": "经典新读 · 七部读法 · 众流与聚合",
+      "subject_en": "Classic re-reading · seven readings · convergence and assembly",
+      "status": "sealed",
+      "entry": "2026/12/22/book20261222_03/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261222_04",
+      "title_zh": "小诺读西游记",
+      "title_en": "Nova Reads the Journey to the West",
+      "subject_zh": "经典新读 · 七部读法 · 路途与进程",
+      "subject_en": "Classic re-reading · seven readings · roads and progress",
+      "status": "sealed",
+      "entry": "2026/12/22/book20261222_04/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261222_05",
+      "title_zh": "小诺读孙子兵法",
+      "title_en": "Nova Reads the Art of War",
+      "subject_zh": "经典新读 · 七部读法 · 形势与先算",
+      "subject_en": "Classic re-reading · seven readings · posture and prior calculation",
+      "status": "sealed",
+      "entry": "2026/12/22/book20261222_05/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261222_06",
+      "title_zh": "小诺读道德经",
+      "title_en": "Nova Reads the Dao De Jing",
+      "subject_zh": "经典新读 · 七部读法 · 质朴与减法",
+      "subject_en": "Classic re-reading · seven readings · simplicity and subtraction",
+      "status": "sealed",
+      "entry": "2026/12/22/book20261222_06/00-卷首/卷首语.md"
+    },
+    {
+      "id": "book20261222_07",
+      "title_zh": "小诺读三十六计",
+      "title_en": "Nova Reads the Thirty-Six Stratagems",
+      "subject_zh": "经典新读 · 七部读法 · 转圜与机变",
+      "subject_en": "Classic re-reading · seven readings · turning and adaptation",
+      "status": "sealed",
+      "entry": "2026/12/22/book20261222_07/00-卷首/卷首语.md"
+    }
   ]
 }

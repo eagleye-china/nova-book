@@ -129,7 +129,9 @@ def build() -> Path:
     y = _flow(d, y, [META["edition"]], f_ed, (*TEXT, 110), 34, "版次", spans)
 
     # 防回归硬闸：任一相邻文字块重叠 / 越出安全下界即失败，不落盘。
-    for (la, _a0, a1), (lb, b0, _b1) in zip(spans, spans[1:]):
+    for i in range(len(spans) - 1):
+        la, _a0, a1 = spans[i]
+        lb, b0, _b1 = spans[i + 1]
         if b0 < a1 - 1:
             raise SystemExit(f"[FAIL] 封面文字叠压：{la} → {lb}（{a1:.0f} > {b0:.0f}）")
     if y > SAFE_BOTTOM:

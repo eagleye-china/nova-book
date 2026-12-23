@@ -10,8 +10,8 @@ from __future__ import annotations
 from importlib import import_module
 from pathlib import Path
 
-AVAILABLE_CHAPTERS = 3   # 当前章节法源数；随连续推进逐章递增，不预编造
-TARGET_CHAPTERS = 50    # 体量刻度对应目标章数（未齐不得宣称完稿）
+AVAILABLE_CHAPTERS = 64   # 当前章节法源数；随连续推进逐章递增，不预编造
+TARGET_CHAPTERS = 72    # 体量刻度对应目标章数（未齐不得宣称完稿）
 PLANNED_HAN = 150000
 CHAPTERS_GLOB = "b02c[0-9][0-9].py"
 
@@ -44,8 +44,8 @@ BOOK = {
     "subtitle_cn": "旧痕六辨 · 只借刻度，不借人事",
     "position": "经典新读 · 旧痕与人事 · 当代原创叙事",
     "genre": "协叙文（CoNarrative）· 书系叙事体",
-    "edition": "七部读法书系版 v1.0.0",
-    "scale_ref": "题名刻度约 15 万字 → 六卷五十章",
+    "edition": "七部读法书系版 v1.1.0",
+    "scale_ref": "题名刻度约 15 万字 → 六卷七十二章",
     "tagline": "痕有来处  ·  人事有凭  ·  不替人断",
     "symbol": "痕",
     "palette": {

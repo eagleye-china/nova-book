@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="一组不等距等高线，纸面正面六个浅字位旁一枚空日子位，空位不落墨，线外无起笔人签">
+<title>一组不等距等高线，纸面正面六个浅字位旁一枚空日子位，空位不落墨，线外无起笔人签</title>
+
+    <defs>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="17" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+        <feComponentTransfer in="g" result="a">
+          <feFuncA type="linear" slope="0.05"/>
+        </feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="a" mode="multiply"/>
+      </filter>
+      <radialGradient id="vig" cx=".5" cy=".46" r=".78">
+        <stop offset="0.55" stop-color="rgba(236,244,236,0)"/>
+        <stop offset="1" stop-color="rgba(104,146,126,0.22)"/>
+      </radialGradient>
+      <linearGradient id="accfade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="rgba(86,134,112,0.3)"/>
+        <stop offset="1" stop-color="rgba(86,134,112,0.02)"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="620" fill="rgba(236,244,236,1.0)" filter="url(#grain)"/>
+<path d="M60 220 Q200 206 340 220 T620 220 L620 238" fill="none" stroke="rgba(104,146,126,0.3)" stroke-width="2"/>
+<path d="M60 250 Q200 229 340 250 T620 250 L620 268" fill="none" stroke="rgba(104,146,126,0.35)" stroke-width="2"/>
+<path d="M60 280 Q200 252 340 280 T620 280 L620 298" fill="none" stroke="rgba(104,146,126,0.4)" stroke-width="2"/>
+<path d="M60 310 Q200 275 340 310 T620 310 L620 328" fill="none" stroke="rgba(104,146,126,0.3)" stroke-width="2"/>
+<path d="M60 340 Q200 298 340 340 T620 340 L620 358" fill="none" stroke="rgba(104,146,126,0.35)" stroke-width="2"/>
+<path d="M60 370 Q200 321 340 370 T620 370 L620 388" fill="none" stroke="rgba(104,146,126,0.4)" stroke-width="2"/>
+<path d="M60 400 Q200 344 340 400 T620 400 L620 418" fill="none" stroke="rgba(104,146,126,0.3)" stroke-width="2"/>
+<path d="M620 210 V400" stroke="rgba(86,134,112,0.65)" stroke-width="6"/>
+<circle cx="571" cy="234" r="6" fill="rgba(86,134,112,0.35)"/>
+<circle cx="454" cy="240" r="4" fill="rgba(86,134,112,0.35)"/>
+<circle cx="555" cy="476" r="3" fill="rgba(86,134,112,0.35)"/>
+<circle cx="163" cy="332" r="6" fill="rgba(86,134,112,0.35)"/>
+<circle cx="292" cy="295" r="6" fill="rgba(86,134,112,0.35)"/>
+<circle cx="106" cy="282" r="3" fill="rgba(86,134,112,0.35)"/>
+<rect width="900" height="620" fill="url(#vig)"/>
+<rect x="786" y="26" width="88" height="568" fill="rgba(236,244,236,0.94)"/>
+<rect x="26" y="510" width="848" height="84" fill="rgba(236,244,236,0.78)"/>
+<path d="M786 26 V594" stroke="rgba(24,40,34,0.16)" stroke-width="1"/>
+<text x="830" y="150" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(24,40,34,0.72)">假</text><text x="830" y="184" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(24,40,34,0.72)">设</text><text x="830" y="218" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(24,40,34,0.72)">日</text><text x="830" y="252" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(24,40,34,0.72)">已</text><text x="830" y="286" font-family="serif" font-size="27" text-anchor="middle" fill="rgba(24,40,34,0.72)">过</text>
+<rect x="26" y="26" width="848" height="568" fill="none" stroke="rgba(24,40,34,0.3)" stroke-width="1"/>
+<text x="58" y="556" font-family="serif" font-size="25" fill="rgba(24,40,34,0.88)">一组不等距等高线，纸面正面六个浅字位旁一枚空日子位，空位不落墨，线外无起笔人签</text>
+<text x="58" y="586" font-family="serif" font-size="13" fill="rgba(24,40,34,0.55)">图版 20 · 小诺（Nova）AI 出版社</text>
+<g transform="translate(686 502)"><rect x="0" y="0" width="58" height="58" rx="4" fill="rgba(86,134,112,0.92)"/><rect x="5" y="5" width="48" height="48" rx="2" fill="none" stroke="rgba(236,244,236,0.85)" stroke-width="1.4"/><text x="29" y="41" text-anchor="middle" font-family="serif" font-size="31" fill="rgba(236,244,236,0.95)">势</text></g>
+</svg>
