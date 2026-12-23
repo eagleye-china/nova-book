@@ -10,7 +10,7 @@ from __future__ import annotations
 from importlib import import_module
 from pathlib import Path
 
-AVAILABLE_CHAPTERS = 48   # 当前章节法源数；随连续推进逐章递增，不预编造
+AVAILABLE_CHAPTERS = 49   # 当前章节法源数；随连续推进逐章递增，不预编造
 TARGET_CHAPTERS = 50    # 体量刻度对应目标章数（未齐不得宣称完稿）
 PLANNED_HAN = 100000
 CHAPTERS_GLOB = "b06c[0-9][0-9].py"

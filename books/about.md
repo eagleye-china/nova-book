@@ -5,7 +5,7 @@
 <!-- AUTOGEN:HEADLINE:BEGIN -->
 > **小诺（Nova）AI 出版社**（Nova AI Press）· 人机共创 · 开源认知底座
 >
-> 企业级电子书库 **一百零二部** · 实测 **5,720,432 汉字** · **101 部已封版 · 1 部著述中**
+> 企业级电子书库 **一百零二部** · 实测 **5,734,467 汉字** · **101 部已封版 · 1 部著述中**
 <!-- AUTOGEN:HEADLINE:END -->
 
 ## 社名与署名
@@ -34,7 +34,7 @@
 | 项 | 现值 | 唯一事实源 |
 | --- | --- | --- |
 | 书目 | 102 部 | `books/catalog.json` |
-| 实测汉字 | 5,720,432 | `reports/wordcount.json` 逐部 `source_total` 合计 |
+| 实测汉字 | 5,734,467 | `reports/wordcount.json` 逐部 `source_total` 合计 |
 | 已封版 | 101 部 | `catalog.json` → `status=sealed` |
 | 著述中 | 1 部 | — |
 | 字数口径 | `[一-龥]` 命中数，不含标点、英文、数字与代码 | `scripts/wordcount.py` |

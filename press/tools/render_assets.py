@@ -237,9 +237,12 @@ def render() -> None:
     rows, m = load_rows()
     max_han = max(r["han"] for r in rows)
     SPINES.mkdir(parents=True, exist_ok=True)
-    # 书名进入文件名：改名后旧文件必须一并退场，否则 spines/ 会残留两代书脊。
+    # 书名进入文件名：只让事实源之外的孤儿书脊退场；同名文件走覆盖写，零批量删除。
+    wanted = {f"{safe_name(row)}.svg" for row in rows} | {
+        f"{safe_name(row)}.png" for row in rows
+    }
     for stale in SPINES.glob("*"):
-        if stale.suffix in {".svg", ".png"}:
+        if stale.suffix in {".svg", ".png"} and stale.name not in wanted:
             stale.unlink()
 
     for row in rows:

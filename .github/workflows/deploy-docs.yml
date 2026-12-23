@@ -9,6 +9,8 @@ on:
     branches: [main]
     paths:
       - "books/**"
+      - "press/**"
+      - "reports/**"
       - "docs/hooks.py"
       - "mkdocs.yml"
       - ".github/workflows/deploy-docs.yml"

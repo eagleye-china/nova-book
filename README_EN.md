@@ -108,13 +108,13 @@ This repository is the open bookstack and publishing pipeline of **Nova AI Press
 | book20261209_04 | *A Thousand Threads from One Wheat* | Northwest noodles · craft heritage · contemporary industry | 188,939 / 150,000 | Sealed |
 | book20261209_05 | *A Sure Hand Over the Fire* | Northwest lamb · heat craft · contemporary industry | 187,955 / 150,000 | Sealed |
 | book20261210_01 | *Nova Reads the Book of Changes* | Classic re-reading · six volumes and twelve chapters · one plate per chapter · deterministic vector plates | 19,209 / 15,000 | In writing |
-| book20261222_01 | *Nova Reads the Three Kingdoms* | Classic re-reading · seven readings · situations and balance | 150,277 / 150,000 | Sealed |
-| book20261222_02 | *Nova Reads the Dream of the Red Chamber* | Classic re-reading · seven readings · traces and people | 154,515 / 150,000 | Sealed |
-| book20261222_03 | *Nova Reads the Water Margin* | Classic re-reading · seven readings · convergence and assembly | 151,222 / 150,000 | Sealed |
-| book20261222_04 | *Nova Reads the Journey to the West* | Classic re-reading · seven readings · roads and progress | 152,045 / 150,000 | Sealed |
-| book20261222_05 | *Nova Reads the Art of War* | Classic re-reading · seven readings · posture and prior calculation | 110,104 / 100,000 | Sealed |
-| book20261222_06 | *Nova Reads the Dao De Jing* | Classic re-reading · seven readings · simplicity and subtraction | 106,121 / 100,000 | Sealed |
-| book20261222_07 | *Nova Reads the Thirty-Six Stratagems* | Classic re-reading · seven readings · turning and adaptation | 106,674 / 100,000 | Sealed |
+| book20261222_01 | *Nova Reads the Three Kingdoms* | Classic re-reading · seven readings · situations and balance | 152,273 / 150,000 | Sealed |
+| book20261222_02 | *Nova Reads the Dream of the Red Chamber* | Classic re-reading · seven readings · traces and people | 156,424 / 150,000 | Sealed |
+| book20261222_03 | *Nova Reads the Water Margin* | Classic re-reading · seven readings · convergence and assembly | 152,895 / 150,000 | Sealed |
+| book20261222_04 | *Nova Reads the Journey to the West* | Classic re-reading · seven readings · roads and progress | 153,754 / 150,000 | Sealed |
+| book20261222_05 | *Nova Reads the Art of War* | Classic re-reading · seven readings · posture and prior calculation | 112,431 / 100,000 | Sealed |
+| book20261222_06 | *Nova Reads the Dao De Jing* | Classic re-reading · seven readings · simplicity and subtraction | 108,315 / 100,000 | Sealed |
+| book20261222_07 | *Nova Reads the Thirty-Six Stratagems* | Classic re-reading · seven readings · turning and adaptation | 108,901 / 100,000 | Sealed |
 <!-- CATALOG:END -->
 
 ## Positioning

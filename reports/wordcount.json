@@ -8916,10 +8916,10 @@
   },
   "book20261222_01": {
     "target": 150000,
-    "source_total": 149198,
-    "source_file_count": 67,
-    "gap": 802,
-    "reached": false,
+    "source_total": 152273,
+    "source_file_count": 68,
+    "gap": 0,
+    "reached": true,
     "files": [
       {
         "path": "books/2026/12/22/book20261222_01/00-卷首/00_封面.md",
@@ -8935,7 +8935,7 @@
       },
       {
         "path": "books/2026/12/22/book20261222_01/00-卷首/全书纲领.md",
-        "han": 3358
+        "han": 3432
       },
       {
         "path": "books/2026/12/22/book20261222_01/00-卷首/卷首语.md",
@@ -9188,17 +9188,21 @@
       {
         "path": "books/2026/12/22/book20261222_01/05-卷五_持局/第61章_记录簿挪了便签约二十日还算不算.md",
         "han": 3089
+      },
+      {
+        "path": "books/2026/12/22/book20261222_01/05-卷五_持局/第62章_便签不算了隔四日看法还看不看.md",
+        "han": 3001
       }
     ],
     "merged": {
       "path": "articles/2026/12/22/book20261222_01_AllInOne.md",
-      "han": 150483
+      "han": 153580
     }
   },
   "book20261222_02": {
     "target": 150000,
-    "source_total": 153392,
-    "source_file_count": 70,
+    "source_total": 156424,
+    "source_file_count": 71,
     "gap": 0,
     "reached": true,
     "files": [
@@ -9216,7 +9220,7 @@
       },
       {
         "path": "books/2026/12/22/book20261222_02/00-卷首/全书纲领.md",
-        "han": 3647
+        "han": 3710
       },
       {
         "path": "books/2026/12/22/book20261222_02/00-卷首/卷首语.md",
@@ -9481,17 +9485,21 @@
       {
         "path": "books/2026/12/22/book20261222_02/05-卷五_护痕/第64章_空位不白回声弧还画不画.md",
         "han": 3104
+      },
+      {
+        "path": "books/2026/12/22/book20261222_02/05-卷五_护痕/第65章_回声弧不画旧人还翻不翻.md",
+        "han": 2969
       }
     ],
     "merged": {
       "path": "articles/2026/12/22/book20261222_02_AllInOne.md",
-      "han": 154709
+      "han": 157760
     }
   },
   "book20261222_03": {
     "target": 150000,
-    "source_total": 150002,
-    "source_file_count": 70,
+    "source_total": 152895,
+    "source_file_count": 71,
     "gap": 0,
     "reached": true,
     "files": [
@@ -9509,7 +9517,7 @@
       },
       {
         "path": "books/2026/12/22/book20261222_03/00-卷首/全书纲领.md",
-        "han": 3609
+        "han": 3667
       },
       {
         "path": "books/2026/12/22/book20261222_03/00-卷首/卷首语.md",
@@ -9774,17 +9782,21 @@
       {
         "path": "books/2026/12/22/book20261222_03/05-卷五_共济/第64章_另起一回认领账还白不白.md",
         "han": 2991
+      },
+      {
+        "path": "books/2026/12/22/book20261222_03/05-卷五_共济/第65章_认领账不白断痕还画不画.md",
+        "han": 2835
       }
     ],
     "merged": {
       "path": "articles/2026/12/22/book20261222_03_AllInOne.md",
-      "han": 151313
+      "han": 154225
     }
   },
   "book20261222_04": {
     "target": 150000,
-    "source_total": 150791,
-    "source_file_count": 70,
+    "source_total": 153754,
+    "source_file_count": 71,
     "gap": 0,
     "reached": true,
     "files": [
@@ -9802,7 +9814,7 @@
       },
       {
         "path": "books/2026/12/22/book20261222_04/00-卷首/全书纲领.md",
-        "han": 3668
+        "han": 3729
       },
       {
         "path": "books/2026/12/22/book20261222_04/00-卷首/卷首语.md",
@@ -10067,17 +10079,21 @@
       {
         "path": "books/2026/12/22/book20261222_04/05-卷五_同路/第64章_算起桩了同形浅印还同不同形.md",
         "han": 3046
+      },
+      {
+        "path": "books/2026/12/22/book20261222_04/05-卷五_同路/第65章_浅印不同形里程桩还排不排.md",
+        "han": 2902
       }
     ],
     "merged": {
       "path": "articles/2026/12/22/book20261222_04_AllInOne.md",
-      "han": 152092
+      "han": 155075
     }
   },
   "book20261222_05": {
     "target": 100000,
-    "source_total": 109511,
-    "source_file_count": 54,
+    "source_total": 112431,
+    "source_file_count": 55,
     "gap": 0,
     "reached": true,
     "files": [
@@ -10095,7 +10111,7 @@
       },
       {
         "path": "books/2026/12/22/book20261222_05/00-卷首/全书纲领.md",
-        "han": 2593
+        "han": 2657
       },
       {
         "path": "books/2026/12/22/book20261222_05/00-卷首/卷首语.md",
@@ -10107,7 +10123,7 @@
       },
       {
         "path": "books/2026/12/22/book20261222_05/01-卷一_先算/第01章_三处站不住的假设.md",
-        "han": 2833
+        "han": 2836
       },
       {
         "path": "books/2026/12/22/book20261222_05/02-卷二_量势/第02章_连写都没写过的那件事.md",
@@ -10296,17 +10312,21 @@
       {
         "path": "books/2026/12/22/book20261222_05/05-卷五_变势/第48章_两格并了端还叫不叫两端.md",
         "han": 2141
+      },
+      {
+        "path": "books/2026/12/22/book20261222_05/05-卷五_变势/第49章_两端改了称两格还叫不叫两格.md",
+        "han": 2853
       }
     ],
     "merged": {
       "path": "articles/2026/12/22/book20261222_05_AllInOne.md",
-      "han": 110515
+      "han": 113456
     }
   },
   "book20261222_06": {
     "target": 100000,
-    "source_total": 105563,
-    "source_file_count": 54,
+    "source_total": 108315,
+    "source_file_count": 55,
     "gap": 0,
     "reached": true,
     "files": [
@@ -10324,7 +10344,7 @@
       },
       {
         "path": "books/2026/12/22/book20261222_06/00-卷首/全书纲领.md",
-        "han": 2627
+        "han": 2683
       },
       {
         "path": "books/2026/12/22/book20261222_06/00-卷首/卷首语.md",
@@ -10336,7 +10356,7 @@
       },
       {
         "path": "books/2026/12/22/book20261222_06/01-卷一_见朴/第01章_删掉三块屏.md",
-        "han": 2721
+        "han": 2726
       },
       {
         "path": "books/2026/12/22/book20261222_06/02-卷二_损之/第02章_什么才配往里写.md",
@@ -10525,17 +10545,21 @@
       {
         "path": "books/2026/12/22/book20261222_06/05-卷五_若水/第48章_素碗翻了过来答位还空不空.md",
         "han": 2010
+      },
+      {
+        "path": "books/2026/12/22/book20261222_06/05-卷五_若水/第49章_答位空着素碗要不要翻回.md",
+        "han": 2691
       }
     ],
     "merged": {
       "path": "articles/2026/12/22/book20261222_06_AllInOne.md",
-      "han": 106550
+      "han": 109321
     }
   },
   "book20261222_07": {
     "target": 100000,
-    "source_total": 106057,
-    "source_file_count": 54,
+    "source_total": 108901,
+    "source_file_count": 55,
     "gap": 0,
     "reached": true,
     "files": [
@@ -10553,7 +10577,7 @@
       },
       {
         "path": "books/2026/12/22/book20261222_07/00-卷首/全书纲领.md",
-        "han": 2600
+        "han": 2658
       },
       {
         "path": "books/2026/12/22/book20261222_07/00-卷首/卷首语.md",
@@ -10754,11 +10778,15 @@
       {
         "path": "books/2026/12/22/book20261222_07/05-卷五_连转/第48章_两摞并一处折线还折不折.md",
         "han": 2023
+      },
+      {
+        "path": "books/2026/12/22/book20261222_07/05-卷五_连转/第49章_折线直了两摞还各依一侧吗.md",
+        "han": 2786
       }
     ],
     "merged": {
       "path": "articles/2026/12/22/book20261222_07_AllInOne.md",
-      "han": 107054
+      "han": 109918
     }
   }
 }

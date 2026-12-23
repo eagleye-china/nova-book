@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="67" height="860" viewBox="0 0 67 860" role="img" aria-label="第 80 部《暗码无光》书脊">
+<defs>
+<linearGradient id="bg80" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#26307A"/>
+<stop offset="55%" stop-color="#141A4A"/>
+<stop offset="100%" stop-color="#0B0E2A"/>
+</linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="66" height="859" rx="3" fill="url(#bg80)" stroke="#5B6EF5" stroke-opacity=".32"/>
+<rect x="0" y="0" width="67" height="4" fill="#2EE6D6"/>
+<path d="M33.5 40 C35.5 50 39.5 54 48.5 58 C39.5 62 35.5 66 33.5 76 C31.5 66 27.5 62 18.5 58 C27.5 54 31.5 50 33.5 40 Z" fill="#5B6EF5"/>
+<circle cx="33.5" cy="58" r="2.6" fill="#FFFFFF"/>
+<text x="33.5" y="104" text-anchor="middle" font-size="12" font-family=""PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif" fill="#FFD54F" letter-spacing="1">80</text>
+<text x="33.5" y="150" text-anchor="middle" font-size="15" font-family=""PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif" fill="#EAF0FF" letter-spacing="1">暗</text>
+<text x="33.5" y="169" text-anchor="middle" font-size="15" font-family=""PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif" fill="#EAF0FF" letter-spacing="1">码</text>
+<text x="33.5" y="188" text-anchor="middle" font-size="15" font-family=""PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif" fill="#EAF0FF" letter-spacing="1">无</text>
+<text x="33.5" y="207" text-anchor="middle" font-size="15" font-family=""PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif" fill="#EAF0FF" letter-spacing="1">光</text>
+<text x="33.5" y="748" text-anchor="middle" font-size="8" font-family=""PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif" fill="#9AA6D6">小诺 著</text>
+<text x="33.5" y="786" text-anchor="middle" font-size="8" font-family="ui-monospace,Consolas,monospace" fill="#2EE6D6">156,318</text>
+<text x="33.5" y="822" text-anchor="middle" font-size="9" font-family=""PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif" fill="#2EE6D6">已封版</text>
+</svg>
