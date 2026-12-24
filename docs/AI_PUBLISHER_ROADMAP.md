@@ -84,6 +84,6 @@ CSA「就按节奏全部落实、完成」后，P1/P2 提案逐项落地如下�
 | #9 | GUI 报表复验 | 结案：`pyside6-env` 离屏 PASS（0 Qt 坏消息、截图无红框）+ `--gui --gui-timeout 2500` rc=0 定时退出；复验衍生改动已恢复 |
 | #10 | 封版清单 | `docs/RELEASE_CHECKLIST.md` 落地（11 项门禁 + CSA 决策打卡栏） |
 | #11 | 在线目录 | 已由 GitHub Pages `books/index.md`（102 部封皮 + 阅读入口 + 打赏红花）实现，非 library 只读页 |
-| #12 | 勘误与季度复核 | `ERRATA.md` append-only 台账已澄清 102 部 / 零勘误；季度复核工具链（`check_standards.py` + `RELEASE_CHECKLIST.md`）就位，排期由 CSA 决定 |
+| #12 | 勘误与季度复核 | `ERRATA.md` append-only 台账已澄清 102 部 / 零勘误；季度复核工具链（`check_all.py` + `check_standards.py` + `RELEASE_CHECKLIST.md`）就位；**排期 2026-12-24 由 CSA 授权小诺代定**：每季度首月 1 日 09:00（GMT+8）自动触发只读复核 + 小结（首次 2027-01-01），四锁与零发布边界不变 |
 
 测试层补齐 `tests/test_press_core.py`（8 项 unittest，纳入 `check_all.py`）；站点 URL 大小写实测纠正见 `docs/GitHub-Pages.md` v1.3。

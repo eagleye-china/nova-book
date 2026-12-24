@@ -46,3 +46,9 @@
 | 站点 Pages 复核 | 待 CSA | | `curl` 带 cache-buster 核原始 HTML 与资源 |
 
 现行基线（2026-12-24）：`nova-book 0.6.0`、102 部全部封版、5,734,472 汉字、ERRATA 零勘误。
+
+## 四、季度复核排期（2026-12-24 由 CSA 授权小诺代定）
+
+- **频率**：每季度首月 1 日 09:00（GMT+8），即 1/4/7/10 月 1 日；首次 **2027-01-01 09:00**（RRULE `FREQ=YEARLY;BYMONTH=1,4,7,10;BYMONTHDAY=1;BYHOUR=9;BYMINUTE=0`）。
+- **动作**（只读核查 + 生成小结，工具链已就位）：`check_all.py` 11 项门禁 → `catalog.json`/`wordcount.json` 账实与 `ERRATA.md` → `standards_registry.json` 11 项标准现行版本（有新版仅如实记录、待 CSA 确认）→ 打卡栏与路线图 §6 → 线上首页带 cache-buster 复核 → 汇总小结追加当日 memory。
+- **边界**：四锁生效，封版正文不做错字级以外改动；零 commit / push / tag / 升版 / PyPI / 站点发布，一切发布权归 CSA；发现漂移只报告、不代修不代推。

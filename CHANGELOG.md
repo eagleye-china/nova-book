@@ -1,6 +1,10 @@
 # Changelog
 所有版本变更记录，遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+**🆕 12-24 11:3x · 推送遗留 17 文件 + 季度复核排期定档（CSA「季度复核排期你先定，先推待推送那 17 个文件」）**：
+**① 推送（CSA 明示授权，唯一破例）**：`ecca1a18..74e3670c` → `main`，17 文件 / 643 插入 / 29 删除（12 改 + 5 新 + `tests/`），即上一轮 P1/P2/P3 全部落地产物；`HEAD=origin/main=74e3670c`。**不 tag、不升版、不 PyPI、不站点发布**，其余边界不变。
+**② 季度复核排期（此前唯一遗留，CSA 授权小诺代定）**：建季度 recurring 排期 `nova-book 季度复核`，RRULE `FREQ=YEARLY;BYMONTH=1,4,7,10;BYMONTHDAY=1;BYHOUR=9;BYMINUTE=0`，每季首月 1 日 09:00（GMT+8），**首次 2027-01-01 09:00**。动作只读：`check_all.py` 11 门禁 → 账实 / `ERRATA.md` → `standards_registry.json` 11 项现行版本（有新版仅记录待 CSA 确认）→ 打卡栏与路线图 §6 → 线上首页 cache-buster 复核 → 小结追加当日 memory；四锁与零 commit/push/tag/升版/PyPI/站点发布边界不变，发现漂移只报告不代修代推。口径固化进 `docs/AI_PUBLISHER_ROADMAP.md` §6 #12 与 `docs/RELEASE_CHECKLIST.md`「四、季度复核排期」。`check_all.py` 复核 11/11 ALL GREEN；这两处账本口径同步留工作树待 CSA push。
+
 **🆕 12-24 11:1x · 遗留清单全部落实（CSA「就按节奏全部落实、完成🤝」；活动项目 nova-book）**：
 **① P1 账实与版权页定性（不破封版四锁）**：`md_checker.py` 登记 `LEGACY_COPYRIGHT_PLACEHOLDERS` 三本早期书 0 字 `02_版权页.md`（`book20261127_01` / `_28_01` / `_29_01`，版权署名已分别见于卷首 `版权页.md` 与 `PROGRESS.md`），定性为「历史重复占位」而非空壳、单独计数披露 → **0 空壳 · 3 处占位**，不回填（会改字数账本）、不删除（会改封版文件树）。`ERRATA.md` 按 append-only 在追加区尾追加「账实更新（2026-12-24，非勘误行）」，既有行逐字不动，澄清「79 部 / 12-04」为历史快照、现 102 部全部封版 / 5,734,472 汉字 / 零勘误。
 **② P2 路线图治理工具落地**：新增 `scripts/_press_core.py`（汉字口径、目录口径、区域派生、封面路径唯一内核），`wordcount.py` / `gen_catalog.py` 薄封装复用、CLI 零回归；新增 `docs/glossary_baseline.json`（15 条真实口径逐条带出处）、`docs/standards_registry.json` + `scripts/check_standards.py`（11/11 附录 B/E 标准引用一致，告警级不阻断）、`docs/RELEASE_CHECKLIST.md`（11 项门禁 + CSA 发布决策打卡栏）、`scripts/check_all.py`（单一门禁入口，11/11 全绿约 12.4 s，退出码 0/1/2）。GUI 报表复验结案：`pyside6-env` 下 `verify_offscreen.py` PASS（Qt 坏消息 0、视觉树 37 QQuickText、1120×780 截图目检无红框/无叠压），`md_checker --book book20261222_01 --gui --gui-timeout 2500` rc=0 定时退出无挂起；复验衍生改动（合订本封面路径、两张 PNG）已恢复，不污染封版产物。
