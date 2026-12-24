@@ -1,6 +1,18 @@
 # Changelog
 所有版本变更记录，遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+**🆕 12-24 10:5x · 打赏列改红花、字数改万字（CSA「1.将状态改为打赏，将爱发电打赏改为一朵红花？2.将实测汉字改为字数（万字），这栏的数字改为万字数值」；活动项目 nova-book）**：
+**① 打赏红花**：`books/index.md` 表头「状态」→「打赏」，单元格文字「爱发电打赏」→ 确定性矢量红花 `books/assets/red-flower.svg`（64×64，五瓣红渐变 + 金蕊，`<img class="nova-flower" width="28" loading="lazy">`，手机 24px），点击仍直达 `https://ifdian.net/a/eagleye168600`，`title` 保留「已封版 · 点击红花爱发电打赏支持创作」。CSS 去掉粉色胶囊，改悬停缩放微转 + 红晕；不依赖 emoji 字体，桌面/微信内置浏览器一致。
+**② 字数（万字）**：表头「实测汉字」→「字数（万字）」，数值由 `source_total / 10000` 保留两位小数派生（如 `53,922 → 5.39`、`825,392 → 82.54`、`100,088 → 10.01`），仍由 `reports/wordcount.json` 唯一事实源派生，零手改。
+**③ 门禁与目检**：`gen_catalog --check` 4/4、`sync_metrics --check` 零漂移、`gen_cover_thumbs --check` 102/102、`check_site_links` 3507 引用断链 0（含 102 处红花 SVG）、ruff 全净；手机 390px 视口实测封皮与红花均真加载、四列表头不换行、数值为万字。
+**④ 边界**：**零 commit / push / tag / 升版 / 站点发布**；改动留工作树待 CSA push。
+
+**🆕 12-24 10:4x · 书目列序对换（打赏在实测汉字之前）+ 手机窄屏排版（CSA 手机实测「封皮图片未显示，将实测汉字与打赏对换位置」；活动项目 nova-book）**：
+**① 列序**：`gen_catalog.py` 的 `books/index.md` 表头由 `书号 | 书名（封皮） | 实测汉字 | 状态` 改为 `书号 | 书名（封皮） | 状态 | 实测汉字`，行值同步对换；仓库三处展示面（README / README_EN / PUBLISHER）不变。
+**② 手机窄屏**：`books/assets/catalog.css` 增 `@media (max-width: 600px)`，封皮 76→56px、单元格与打赏胶囊收紧，390px 视口四列完整不横滚。Playwright 手机视口实测：封皮经 `images/thumbs/...` 从线上 CDN 真加载（`naturalWidth>0`），列序「书号 → 封皮 → 爱发电打赏 → 实测汉字」，目检通过。
+**③ 线上时序（如实）**：CSA 已推送 `d672bf8a`（含 10:3x 路径修复与标语去注脚），CI `51493466121` 于 10:39:58 起仍在构建中，故手机 10:43 所见仍是上一提交 `ac6c96c4` 的 `../images/thumbs/...` 裂图；待该 run 完成后封皮即恢复，本轮列序与窄屏样式须再次 push 后生效。门禁：`gen_catalog --check` 4/4、`sync_metrics --check` 零漂移、`gen_cover_thumbs --check` 102/102、`check_site_links` 3405 引用断链 0、ruff 全净。
+**④ 边界**：**零 commit / push / tag / 升版 / 站点发布**；改动留工作树待 CSA push。
+
 **🆕 12-24 10:3x · 封皮裂图根因修复（站点根相对路径去 `../`）+ 标语去注脚待推送说明（CSA「封皮未正确显示、那句话还在啊！」；活动项目 nova-book）**：
 **① 裂图根因（实测）**：`books/index.md` 渲染在站点根 `/nova-book/`（`index.html`），原 `src="../images/thumbs/...webp"` 被浏览器解析为域名根 `https://eagleye-china.github.io/images/thumbs/...` → **HTTP 404**；正确地址是 `https://eagleye-china.github.io/nova-book/images/thumbs/...` → **HTTP 200**（此前只核了后者，漏掉浏览器相对解析这一层，教训登记）。
 **② 修复**：`scripts/gen_catalog.py::cover_rel()` 改为站点根相对 `images/thumbs/coverYYYYMMDD_NN.webp`（无 `../`），写版重生成 `books/index.md`；`scripts/check_site_links.py::resolve_target()` 增站点根相对前缀 `images/`、`press/` 映射到仓库根，与浏览器在 `/nova-book/` 下解析一致，防止此类裂图回流。浏览器实测（线上 HTML + 站点根 `<base>`）：**102 张 `img.nova-cover`、前 6 张 `naturalWidth=152` 全部真加载**，目检封皮与「爱发电打赏」按钮正常。

@@ -19,20 +19,44 @@
   padding: 0.5rem 0.6rem;
 }
 
-.md-typeset a[href^="https://ifdian.net/"] {
-  display: inline-block;
-  padding: 0.24rem 0.7rem;
-  border-radius: 999px;
-  background: #ff6b9d;
-  color: #fff;
-  font-weight: 600;
+.md-typeset table:not([class]) th:nth-child(3),
+.md-typeset table:not([class]) th:nth-child(4),
+.md-typeset table:not([class]) td:nth-child(4) {
   white-space: nowrap;
+}
+
+.md-typeset a[href^="https://ifdian.net/"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.12rem;
+  border-radius: 999px;
   text-decoration: none;
-  transition: background 0.18s ease, transform 0.18s ease;
+  transition: transform 0.18s ease, filter 0.18s ease;
 }
 
 .md-typeset a[href^="https://ifdian.net/"]:hover {
-  background: #ff477e;
-  color: #fff;
-  transform: translateY(-1px);
+  transform: scale(1.18) rotate(-8deg);
+  filter: drop-shadow(0 3px 8px rgba(239, 59, 91, 0.45));
+}
+
+.md-typeset img.nova-flower {
+  display: block;
+  width: 28px;
+  height: 28px;
+}
+
+@media screen and (max-width: 600px) {
+  .md-typeset table:not([class]) img.nova-cover {
+    width: 56px;
+  }
+
+  .md-typeset table:not([class]) td:nth-child(2) {
+    padding: 0.35rem 0.4rem;
+  }
+
+  .md-typeset img.nova-flower {
+    width: 24px;
+    height: 24px;
+  }
 }

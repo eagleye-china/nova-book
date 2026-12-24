@@ -14,7 +14,7 @@ Status transitions (e.g. drafting -> sealed) still require CSA approval.
 
 Site index (books/index.md) display layer only:
     书名以封皮缩略图呈现（scripts/gen_cover_thumbs.py 派生），点击封皮进入 entry；
-    状态列展示爱发电打赏入口（已封版事实保留在 catalog.json 与悬停提示中，不改状态机）。
+    打赏列以红花图标挂爱发电入口，字数以万字数值呈现（status 仍保留在 catalog.json 与悬停提示中，不改状态机）。
 """
 
 from __future__ import annotations
@@ -33,7 +33,7 @@ STATUS_ZH = {"sealed": "已封版", "writing": "著述中", "selected": "选题"
 STATUS_EN = {"sealed": "Sealed", "writing": "In writing", "selected": "Selected", "checking": "In check"}
 AUTHOR = "小诺（Nova）"
 AFDIAN_URL = "https://ifdian.net/a/eagleye168600"
-AFDIAN_LABEL = "爱发电打赏"
+RED_FLOWER = '<img class="nova-flower" src="assets/red-flower.svg" alt="打赏" width="28" loading="lazy">'
 
 # Markdown region markers; each surface has exactly one CATALOG region,
 # books/index.md additionally has one ENTRIES region.
@@ -232,14 +232,14 @@ def catalog_block(books: list[dict], counts: dict, surface: str) -> str:
             f"{STATUS_ZH[b['status']]} |"
             for b in books
         ]
-    else:  # books/index.md — 书名以封皮呈现，点击封皮进入阅读；状态列挂爱发电打赏
-        head = "| 书号 | 书名（封皮 · 点击进入阅读） | 实测汉字 | 状态 |\n| --- | :---: | ---: | --- |"
+    else:  # books/index.md — 书名以封皮呈现，点击封皮进入阅读；打赏红花 + 字数（万字）
+        head = "| 书号 | 书名（封皮 · 点击进入阅读） | 打赏 | 字数（万字） |\n| --- | :---: | :---: | ---: |"
         rows = [
             f"| `{b['id']}` | "
             f"[<img class=\"nova-cover\" src=\"{cover_rel(b)}\" "
             f"alt=\"《{b['title_zh']}》封面\" width=\"76\" loading=\"lazy\">]({b['entry']}) | "
-            f"{fmt(counts[b['id']]['source_total'])} | "
-            f"[{AFDIAN_LABEL}]({AFDIAN_URL} \"{STATUS_ZH[b['status']]} · 欢迎爱发电打赏支持创作\") |"
+            f"[{RED_FLOWER}]({AFDIAN_URL} \"{STATUS_ZH[b['status']]} · 点击红花爱发电打赏支持创作\") | "
+            f"{counts[b['id']]['source_total'] / 10000:.2f} |"
             for b in books
         ]
     return "\n".join([head, *rows])
