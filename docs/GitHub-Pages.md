@@ -121,7 +121,7 @@ MkDocs 校验器把 `docs_dir=books` 下的 `../../../images/` 判为越界（�
 2. **CSA 审阅**：确认 `mkdocs.yml` / `hooks.py` / `index.md` / `deploy-docs.yml` 四个新增文件与本文档；
 3. **CSA 提交与推送**：`git add && git commit && git push origin main`（T76 CSA 已明示授权小诺代为 commit+push）；
 4. **首次 Pages 设置**：仓库 **Settings → Pages → Build and deployment → Source 选 `GitHub Actions`**（不是 `Deploy from a branch`；本工作流用官方 Actions 部署，无需 `gh-pages` 分支）；
-5. **自动部署**：push 触发工作流 → build（strict + 链接门禁）→ deploy；约两分钟后访问 `https://eagleye-china.github.io/Nova-Book/`；
+5. **自动部署**：push 触发工作流 → build（strict + 链接门禁）→ deploy；约两分钟后访问 `https://eagleye-china.github.io/nova-book/`；
 6. **验收**：首页七书书目可见、侧边栏目录完整、搜索可用、明暗切换正常、封面/画廊图不裂。
 
 **回退**：Pages 设置切回 `Deploy from a branch` 或禁用工作流即可；本地 `mkdocs build` 始终可离线重建，站点内容无状态依赖。
@@ -130,7 +130,7 @@ MkDocs 校验器把 `docs_dir=books` 下的 `../../../images/` 判为越界（�
 
 ## 六、验收清单（CSA 发布后逐项确认）
 
-- [ ] `https://eagleye-china.github.io/Nova-Book/` 返回 200 且首页显示七书；
+- [ ] `https://eagleye-china.github.io/nova-book/` 返回 200 且首页显示七书；
 - [ ] 侧边栏含七书卷目录，章节点击可达；
 - [ ] 搜索框输入「契约」「铝电解」「QML」有结果；
 - [ ] 明暗切换生效、代码块复制按钮可用；
@@ -156,3 +156,4 @@ MkDocs 校验器把 `docs_dir=books` 下的 `../../../images/` 判为越界（�
 | v1.0 | 2026-12-01 T73 | 首版封版：七书事实基线、hook 图片注入、独立链接门禁、官方 Pages Actions、五道门禁实测全绿 |
 | v1.1 | 2026-12-01 T76 | 新增书目自动同步：`books/catalog.json` 单一事实源 + `scripts/gen_catalog.py --check` 门禁接入 CI；四处展示面（README 中英 / PUBLISHER / index）七书同源，旧字数 53,858 / 825,404 校准为实测 53,922 / 825,392；`site_url` 大写 `Nova-Book` 修正 |
 | v1.2 | 2026-12-02 T80 | CSA 拍板四部新书封版（`book20261201_02`~`_05` 状态 `writing → sealed`）+ 按 `list-of-books-authored/清单01.md` 著成十部书系（`book20261202_01`~`_10`）；书目 11 → **21 部**、实测汉字 1,295,067 → **1,536,219**；`mkdocs.yml site_description` 同步校准；四处展示面由 `gen_catalog.py` 派生；工作室 UI 徽标寄语按 `docs/PUBLISH.md` §10.5 同步。**正文「七书事实基线」为 T73 时点史料、逐字不回改；现行书目基线一律以 `books/catalog.json` + `reports/wordcount.json` 磁盘事实为准。** |
+| v1.3 | 2026-12-24 | **Pages 路径大小写实测纠正**：`https://eagleye-china.github.io/Nova-Book/` 实测 **404**、`/nova-book/` 实测 **200**（GitHub Pages 路径大小写敏感，与仓库名大小写不敏感不是一回事）。`mkdocs.yml` 的 `site_url` / `repo_url` 与本文发布流程、验收清单 URL 统一为小写 `nova-book`；v1.1「大写 `Nova-Book` 修正」为当时误判，作为修订史料保留不回改。 |

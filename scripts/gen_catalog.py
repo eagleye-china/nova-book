@@ -20,10 +20,11 @@ Site index (books/index.md) display layer only:
 from __future__ import annotations
 
 import argparse
-import json
 import re
 import sys
 from pathlib import Path
+
+import _press_core as pc
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "books" / "catalog.json"
@@ -158,23 +159,21 @@ SHORT_TITLE = {
 
 
 def load_json(path: Path) -> dict:
-    with path.open(encoding="utf-8") as fh:
-        return json.load(fh)
+    return pc.load_json(path)
 
 
 def fmt(num: int) -> str:
-    return f"{num:,}"
+    return pc.fmt_words(num)
 
 
 def cover_stem(book: dict) -> str:
     """由书号派生封皮文件名：bookYYYYMMDD_NN -> coverYYYYMMDD_NN。"""
-    book_id = book["id"]
-    return f"cover{book_id[4:12]}_{book_id[13:]}"
+    return pc.cover_stem(book["id"])
 
 
 def cover_rel(book: dict) -> str:
     """站点根相对封皮缩略图路径（books/index.md 渲染在 /nova-book/，docs/hooks.py 注入 images/）。"""
-    return f"images/thumbs/{cover_stem(book)}.webp"
+    return pc.site_cover_rel(book["id"])
 
 
 def validate(catalog: dict, counts: dict) -> list[dict]:
@@ -255,11 +254,7 @@ def entries_block(books: list[dict]) -> str:
 
 
 def region_pattern(name: str) -> re.Pattern[str]:
-    begin = f"<!-- {name}:BEGIN -->"
-    end = f"<!-- {name}:END -->"
-    return re.compile(
-        rf"({re.escape(begin)}\n)(.*?)(\n{re.escape(end)})", re.DOTALL
-    )
+    return pc.region_pattern(name)
 
 
 def render_surface(surface: str, books: list[dict], counts: dict) -> str:

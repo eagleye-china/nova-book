@@ -67,3 +67,23 @@
 - 本次落地：#1 #2 #3，以及 book20261129_01《智慧工厂》10 万字著述（见 `books/book20261129_01/PROGRESS.md`）。
 - 未落地：#4~#12 全部（P1/P2，本 Proposal 只列方案，不预支实施）。
 - 零 commit / push / tag / PyPI / 站点（该时点口径）；T81 起发布权已移交小诺。
+
+---
+
+## 6. 落地状态更新（2026-12-24，追加，不回改上文 Proposal 史料）
+
+CSA「就按节奏全部落实、完成」后，P1/P2 提案逐项落地如下：
+
+| # | 提案 | 现行状态 |
+| --- | --- | --- |
+| #4 | 卷首署名模板 | 统一口径入 `docs/glossary_baseline.json`；早期三本 0 字 `02_版权页.md` 定性为历史重复占位（不回填、不删除，封版四锁字数锁定），新书沿用 `00-卷首/02_版权页.md` 模板 |
+| #5 | 单一门禁入口 | `scripts/check_all.py` 落地（11 项、约 12.4 s、退出码 0/1/2） |
+| #6 | 跨书口径基线 | `docs/glossary_baseline.json` 落地（15 条真实口径逐条带出处） |
+| #7 | 标准版本核对 | `docs/standards_registry.json` + `scripts/check_standards.py` 落地（11/11 一致，告警级不阻断；现行版本由 CSA 按正式发布版本复核） |
+| #8 | 生成器收敛 | `scripts/_press_core.py` 落地，`wordcount.py` / `gen_catalog.py` 薄封装复用、CLI 零回归；书稿 `tools/` 下生成器保持内联以护 `gen_seriesNN --check` |
+| #9 | GUI 报表复验 | 结案：`pyside6-env` 离屏 PASS（0 Qt 坏消息、截图无红框）+ `--gui --gui-timeout 2500` rc=0 定时退出；复验衍生改动已恢复 |
+| #10 | 封版清单 | `docs/RELEASE_CHECKLIST.md` 落地（11 项门禁 + CSA 决策打卡栏） |
+| #11 | 在线目录 | 已由 GitHub Pages `books/index.md`（102 部封皮 + 阅读入口 + 打赏红花）实现，非 library 只读页 |
+| #12 | 勘误与季度复核 | `ERRATA.md` append-only 台账已澄清 102 部 / 零勘误；季度复核工具链（`check_standards.py` + `RELEASE_CHECKLIST.md`）就位，排期由 CSA 决定 |
+
+测试层补齐 `tests/test_press_core.py`（8 项 unittest，纳入 `check_all.py`）；站点 URL 大小写实测纠正见 `docs/GitHub-Pages.md` v1.3。

@@ -13,6 +13,9 @@ on:
       - "press/**"
       - "reports/**"
       - "docs/hooks.py"
+      - "scripts/gen_catalog.py"
+      - "scripts/gen_cover_thumbs.py"
+      - "scripts/sync_metrics.py"
       - "mkdocs.yml"
       - ".github/workflows/deploy-docs.yml"
   workflow_dispatch:

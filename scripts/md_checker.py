@@ -30,6 +30,24 @@ def format_words(count):
     return f"{count} 字"
 
 
+# 早期三本封版书的 0 字 `02_版权页.md` 重复占位登记（逐本注明版权事实所在）。
+# 封版四锁「字数锁定」下既不回填（会改字数账本）、也不删除（会改封版文件树），
+# 故工具层将其定性为「历史重复占位」而非「空壳」，并单独计数如实披露。
+LEGACY_COPYRIGHT_PLACEHOLDERS = {
+    "book20261127_01": "卷首已有 版权页.md（完整署名与 MIT 许可）",
+    "book20261128_01": "生成物书稿，署名与许可见 PROGRESS.md / README.md",
+    "book20261129_01": "卷首已有 版权页.md（完整版权页）",
+}
+
+
+def _is_legacy_duplicate_copyright(book_id, md_file, word_count) -> bool:
+    return (
+        book_id in LEGACY_COPYRIGHT_PLACEHOLDERS
+        and md_file.name == "02_版权页.md"
+        and word_count < 50
+    )
+
+
 def scan_single_book(book_id, verbose=True):
     target_dir = bp.book_dir(PROJECT_ROOT, book_id)
     if not target_dir.exists():
@@ -37,6 +55,7 @@ def scan_single_book(book_id, verbose=True):
 
     total_files = 0
     empty_files = 0
+    placeholders = 0
     total_words = 0
 
     valid_dirs = [
@@ -51,10 +70,18 @@ def scan_single_book(book_id, verbose=True):
             total_words += word_count
 
             if word_count < 50 or "<!-- 正文内容从这里开始 -->" in content:
-                empty_files += 1
-                if verbose:
-                    status = f"{C_RED}[空壳]{C_RESET}"
-                    print(f"  {status} {md_file.relative_to(target_dir)}")
+                if _is_legacy_duplicate_copyright(book_id, md_file, word_count):
+                    placeholders += 1
+                    if verbose:
+                        print(
+                            f"  {C_YELLOW}[占位]{C_RESET} {md_file.relative_to(target_dir)}"
+                            f"（{LEGACY_COPYRIGHT_PLACEHOLDERS[book_id]}，封版不回改）"
+                        )
+                else:
+                    empty_files += 1
+                    if verbose:
+                        status = f"{C_RED}[空壳]{C_RESET}"
+                        print(f"  {status} {md_file.relative_to(target_dir)}")
             else:
                 if verbose:
                     status = f"{C_GREEN}[完成]{C_RESET}"
@@ -67,6 +94,7 @@ def scan_single_book(book_id, verbose=True):
         "id": book_id,
         "files": total_files,
         "empty": empty_files,
+        "placeholders": placeholders,
         "words": total_words,
         "pages": est_pages,
     }
@@ -86,6 +114,7 @@ def scan_all_books():
     total_pages_all = 0
     total_files_all = 0
     total_empty_all = 0
+    total_placeholder_all = 0
 
     # 打印漂亮的表头
     print(f"  {'书名':<15} | {'字数':<10} | {'预估页数':<8} | {'文件数':<6} | {'空壳数':<6}")
@@ -98,6 +127,7 @@ def scan_all_books():
             total_pages_all += s["pages"]
             total_files_all += s["files"]
             total_empty_all += s["empty"]
+            total_placeholder_all += s["placeholders"]
 
             empty_color = C_RED if s["empty"] > 0 else C_GREEN
             print(
@@ -105,8 +135,11 @@ def scan_all_books():
             )
 
     print(f"{C_CYAN}{'-' * 65}{C_RESET}")
+    tail = f"{C_RED}{total_empty_all} 个空壳{C_RESET}"
+    if total_placeholder_all:
+        tail += f" · {C_YELLOW}{total_placeholder_all} 处历史重复版权页占位（已有版权页，封版不回改）{C_RESET}"
     print(
-        f"  {C_GREEN}【总计】{C_RESET} {len(books)} 本书 | {C_YELLOW}{format_words(total_words_all)}{C_RESET} | 约 {total_pages_all} 页 | {total_files_all} 个文件 | {C_RED}{total_empty_all} 个空壳{C_RESET}\n"
+        f"  {C_GREEN}【总计】{C_RESET} {len(books)} 本书 | {C_YELLOW}{format_words(total_words_all)}{C_RESET} | 约 {total_pages_all} 页 | {total_files_all} 个文件 | {tail}\n"
     )
 
 

@@ -22,10 +22,10 @@
 """
 import argparse
 import json
-import re
 import sys
 from pathlib import Path
 
+import _press_core as pc
 import book_paths as bp
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -33,7 +33,7 @@ BOOKS_DIR = ROOT / "books"
 ARTICLES_DIR = ROOT / "articles"
 REPORT_FILE = ROOT / "reports" / "wordcount.json"
 
-HAN_RE = re.compile(r"[\u4e00-\u9fff]")
+HAN_RE = pc.HAN_RE
 TARGETS = {
     "book20261127_01": 50_000,
     "book20261128_01": 700_000,
@@ -152,14 +152,11 @@ TARGETS = {
 
 
 def count_han(text: str) -> int:
-    return len(HAN_RE.findall(text))
+    return pc.count_han(text)
 
 
 def _in_scope(d: Path) -> bool:
-    name = d.name
-    return bool(name) and (
-        name[0].isdigit() or "附录" in name or name.lower() == "inbox"
-    )
+    return pc.is_in_scope_dir(d.name)
 
 
 def source_files(book: str) -> list[Path]:

@@ -1,0 +1,112 @@
+{
+  "schema": "nova-book/glossary-baseline/v1",
+  "updated": "2026-12-24",
+  "principle": "术语口径唯一基线；每条标注真实出处，禁用无出处数值，封版书稿不回改、新书引用本表。",
+  "terms": [
+    {
+      "term": "汉字口径",
+      "definition": "仅统计正则 [\\u4e00-\\u9fff] 命中的汉字，不含标点、英文、数字与代码；统计对象为分卷源 md（数字开头 / 含「附录」/ inbox 目录），合订本单列不重复累加。",
+      "unit": "汉字",
+      "source": "scripts/wordcount.py 顶部口径说明；scripts/_press_core.py::count_han",
+      "books": ["全库 102 部"]
+    },
+    {
+      "term": "字数唯一事实源",
+      "definition": "reports/wordcount.json 由 scripts/wordcount.py --write 派生；所有展示面（README.md / README_EN.md / PUBLISHER.md / books/index.md / press/ 品牌位图）由生成器同步，禁止手改。",
+      "unit": "—",
+      "source": "scripts/gen_catalog.py；scripts/sync_metrics.py；scripts/wordcount.py",
+      "books": ["全库 102 部"]
+    },
+    {
+      "term": "封版四锁",
+      "definition": "书名锁定、字数锁定、准则锁定、约束锁定；封版后仅允许错字级勘误并登记 ERRATA.md，四类锁定项变更一律升版重封。",
+      "unit": "—",
+      "source": "docs/BOOK_CONSTITUTION.md §9.1 / §9.2；ERRATA.md",
+      "books": ["全库 102 部"]
+    },
+    {
+      "term": "电流效率",
+      "definition": "实际日产原铝量 / 理论产量；行业 88–95%，清洁生产一级 ≥94%。",
+      "unit": "%",
+      "source": "books/2026/11/28/book20261128_01/tools/WRITING_SPEC.md §3 口径基线（不得擅改）",
+      "books": ["book20261128_01", "book20261129_01"]
+    },
+    {
+      "term": "吨铝直流电耗",
+      "definition": "W ≈ 2980 × 平均槽电压 / 电流效率（kWh/t-Al）；基准约 13500，一级 ≤13300。",
+      "unit": "kWh/t-Al",
+      "source": "books/2026/11/28/book20261128_01/tools/WRITING_SPEC.md §3 口径基线（不得擅改）",
+      "books": ["book20261128_01", "book20261129_01"]
+    },
+    {
+      "term": "效应系数",
+      "definition": "≤0.10 次/(槽·日)。",
+      "unit": "次/(槽·日)",
+      "source": "books/2026/11/28/book20261128_01/tools/WRITING_SPEC.md §3",
+      "books": ["book20261128_01"]
+    },
+    {
+      "term": "槽温",
+      "definition": "940–960℃。",
+      "unit": "℃",
+      "source": "books/2026/11/28/book20261128_01/tools/WRITING_SPEC.md §3",
+      "books": ["book20261128_01"]
+    },
+    {
+      "term": "氧化铝浓度",
+      "definition": "1.5–3.0%。",
+      "unit": "%",
+      "source": "books/2026/11/28/book20261128_01/tools/WRITING_SPEC.md §3",
+      "books": ["book20261128_01"]
+    },
+    {
+      "term": "分子比",
+      "definition": "2.35–2.55。",
+      "unit": "—",
+      "source": "books/2026/11/28/book20261128_01/tools/WRITING_SPEC.md §3",
+      "books": ["book20261128_01"]
+    },
+    {
+      "term": "铝水平",
+      "definition": "20–30cm。",
+      "unit": "cm",
+      "source": "books/2026/11/28/book20261128_01/tools/WRITING_SPEC.md §3",
+      "books": ["book20261128_01"]
+    },
+    {
+      "term": "电解质水平",
+      "definition": "18–24cm。",
+      "unit": "cm",
+      "source": "books/2026/11/28/book20261128_01/tools/WRITING_SPEC.md §3",
+      "books": ["book20261128_01"]
+    },
+    {
+      "term": "极距",
+      "definition": "4.0–5.0cm。",
+      "unit": "cm",
+      "source": "books/2026/11/28/book20261128_01/tools/WRITING_SPEC.md §3",
+      "books": ["book20261128_01"]
+    },
+    {
+      "term": "成熟度 L1–L5",
+      "definition": "逐级不可跳级；AI 进闭环必须可审计、可熔断；机理约束是纯 AI 不可逾越边界；语义层是渲染/归因/NL2SQL 唯一事实来源。",
+      "unit": "级",
+      "source": "books/2026/11/28/book20261128_01/tools/WRITING_SPEC.md §3 立场红线",
+      "books": ["book20261128_01", "book20261129_01"]
+    },
+    {
+      "term": "图注 28 字刻度",
+      "definition": "章图 caption 长度 ≤28 汉字；只写画面里真有的东西。",
+      "unit": "汉字",
+      "source": "docs/BOOK_CONSTITUTION.md §5.3.4；CHANGELOG 12-23 12:1x（337 处合规化、404 章实测 13~28）",
+      "books": ["book20261222_01..07", "book20261210_01"]
+    },
+    {
+      "term": "发布边界",
+      "definition": "出版社工具链与著述流程只做本地事实核对、书稿生成与机检；commit / push / tag / PyPI / 站点发布一律归 CSA 决策。",
+      "unit": "—",
+      "source": "PUBLISHER.md 第六条",
+      "books": ["全库 102 部"]
+    }
+  ]
+}

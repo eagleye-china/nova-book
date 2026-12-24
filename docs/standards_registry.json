@@ -1,0 +1,24 @@
+{
+  "schema": "nova-book/standards-registry/v1",
+  "updated": "2026-12-24",
+  "scope": [
+    "books/2026/11/28/book20261128_01/附录/附录B_术语对照与标准索引.md",
+    "books/2026/11/28/book20261128_01/附录/附录E_参考文献与白皮书.md",
+    "books/2026/11/29/book20261129_01/附录/附录B_术语对照与标准索引.md",
+    "books/2026/11/29/book20261129_01/附录/附录E_参考文献与标准清单.md"
+  ],
+  "notice": "本表登记书稿附录 B/E 中实测出现的标准编号，仅用于引用一致性机检；不宣称编号的现行/废止状态，版本有效性以正式发布版本为准，须由 CSA 按季度复核。",
+  "standards": [
+    {"code": "GB/T 20438", "status": "referenced", "note": "功能安全（书稿未标年份，按正式发布版本核对）"},
+    {"code": "GB/T 39116-2020", "status": "referenced", "note": "智能制造能力成熟度模型"},
+    {"code": "GB/T 39117-2020", "status": "referenced", "note": "智能制造能力成熟度评估方法"},
+    {"code": "GB/T 40647-2021", "status": "referenced", "note": "智能制造 系统架构"},
+    {"code": "IEC 61508", "status": "referenced", "note": "电气/电子/可编程电子安全相关系统功能安全"},
+    {"code": "IEC 61511", "status": "referenced", "note": "过程工业领域安全仪表系统功能安全"},
+    {"code": "IEC 62264", "status": "referenced", "note": "企业控制系统集成（MES 层级模型）"},
+    {"code": "IEC 62443", "status": "referenced", "note": "工业自动化与控制系统信息安全"},
+    {"code": "IEC 62541", "status": "referenced", "note": "OPC UA 统一架构"},
+    {"code": "IEC 62890", "status": "referenced", "note": "工业自动化与控制系统 产品生命周期管理"},
+    {"code": "ISO 23247", "status": "referenced", "note": "自动化系统与集成 数字孪生框架"}
+  ]
+}

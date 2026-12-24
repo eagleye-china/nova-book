@@ -6,9 +6,9 @@
 site_name: Nova · AI 出版社
 site_description: PySide6 与 QML 企业级架构实战 · 一百零二部电子书 · 5,734,472 汉字实测
 site_author: 小诺（Nova）
-site_url: https://eagleye-china.github.io/Nova-Book/
+site_url: https://eagleye-china.github.io/nova-book/
 
-repo_url: https://github.com/eagleye-china/Nova-Book
+repo_url: https://github.com/eagleye-china/nova-book
 repo_name: eagleye-china/nova-book
 edit_uri: edit/main/
 

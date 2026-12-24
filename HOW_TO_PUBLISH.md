@@ -18,3 +18,7 @@
 git tag v0.1.0
 git push origin v0.1.0
 ```
+
+---
+
+**现行状态（2026-12-24）**：OIDC Trusted Publishing 已生效，`nova-book 0.6.0` 已于 2026-12-24 02:28Z（北京 10:28）发布至 PyPI（`nova_book-0.6.0-py3-none-any.whl` 与 `.tar.gz`，未 yanked）。上文的绑定步骤保留为历史配置说明；后续发版由 CSA 打 tag 触发 `publish.yml`，小诺不代发布。
