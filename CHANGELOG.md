@@ -1,6 +1,11 @@
 # Changelog
 所有版本变更记录，遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+**🆕 12-24 10:2x · 线上生效复核 + 首页标语去技术注脚（CSA「1.我已推送，但未改变啊！2.将其删除：（实测，唯一事实源 reports/wordcount.json）」；活动项目 nova-book）**：
+**① 线上生效复核（如实）**：CSA 已提交并推送 `1890e23c chore(release): v0.6.0`（工作树归零、`HEAD=origin/main`），CI `51490589902 Deploy MkDocs to GitHub Pages` 于 `02:20:55Z–02:26:18Z`（北京时间 10:20:55–10:26:18）**success**，距 CSA 反馈仅 25 秒。带 cache-buster 直接抓取线上首页 HTML：`<img class="nova-cover">` **102 处**、`ifdian.net` **102 处**、`catalog.css` 已挂载，`/images/thumbs/cover20261127_01.webp`（4338 B）与 `/assets/catalog.css`（969 B）均 **HTTP 200** → 线上确已生效，当时所见为部署进行中或浏览器/CDN 缓存旧快照，强刷 `Ctrl+F5` 或加 `?v=` 即读新版。
+**② 标语去注脚**：`scripts/sync_metrics.py` 的 `_index_headline()` 去掉 `（实测，唯一事实源 \`reports/wordcount.json\`）` 技术注脚，跑写版同步 `books/index.md`；首页现为 `> **小诺（Nova）企业级电子书库** · 一百零二部 · 合计 **5,734,472 汉字** · **102 部全部封版**`。门禁：`sync_metrics --check` 零漂移、`gen_catalog --check` 4/4、`gen_cover_thumbs --check` 102/102、`check_site_links` 3405 引用断链 0、ruff 全净。
+**③ 边界**：**零 commit / push / tag / 升版 / 站点发布**；本次两文件改动留工作树待 CSA push 后 CI 重建 Pages。
+
 **🆕 12-24 09:4x · 书目展示面优化：封皮即书名、点击入读、状态位改挂爱发电打赏（CSA「1.优化nova-book应用，将书名显示为该书封皮，点击封皮进入阅读 2.将状态改为爱发电打赏？」；活动项目 nova-book）**：
 **① 封皮缩略图法源**：新增 `scripts/gen_cover_thumbs.py`（`--check` 校验 RIFF/WEBP 与尺寸），由 `books/catalog.json` 书号派生 `images/YYYY/MM/DD/coverYYYYMMDD_NN.png` → `images/thumbs/coverYYYYMMDD_NN.webp`（152×203、quality=82、method=6），102 部原图共 22 MiB → 缩略图 **231.4 KiB**；`docs/hooks.py` 既有 `images/` 注入逻辑自动带上站点静态资源，零改动。
 **② 书目展示面（仅 `books/index.md`）**：`scripts/gen_catalog.py` 增 `cover_stem`/`cover_rel`/`AFDIAN_URL`，书名列由纯文字改 `[<img class="nova-cover" ... loading="lazy">](entry)` 可点击封皮，直达各书阅读入口；状态列改 `[爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作")`。**展示层换按钮，状态机不动**：`catalog.json` 仍 `status=sealed`（102 部全部封版），README.md / README_EN.md / PUBLISHER.md 三处仓库展示面维持原状，封版事实保留在悬停提示与字数账本中。新增 `books/assets/catalog.css` 并经 `mkdocs.yml` `extra_css` 挂载（悬停浮起 + 粉色打赏胶囊，明暗主题通用）。

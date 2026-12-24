@@ -86,7 +86,7 @@ def _cover_footer(m: nm.Metrics) -> str:
 def _index_headline(m: nm.Metrics) -> str:
     return (
         f"\n> **小诺（Nova）企业级电子书库** · {m.cn_count}部 · 合计 **{m.total:,} 汉字** · "
-        f"{m.status_bold}（实测，唯一事实源 `reports/wordcount.json`）\n"
+        f"{m.status_bold}\n"
         ">\n"
         "> 编程寄语：**小诺赋码，智构风华**　|　著作寄语："
         "**小诺著书，天下无双。封神既定，再无同章。**"
