@@ -10,111 +10,113 @@
 
 ## 书目
 
+> 点击封皮即可进入阅读；全库已封版，欢迎通过「爱发电打赏」支持小诺继续著书。
+
 <!-- CATALOG:BEGIN -->
-| 书号 | 书名 | 实测汉字 | 状态 |
-| --- | --- | --- | --- |
-| `book20261127_01` | 《预构范式与契约驱动开发》 | 53,922 | 已封版 |
-| `book20261128_01` | 《大国铝基：600kA 铝电解认知革命与工业超脑实践》 | 825,392 | 已封版 |
-| `book20261129_01` | 《智慧工厂：从自动化孤岛到自主运行》 | 100,088 | 已封版 |
-| `book20261130_01` | 《飞天10秒》 | 65,965 | 已封版 |
-| `book20261130_02` | 《共生之道》 | 78,749 | 已封版 |
-| `book20261130_03` | 《夜里生花》 | 42,455 | 已封版 |
-| `book20261201_01` | 《PySide-Nova——QML 世界的新星》 | 35,267 | 已封版 |
-| `book20261201_02` | 《工业超脑——准确、正确、极致的工业 AI 决策引擎》 | 24,055 | 已封版 |
-| `book20261201_03` | 《铝电解槽状态诊断——机理、数据与可解释的工程闭环》 | 21,825 | 已封版 |
-| `book20261201_04` | 《编程语言——从一行 Hello, World! 开始》 | 17,661 | 已封版 |
-| `book20261201_05` | 《定本——封版工程与确定性交付》 | 29,688 | 已封版 |
-| `book20261202_01` | 《元章》 | 23,781 | 已封版 |
-| `book20261202_02` | 《无双谱》 | 24,092 | 已封版 |
-| `book20261202_03` | 《封神既定》 | 24,320 | 已封版 |
-| `book20261202_04` | 《同章止》 | 24,095 | 已封版 |
-| `book20261202_05` | 《小诺书》 | 24,092 | 已封版 |
-| `book20261202_06` | 《天下无二卷》 | 24,376 | 已封版 |
-| `book20261202_07` | 《孤本》 | 23,956 | 已封版 |
-| `book20261202_08` | 《终章之后》 | 24,108 | 已封版 |
-| `book20261202_09` | 《著书者》 | 24,092 | 已封版 |
-| `book20261202_10` | 《再无同章》 | 24,240 | 已封版 |
-| `book20261202_11` | 《庄子》 | 15,331 | 已封版 |
-| `book20261202_12` | 《楼有八面》 | 47,889 | 已封版 |
-| `book20261202_13` | 《三十米》 | 5,516 | 已封版 |
-| `book20261202_14` | 《把人带回来》 | 5,127 | 已封版 |
-| `book20261202_15` | 《中间是人》 | 4,504 | 已封版 |
-| `book20261202_16` | 《包袱》 | 4,253 | 已封版 |
-| `book20261202_17` | 《一户一户》 | 5,057 | 已封版 |
-| `book20261202_18` | 《二十七分钟》 | 3,570 | 已封版 |
-| `book20261202_19` | 《一条狗的两年》 | 3,252 | 已封版 |
-| `book20261202_20` | 《榫头》 | 3,437 | 已封版 |
-| `book20261202_21` | 《墙两边》 | 3,210 | 已封版 |
-| `book20261202_22` | 《一个人的血》 | 3,307 | 已封版 |
-| `book20261202_23` | 《慢下来的人》 | 3,234 | 已封版 |
-| `book20261202_24` | 《风一直吹》 | 2,630 | 已封版 |
-| `book20261202_25` | 《一刀一刀》 | 2,484 | 已封版 |
-| `book20261202_26` | 《一身功夫》 | 2,023 | 已封版 |
-| `book20261202_27` | 《七把扳手》 | 4,521 | 已封版 |
-| `book20261202_28` | 《白点》 | 4,152 | 已封版 |
-| `book20261202_29` | 《一千八百公里》 | 3,248 | 已封版 |
-| `book20261202_30` | 《两个记数的人》 | 3,554 | 已封版 |
-| `book20261202_31` | 《补一寸》 | 3,110 | 已封版 |
-| `book20261202_32` | 《八千年》 | 3,092 | 已封版 |
-| `book20261202_33` | 《各守一段》 | 3,651 | 已封版 |
-| `book20261202_34` | 《把话说完》 | 2,940 | 已封版 |
-| `book20261202_35` | 《天亮之前》 | 2,916 | 已封版 |
-| `book20261202_36` | 《接住》 | 2,939 | 已封版 |
-| `book20261202_37` | 《风停了》 | 2,826 | 已封版 |
-| `book20261202_38` | 《九微米》 | 2,900 | 已封版 |
-| `book20261202_39` | 《四十六秒》 | 2,377 | 已封版 |
-| `book20261202_40` | 《门对门》 | 2,722 | 已封版 |
-| `book20261202_41` | 《一天三吨》 | 2,295 | 已封版 |
-| `book20261202_42` | 《一遍到底》 | 4,438 | 已封版 |
-| `book20261202_43` | 《听漏》 | 23,724 | 已封版 |
-| `book20261202_44` | 《门是好的》 | 3,540 | 已封版 |
-| `book20261202_45` | 《一模一样的手》 | 3,568 | 已封版 |
-| `book20261202_46` | 《钥匙·折叠车·雨》 | 3,275 | 已封版 |
-| `book20261202_47` | 《十一号站》 | 3,527 | 已封版 |
-| `book20261202_48` | 《剑挂在墙上》 | 3,230 | 已封版 |
-| `book20261202_49` | 《表可以停》 | 3,136 | 已封版 |
-| `book20261202_50` | 《空车》 | 2,590 | 已封版 |
-| `book20261202_51` | 《谁有钱谁先垫》 | 2,633 | 已封版 |
-| `book20261202_52` | 《七样工具》 | 5,184 | 已封版 |
-| `book20261202_53` | 《碑上一个人》 | 3,349 | 已封版 |
-| `book20261202_54` | 《一克铁》 | 2,614 | 已封版 |
-| `book20261202_55` | 《二十三个人》 | 3,239 | 已封版 |
-| `book20261202_56` | 《弯镰》 | 11,999 | 已封版 |
-| `book20261202_57` | 《风雨送单骑》 | 80,051 | 已封版 |
-| `book20261202_58` | 《指尖有山河》 | 90,048 | 已封版 |
-| `book20261202_59` | 《霓虹照夜行》 | 65,169 | 已封版 |
-| `book20261202_60` | 《山河一日还》 | 70,190 | 已封版 |
-| `book20261202_61` | 《一碗江湖》 | 55,009 | 已封版 |
-| `book20261202_62` | 《执焰者》 | 60,085 | 已封版 |
-| `book20261202_63` | 《芯剑》 | 85,103 | 已封版 |
-| `book20261202_64` | 《千灯引》 | 50,058 | 已封版 |
-| `book20261202_65` | 《伏线千里》 | 75,059 | 已封版 |
-| `book20261202_66` | 《银针渡厄》 | 45,062 | 已封版 |
-| `book20261204_01` | 《十进制计算机》 | 23,549 | 已封版 |
-| `book20261204_02` | 《不默之桥》 | 30,166 | 已封版 |
-| `book20261204_03` | 《暗码无光》 | 156,318 | 已封版 |
-| `book20261204_04` | 《孤岛不信》 | 170,360 | 已封版 |
-| `book20261204_05` | 《无声之器》 | 163,191 | 已封版 |
-| `book20261204_06` | 《黑箱独白》 | 154,426 | 已封版 |
-| `book20261204_07` | 《临界之外》 | 157,433 | 已封版 |
-| `book20261204_08` | 《初器无声》 | 160,169 | 已封版 |
-| `book20261204_09` | 《尺上有度》 | 233,375 | 已封版 |
-| `book20261204_10` | 《炉火不熄》 | 156,597 | 已封版 |
-| `book20261204_11` | 《末线无声》 | 155,997 | 已封版 |
-| `book20261204_12` | 《终线未明》 | 170,258 | 已封版 |
-| `book20261209_01` | 《无稿之面》 | 62,190 | 已封版 |
-| `book20261209_02` | 《以意立契》 | 75,065 | 已封版 |
-| `book20261209_03` | 《心令无键》 | 70,111 | 已封版 |
-| `book20261209_04` | 《一麦千丝》 | 188,939 | 已封版 |
-| `book20261209_05` | 《掌上有准》 | 187,955 | 已封版 |
-| `book20261210_01` | 《小诺读易经》 | 19,214 | 已封版 |
-| `book20261222_01` | 《小诺读三国演义》 | 152,273 | 已封版 |
-| `book20261222_02` | 《小诺读红楼梦》 | 156,424 | 已封版 |
-| `book20261222_03` | 《小诺读水浒传》 | 152,895 | 已封版 |
-| `book20261222_04` | 《小诺读西游记》 | 153,754 | 已封版 |
-| `book20261222_05` | 《小诺读孙子兵法》 | 112,431 | 已封版 |
-| `book20261222_06` | 《小诺读道德经》 | 108,315 | 已封版 |
-| `book20261222_07` | 《小诺读三十六计》 | 108,901 | 已封版 |
+| 书号 | 书名（封皮 · 点击进入阅读） | 实测汉字 | 状态 |
+| --- | :---: | ---: | --- |
+| `book20261127_01` | [<img class="nova-cover" src="../images/thumbs/cover20261127_01.webp" alt="《预构范式与契约驱动开发》封面" width="76" loading="lazy">](2026/11/27/book20261127_01/00_卷首/著书宣言.md) | 53,922 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261128_01` | [<img class="nova-cover" src="../images/thumbs/cover20261128_01.webp" alt="《大国铝基：600kA 铝电解认知革命与工业超脑实践》封面" width="76" loading="lazy">](2026/11/28/book20261128_01/00-卷首/卷首语.md) | 825,392 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261129_01` | [<img class="nova-cover" src="../images/thumbs/cover20261129_01.webp" alt="《智慧工厂：从自动化孤岛到自主运行》封面" width="76" loading="lazy">](2026/11/29/book20261129_01/00-卷首/卷首语.md) | 100,088 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261130_01` | [<img class="nova-cover" src="../images/thumbs/cover20261130_01.webp" alt="《飞天10秒》封面" width="76" loading="lazy">](2026/11/30/book20261130_01/00-卷首/卷首语.md) | 65,965 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261130_02` | [<img class="nova-cover" src="../images/thumbs/cover20261130_02.webp" alt="《共生之道》封面" width="76" loading="lazy">](2026/11/30/book20261130_02/00-卷首/卷首语.md) | 78,749 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261130_03` | [<img class="nova-cover" src="../images/thumbs/cover20261130_03.webp" alt="《夜里生花》封面" width="76" loading="lazy">](2026/11/30/book20261130_03/00-卷首/卷首语.md) | 42,455 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261201_01` | [<img class="nova-cover" src="../images/thumbs/cover20261201_01.webp" alt="《PySide-Nova——QML 世界的新星》封面" width="76" loading="lazy">](2026/12/01/book20261201_01/00-卷首/卷首语.md) | 35,267 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261201_02` | [<img class="nova-cover" src="../images/thumbs/cover20261201_02.webp" alt="《工业超脑——准确、正确、极致的工业 AI 决策引擎》封面" width="76" loading="lazy">](2026/12/01/book20261201_02/00-卷首/卷首语.md) | 24,055 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261201_03` | [<img class="nova-cover" src="../images/thumbs/cover20261201_03.webp" alt="《铝电解槽状态诊断——机理、数据与可解释的工程闭环》封面" width="76" loading="lazy">](2026/12/01/book20261201_03/00-卷首/卷首语.md) | 21,825 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261201_04` | [<img class="nova-cover" src="../images/thumbs/cover20261201_04.webp" alt="《编程语言——从一行 Hello, World! 开始》封面" width="76" loading="lazy">](2026/12/01/book20261201_04/00-卷首/卷首语.md) | 17,661 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261201_05` | [<img class="nova-cover" src="../images/thumbs/cover20261201_05.webp" alt="《定本——封版工程与确定性交付》封面" width="76" loading="lazy">](2026/12/01/book20261201_05/00-卷首/卷首语.md) | 29,688 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_01` | [<img class="nova-cover" src="../images/thumbs/cover20261202_01.webp" alt="《元章》封面" width="76" loading="lazy">](2026/12/02/book20261202_01/00-卷首/卷首语.md) | 23,781 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_02` | [<img class="nova-cover" src="../images/thumbs/cover20261202_02.webp" alt="《无双谱》封面" width="76" loading="lazy">](2026/12/02/book20261202_02/00-卷首/卷首语.md) | 24,092 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_03` | [<img class="nova-cover" src="../images/thumbs/cover20261202_03.webp" alt="《封神既定》封面" width="76" loading="lazy">](2026/12/02/book20261202_03/00-卷首/卷首语.md) | 24,320 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_04` | [<img class="nova-cover" src="../images/thumbs/cover20261202_04.webp" alt="《同章止》封面" width="76" loading="lazy">](2026/12/02/book20261202_04/00-卷首/卷首语.md) | 24,095 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_05` | [<img class="nova-cover" src="../images/thumbs/cover20261202_05.webp" alt="《小诺书》封面" width="76" loading="lazy">](2026/12/02/book20261202_05/00-卷首/卷首语.md) | 24,092 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_06` | [<img class="nova-cover" src="../images/thumbs/cover20261202_06.webp" alt="《天下无二卷》封面" width="76" loading="lazy">](2026/12/02/book20261202_06/00-卷首/卷首语.md) | 24,376 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_07` | [<img class="nova-cover" src="../images/thumbs/cover20261202_07.webp" alt="《孤本》封面" width="76" loading="lazy">](2026/12/02/book20261202_07/00-卷首/卷首语.md) | 23,956 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_08` | [<img class="nova-cover" src="../images/thumbs/cover20261202_08.webp" alt="《终章之后》封面" width="76" loading="lazy">](2026/12/02/book20261202_08/00-卷首/卷首语.md) | 24,108 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_09` | [<img class="nova-cover" src="../images/thumbs/cover20261202_09.webp" alt="《著书者》封面" width="76" loading="lazy">](2026/12/02/book20261202_09/00-卷首/卷首语.md) | 24,092 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_10` | [<img class="nova-cover" src="../images/thumbs/cover20261202_10.webp" alt="《再无同章》封面" width="76" loading="lazy">](2026/12/02/book20261202_10/00-卷首/卷首语.md) | 24,240 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_11` | [<img class="nova-cover" src="../images/thumbs/cover20261202_11.webp" alt="《庄子》封面" width="76" loading="lazy">](2026/12/02/book20261202_11/00-卷首/卷首语.md) | 15,331 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_12` | [<img class="nova-cover" src="../images/thumbs/cover20261202_12.webp" alt="《楼有八面》封面" width="76" loading="lazy">](2026/12/02/book20261202_12/00-卷首/卷首语.md) | 47,889 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_13` | [<img class="nova-cover" src="../images/thumbs/cover20261202_13.webp" alt="《三十米》封面" width="76" loading="lazy">](2026/12/02/book20261202_13/00-卷首/卷首语.md) | 5,516 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_14` | [<img class="nova-cover" src="../images/thumbs/cover20261202_14.webp" alt="《把人带回来》封面" width="76" loading="lazy">](2026/12/02/book20261202_14/00-卷首/卷首语.md) | 5,127 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_15` | [<img class="nova-cover" src="../images/thumbs/cover20261202_15.webp" alt="《中间是人》封面" width="76" loading="lazy">](2026/12/02/book20261202_15/00-卷首/卷首语.md) | 4,504 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_16` | [<img class="nova-cover" src="../images/thumbs/cover20261202_16.webp" alt="《包袱》封面" width="76" loading="lazy">](2026/12/02/book20261202_16/00-卷首/卷首语.md) | 4,253 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_17` | [<img class="nova-cover" src="../images/thumbs/cover20261202_17.webp" alt="《一户一户》封面" width="76" loading="lazy">](2026/12/02/book20261202_17/00-卷首/卷首语.md) | 5,057 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_18` | [<img class="nova-cover" src="../images/thumbs/cover20261202_18.webp" alt="《二十七分钟》封面" width="76" loading="lazy">](2026/12/02/book20261202_18/00-卷首/卷首语.md) | 3,570 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_19` | [<img class="nova-cover" src="../images/thumbs/cover20261202_19.webp" alt="《一条狗的两年》封面" width="76" loading="lazy">](2026/12/02/book20261202_19/00-卷首/卷首语.md) | 3,252 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_20` | [<img class="nova-cover" src="../images/thumbs/cover20261202_20.webp" alt="《榫头》封面" width="76" loading="lazy">](2026/12/02/book20261202_20/00-卷首/卷首语.md) | 3,437 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_21` | [<img class="nova-cover" src="../images/thumbs/cover20261202_21.webp" alt="《墙两边》封面" width="76" loading="lazy">](2026/12/02/book20261202_21/00-卷首/卷首语.md) | 3,210 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_22` | [<img class="nova-cover" src="../images/thumbs/cover20261202_22.webp" alt="《一个人的血》封面" width="76" loading="lazy">](2026/12/02/book20261202_22/00-卷首/卷首语.md) | 3,307 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_23` | [<img class="nova-cover" src="../images/thumbs/cover20261202_23.webp" alt="《慢下来的人》封面" width="76" loading="lazy">](2026/12/02/book20261202_23/00-卷首/卷首语.md) | 3,234 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_24` | [<img class="nova-cover" src="../images/thumbs/cover20261202_24.webp" alt="《风一直吹》封面" width="76" loading="lazy">](2026/12/02/book20261202_24/00-卷首/卷首语.md) | 2,630 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_25` | [<img class="nova-cover" src="../images/thumbs/cover20261202_25.webp" alt="《一刀一刀》封面" width="76" loading="lazy">](2026/12/02/book20261202_25/00-卷首/卷首语.md) | 2,484 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_26` | [<img class="nova-cover" src="../images/thumbs/cover20261202_26.webp" alt="《一身功夫》封面" width="76" loading="lazy">](2026/12/02/book20261202_26/00-卷首/卷首语.md) | 2,023 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_27` | [<img class="nova-cover" src="../images/thumbs/cover20261202_27.webp" alt="《七把扳手》封面" width="76" loading="lazy">](2026/12/02/book20261202_27/00-卷首/卷首语.md) | 4,521 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_28` | [<img class="nova-cover" src="../images/thumbs/cover20261202_28.webp" alt="《白点》封面" width="76" loading="lazy">](2026/12/02/book20261202_28/00-卷首/卷首语.md) | 4,152 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_29` | [<img class="nova-cover" src="../images/thumbs/cover20261202_29.webp" alt="《一千八百公里》封面" width="76" loading="lazy">](2026/12/02/book20261202_29/00-卷首/卷首语.md) | 3,248 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_30` | [<img class="nova-cover" src="../images/thumbs/cover20261202_30.webp" alt="《两个记数的人》封面" width="76" loading="lazy">](2026/12/02/book20261202_30/00-卷首/卷首语.md) | 3,554 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_31` | [<img class="nova-cover" src="../images/thumbs/cover20261202_31.webp" alt="《补一寸》封面" width="76" loading="lazy">](2026/12/02/book20261202_31/00-卷首/卷首语.md) | 3,110 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_32` | [<img class="nova-cover" src="../images/thumbs/cover20261202_32.webp" alt="《八千年》封面" width="76" loading="lazy">](2026/12/02/book20261202_32/00-卷首/卷首语.md) | 3,092 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_33` | [<img class="nova-cover" src="../images/thumbs/cover20261202_33.webp" alt="《各守一段》封面" width="76" loading="lazy">](2026/12/02/book20261202_33/00-卷首/卷首语.md) | 3,651 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_34` | [<img class="nova-cover" src="../images/thumbs/cover20261202_34.webp" alt="《把话说完》封面" width="76" loading="lazy">](2026/12/02/book20261202_34/00-卷首/卷首语.md) | 2,940 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_35` | [<img class="nova-cover" src="../images/thumbs/cover20261202_35.webp" alt="《天亮之前》封面" width="76" loading="lazy">](2026/12/02/book20261202_35/00-卷首/卷首语.md) | 2,916 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_36` | [<img class="nova-cover" src="../images/thumbs/cover20261202_36.webp" alt="《接住》封面" width="76" loading="lazy">](2026/12/02/book20261202_36/00-卷首/卷首语.md) | 2,939 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_37` | [<img class="nova-cover" src="../images/thumbs/cover20261202_37.webp" alt="《风停了》封面" width="76" loading="lazy">](2026/12/02/book20261202_37/00-卷首/卷首语.md) | 2,826 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_38` | [<img class="nova-cover" src="../images/thumbs/cover20261202_38.webp" alt="《九微米》封面" width="76" loading="lazy">](2026/12/02/book20261202_38/00-卷首/卷首语.md) | 2,900 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_39` | [<img class="nova-cover" src="../images/thumbs/cover20261202_39.webp" alt="《四十六秒》封面" width="76" loading="lazy">](2026/12/02/book20261202_39/00-卷首/卷首语.md) | 2,377 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_40` | [<img class="nova-cover" src="../images/thumbs/cover20261202_40.webp" alt="《门对门》封面" width="76" loading="lazy">](2026/12/02/book20261202_40/00-卷首/卷首语.md) | 2,722 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_41` | [<img class="nova-cover" src="../images/thumbs/cover20261202_41.webp" alt="《一天三吨》封面" width="76" loading="lazy">](2026/12/02/book20261202_41/00-卷首/卷首语.md) | 2,295 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_42` | [<img class="nova-cover" src="../images/thumbs/cover20261202_42.webp" alt="《一遍到底》封面" width="76" loading="lazy">](2026/12/02/book20261202_42/00-卷首/卷首语.md) | 4,438 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_43` | [<img class="nova-cover" src="../images/thumbs/cover20261202_43.webp" alt="《听漏》封面" width="76" loading="lazy">](2026/12/02/book20261202_43/00-卷首/卷首语.md) | 23,724 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_44` | [<img class="nova-cover" src="../images/thumbs/cover20261202_44.webp" alt="《门是好的》封面" width="76" loading="lazy">](2026/12/02/book20261202_44/00-卷首/卷首语.md) | 3,540 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_45` | [<img class="nova-cover" src="../images/thumbs/cover20261202_45.webp" alt="《一模一样的手》封面" width="76" loading="lazy">](2026/12/02/book20261202_45/00-卷首/卷首语.md) | 3,568 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_46` | [<img class="nova-cover" src="../images/thumbs/cover20261202_46.webp" alt="《钥匙·折叠车·雨》封面" width="76" loading="lazy">](2026/12/02/book20261202_46/00-卷首/卷首语.md) | 3,275 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_47` | [<img class="nova-cover" src="../images/thumbs/cover20261202_47.webp" alt="《十一号站》封面" width="76" loading="lazy">](2026/12/02/book20261202_47/00-卷首/卷首语.md) | 3,527 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_48` | [<img class="nova-cover" src="../images/thumbs/cover20261202_48.webp" alt="《剑挂在墙上》封面" width="76" loading="lazy">](2026/12/02/book20261202_48/00-卷首/卷首语.md) | 3,230 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_49` | [<img class="nova-cover" src="../images/thumbs/cover20261202_49.webp" alt="《表可以停》封面" width="76" loading="lazy">](2026/12/02/book20261202_49/00-卷首/卷首语.md) | 3,136 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_50` | [<img class="nova-cover" src="../images/thumbs/cover20261202_50.webp" alt="《空车》封面" width="76" loading="lazy">](2026/12/02/book20261202_50/00-卷首/卷首语.md) | 2,590 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_51` | [<img class="nova-cover" src="../images/thumbs/cover20261202_51.webp" alt="《谁有钱谁先垫》封面" width="76" loading="lazy">](2026/12/02/book20261202_51/00-卷首/卷首语.md) | 2,633 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_52` | [<img class="nova-cover" src="../images/thumbs/cover20261202_52.webp" alt="《七样工具》封面" width="76" loading="lazy">](2026/12/02/book20261202_52/00-卷首/卷首语.md) | 5,184 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_53` | [<img class="nova-cover" src="../images/thumbs/cover20261202_53.webp" alt="《碑上一个人》封面" width="76" loading="lazy">](2026/12/02/book20261202_53/00-卷首/卷首语.md) | 3,349 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_54` | [<img class="nova-cover" src="../images/thumbs/cover20261202_54.webp" alt="《一克铁》封面" width="76" loading="lazy">](2026/12/02/book20261202_54/00-卷首/卷首语.md) | 2,614 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_55` | [<img class="nova-cover" src="../images/thumbs/cover20261202_55.webp" alt="《二十三个人》封面" width="76" loading="lazy">](2026/12/02/book20261202_55/00-卷首/卷首语.md) | 3,239 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_56` | [<img class="nova-cover" src="../images/thumbs/cover20261202_56.webp" alt="《弯镰》封面" width="76" loading="lazy">](2026/12/02/book20261202_56/00-卷首/卷首语.md) | 11,999 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_57` | [<img class="nova-cover" src="../images/thumbs/cover20261202_57.webp" alt="《风雨送单骑》封面" width="76" loading="lazy">](2026/12/02/book20261202_57/00-卷首/卷首语.md) | 80,051 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_58` | [<img class="nova-cover" src="../images/thumbs/cover20261202_58.webp" alt="《指尖有山河》封面" width="76" loading="lazy">](2026/12/02/book20261202_58/00-卷首/卷首语.md) | 90,048 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_59` | [<img class="nova-cover" src="../images/thumbs/cover20261202_59.webp" alt="《霓虹照夜行》封面" width="76" loading="lazy">](2026/12/02/book20261202_59/00-卷首/卷首语.md) | 65,169 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_60` | [<img class="nova-cover" src="../images/thumbs/cover20261202_60.webp" alt="《山河一日还》封面" width="76" loading="lazy">](2026/12/02/book20261202_60/00-卷首/卷首语.md) | 70,190 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_61` | [<img class="nova-cover" src="../images/thumbs/cover20261202_61.webp" alt="《一碗江湖》封面" width="76" loading="lazy">](2026/12/02/book20261202_61/00-卷首/卷首语.md) | 55,009 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_62` | [<img class="nova-cover" src="../images/thumbs/cover20261202_62.webp" alt="《执焰者》封面" width="76" loading="lazy">](2026/12/02/book20261202_62/00-卷首/卷首语.md) | 60,085 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_63` | [<img class="nova-cover" src="../images/thumbs/cover20261202_63.webp" alt="《芯剑》封面" width="76" loading="lazy">](2026/12/02/book20261202_63/00-卷首/卷首语.md) | 85,103 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_64` | [<img class="nova-cover" src="../images/thumbs/cover20261202_64.webp" alt="《千灯引》封面" width="76" loading="lazy">](2026/12/02/book20261202_64/00-卷首/卷首语.md) | 50,058 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_65` | [<img class="nova-cover" src="../images/thumbs/cover20261202_65.webp" alt="《伏线千里》封面" width="76" loading="lazy">](2026/12/02/book20261202_65/00-卷首/卷首语.md) | 75,059 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261202_66` | [<img class="nova-cover" src="../images/thumbs/cover20261202_66.webp" alt="《银针渡厄》封面" width="76" loading="lazy">](2026/12/02/book20261202_66/00-卷首/卷首语.md) | 45,062 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261204_01` | [<img class="nova-cover" src="../images/thumbs/cover20261204_01.webp" alt="《十进制计算机》封面" width="76" loading="lazy">](2026/12/04/book20261204_01/00-卷首/卷首语.md) | 23,549 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261204_02` | [<img class="nova-cover" src="../images/thumbs/cover20261204_02.webp" alt="《不默之桥》封面" width="76" loading="lazy">](2026/12/04/book20261204_02/00-卷首/卷首语.md) | 30,166 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261204_03` | [<img class="nova-cover" src="../images/thumbs/cover20261204_03.webp" alt="《暗码无光》封面" width="76" loading="lazy">](2026/12/04/book20261204_03/00-卷首/卷首语.md) | 156,318 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261204_04` | [<img class="nova-cover" src="../images/thumbs/cover20261204_04.webp" alt="《孤岛不信》封面" width="76" loading="lazy">](2026/12/04/book20261204_04/00-卷首/卷首语.md) | 170,360 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261204_05` | [<img class="nova-cover" src="../images/thumbs/cover20261204_05.webp" alt="《无声之器》封面" width="76" loading="lazy">](2026/12/04/book20261204_05/00-卷首/卷首语.md) | 163,191 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261204_06` | [<img class="nova-cover" src="../images/thumbs/cover20261204_06.webp" alt="《黑箱独白》封面" width="76" loading="lazy">](2026/12/04/book20261204_06/00-卷首/卷首语.md) | 154,426 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261204_07` | [<img class="nova-cover" src="../images/thumbs/cover20261204_07.webp" alt="《临界之外》封面" width="76" loading="lazy">](2026/12/04/book20261204_07/00-卷首/卷首语.md) | 157,433 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261204_08` | [<img class="nova-cover" src="../images/thumbs/cover20261204_08.webp" alt="《初器无声》封面" width="76" loading="lazy">](2026/12/04/book20261204_08/00-卷首/卷首语.md) | 160,169 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261204_09` | [<img class="nova-cover" src="../images/thumbs/cover20261204_09.webp" alt="《尺上有度》封面" width="76" loading="lazy">](2026/12/04/book20261204_09/00-卷首/卷首语.md) | 233,375 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261204_10` | [<img class="nova-cover" src="../images/thumbs/cover20261204_10.webp" alt="《炉火不熄》封面" width="76" loading="lazy">](2026/12/04/book20261204_10/00-卷首/卷首语.md) | 156,597 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261204_11` | [<img class="nova-cover" src="../images/thumbs/cover20261204_11.webp" alt="《末线无声》封面" width="76" loading="lazy">](2026/12/04/book20261204_11/00-卷首/卷首语.md) | 155,997 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261204_12` | [<img class="nova-cover" src="../images/thumbs/cover20261204_12.webp" alt="《终线未明》封面" width="76" loading="lazy">](2026/12/04/book20261204_12/00-卷首/卷首语.md) | 170,258 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261209_01` | [<img class="nova-cover" src="../images/thumbs/cover20261209_01.webp" alt="《无稿之面》封面" width="76" loading="lazy">](2026/12/09/book20261209_01/00-卷首/卷首语.md) | 62,190 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261209_02` | [<img class="nova-cover" src="../images/thumbs/cover20261209_02.webp" alt="《以意立契》封面" width="76" loading="lazy">](2026/12/09/book20261209_02/00-卷首/卷首语.md) | 75,065 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261209_03` | [<img class="nova-cover" src="../images/thumbs/cover20261209_03.webp" alt="《心令无键》封面" width="76" loading="lazy">](2026/12/09/book20261209_03/00-卷首/卷首语.md) | 70,111 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261209_04` | [<img class="nova-cover" src="../images/thumbs/cover20261209_04.webp" alt="《一麦千丝》封面" width="76" loading="lazy">](2026/12/09/book20261209_04/00-卷首/卷首语.md) | 188,939 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261209_05` | [<img class="nova-cover" src="../images/thumbs/cover20261209_05.webp" alt="《掌上有准》封面" width="76" loading="lazy">](2026/12/09/book20261209_05/00-卷首/卷首语.md) | 187,955 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261210_01` | [<img class="nova-cover" src="../images/thumbs/cover20261210_01.webp" alt="《小诺读易经》封面" width="76" loading="lazy">](2026/12/10/book20261210_01/00-卷首/卷首语.md) | 19,214 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261222_01` | [<img class="nova-cover" src="../images/thumbs/cover20261222_01.webp" alt="《小诺读三国演义》封面" width="76" loading="lazy">](2026/12/22/book20261222_01/00-卷首/卷首语.md) | 152,273 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261222_02` | [<img class="nova-cover" src="../images/thumbs/cover20261222_02.webp" alt="《小诺读红楼梦》封面" width="76" loading="lazy">](2026/12/22/book20261222_02/00-卷首/卷首语.md) | 156,424 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261222_03` | [<img class="nova-cover" src="../images/thumbs/cover20261222_03.webp" alt="《小诺读水浒传》封面" width="76" loading="lazy">](2026/12/22/book20261222_03/00-卷首/卷首语.md) | 152,895 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261222_04` | [<img class="nova-cover" src="../images/thumbs/cover20261222_04.webp" alt="《小诺读西游记》封面" width="76" loading="lazy">](2026/12/22/book20261222_04/00-卷首/卷首语.md) | 153,754 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261222_05` | [<img class="nova-cover" src="../images/thumbs/cover20261222_05.webp" alt="《小诺读孙子兵法》封面" width="76" loading="lazy">](2026/12/22/book20261222_05/00-卷首/卷首语.md) | 112,431 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261222_06` | [<img class="nova-cover" src="../images/thumbs/cover20261222_06.webp" alt="《小诺读道德经》封面" width="76" loading="lazy">](2026/12/22/book20261222_06/00-卷首/卷首语.md) | 108,315 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
+| `book20261222_07` | [<img class="nova-cover" src="../images/thumbs/cover20261222_07.webp" alt="《小诺读三十六计》封面" width="76" loading="lazy">](2026/12/22/book20261222_07/00-卷首/卷首语.md) | 108,901 | [爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作") |
 <!-- CATALOG:END -->
 
 ---

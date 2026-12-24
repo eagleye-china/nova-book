@@ -1,6 +1,12 @@
 # Changelog
 所有版本变更记录，遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+**🆕 12-24 09:4x · 书目展示面优化：封皮即书名、点击入读、状态位改挂爱发电打赏（CSA「1.优化nova-book应用，将书名显示为该书封皮，点击封皮进入阅读 2.将状态改为爱发电打赏？」；活动项目 nova-book）**：
+**① 封皮缩略图法源**：新增 `scripts/gen_cover_thumbs.py`（`--check` 校验 RIFF/WEBP 与尺寸），由 `books/catalog.json` 书号派生 `images/YYYY/MM/DD/coverYYYYMMDD_NN.png` → `images/thumbs/coverYYYYMMDD_NN.webp`（152×203、quality=82、method=6），102 部原图共 22 MiB → 缩略图 **231.4 KiB**；`docs/hooks.py` 既有 `images/` 注入逻辑自动带上站点静态资源，零改动。
+**② 书目展示面（仅 `books/index.md`）**：`scripts/gen_catalog.py` 增 `cover_stem`/`cover_rel`/`AFDIAN_URL`，书名列由纯文字改 `[<img class="nova-cover" ... loading="lazy">](entry)` 可点击封皮，直达各书阅读入口；状态列改 `[爱发电打赏](https://ifdian.net/a/eagleye168600 "已封版 · 欢迎爱发电打赏支持创作")`。**展示层换按钮，状态机不动**：`catalog.json` 仍 `status=sealed`（102 部全部封版），README.md / README_EN.md / PUBLISHER.md 三处仓库展示面维持原状，封版事实保留在悬停提示与字数账本中。新增 `books/assets/catalog.css` 并经 `mkdocs.yml` `extra_css` 挂载（悬停浮起 + 粉色打赏胶囊，明暗主题通用）。
+**③ 门禁同步**：`scripts/check_site_links.py` 增行内 HTML `src`/`href` 校验（剔除行内代码占位符，避免历史示例 `...svg` 误报）；`deploy-docs.yml` 触发路径补 `images/thumbs/**` 并加 `Check cover thumbnails` 门禁。实测：`gen_cover_thumbs --check` 102/102、`gen_catalog --check` 4/4、`check_site_links` 3405 引用断链 0、`sync_metrics --check` 零漂移、`wordcount --check` 零虚报、`python -m ruff check` 全净；Markdown 渲染核对 **102 张封皮 / 102 个阅读入口 / 102 个打赏链接逐一对应**，局部截图目检通过。
+**④ 边界（如实）**：**零 commit / push / tag / PyPI / 升版 / 站点发布**；改动留工作树待 CSA push 后由 CI 重建 Pages（约 220 s）；宪法、102 部封版状态与冻结面均未动。
+
 **🆕 12-23 12:5x · 线上 102 部全部封版生效复核（CSA「101封版，还有一部没封版，全部封版🤝」）**：线上「关于」页与首页实测 **一百零二部 · 5,734,472 汉字 · 102 部全部封版**，「书目与账实」表 **已封版 102 部（全部）/ 著述中 0 部**，书脊套系段 **102 条书脊 / 102 部全部封版**；本地 `HEAD=e3ac024f` = `origin/main`、工作树归零，`nova_metrics` = 102 部 / 102 全部封版。**本地 · 远端 · 线上三处账实一致**。CSA 12:43 看到的「101 封版 / 1 著述中」是 12:28 那次部署的旧快照叠加浏览器/CDN 缓存，强刷（Ctrl+F5）或加 `?v=` 参数即读到新版；`deploy-docs.yml` 的 `Check catalogue sync` 本次 success、strict 构建与 Pages 部署已完成生效。全案收束，无遗留未封版书目。
 
 **🆕 12-23 12:4x · 封版入库（CSA「可以，按这个 commit 和 push 把线上 102 部封版补上」明示授权 · 活动项目 nova-book）**：

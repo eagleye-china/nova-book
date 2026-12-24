@@ -1,4 +1,4 @@
-"""站点链接门禁：按仓库真实文件系统校验 books/ 下所有 md 内链与图片引用。
+"""站点链接门禁：按仓库真实文件系统校验 books/ 下所有 md 内链、图片与 HTML src/href 引用。
 
 背景：MkDocs 校验器把 ``docs_dir: books`` 下的 ``../../../../../../images/...``
 判为越界（书稿引用指向仓库根 images/YYYY/MM/DD/，浏览器侧由 docs/hooks.py 注入后解析正确），
@@ -24,6 +24,11 @@ BOOKS_DIR = PROJECT_ROOT / "books"
 
 # 匹配 Markdown 行内链接/图片的目标部分：![alt](target) 或 [text](target)
 LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
+# 书目封皮等行内 HTML 的 src/href，同样纳入真实文件系统校验
+HTML_ATTR_RE = re.compile(r'(?:src|href)="([^"]+)"')
+HTML_TAG_RE = re.compile(r"<(?:img|a)\b", re.IGNORECASE)
+# 行内代码里的示例标签（如 `...svg` 占位符）不是真引用
+CODE_SPAN_RE = re.compile(r"`[^`]*`")
 # 跳过外部协议与页内锚点
 SKIP_PREFIXES = ("http://", "https://", "mailto:", "#", "data:")
 
@@ -47,7 +52,11 @@ def scan() -> tuple[int, list[str], list[str]]:
 
     for md in sorted(BOOKS_DIR.rglob("*.md")):
         for lineno, line in enumerate(md.read_text(encoding="utf-8").splitlines(), start=1):
-            for raw in LINK_RE.findall(line):
+            targets = LINK_RE.findall(line)
+            prose = CODE_SPAN_RE.sub("", line)
+            if HTML_TAG_RE.search(prose):
+                targets.extend(HTML_ATTR_RE.findall(prose))
+            for raw in targets:
                 resolved = resolve_target(md, raw)
                 if resolved is None:
                     continue

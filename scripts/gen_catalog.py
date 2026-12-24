@@ -11,6 +11,10 @@ Single source of truth:
 Adding a new book: register it in catalog.json, create the directory, run
 wordcount.py --write, then run this generator. All four surfaces update at once.
 Status transitions (e.g. drafting -> sealed) still require CSA approval.
+
+Site index (books/index.md) display layer only:
+    书名以封皮缩略图呈现（scripts/gen_cover_thumbs.py 派生），点击封皮进入 entry；
+    状态列展示爱发电打赏入口（已封版事实保留在 catalog.json 与悬停提示中，不改状态机）。
 """
 
 from __future__ import annotations
@@ -28,6 +32,8 @@ WORDCOUNT = ROOT / "reports" / "wordcount.json"
 STATUS_ZH = {"sealed": "已封版", "writing": "著述中", "selected": "选题", "checking": "机检"}
 STATUS_EN = {"sealed": "Sealed", "writing": "In writing", "selected": "Selected", "checking": "In check"}
 AUTHOR = "小诺（Nova）"
+AFDIAN_URL = "https://ifdian.net/a/eagleye168600"
+AFDIAN_LABEL = "爱发电打赏"
 
 # Markdown region markers; each surface has exactly one CATALOG region,
 # books/index.md additionally has one ENTRIES region.
@@ -160,6 +166,17 @@ def fmt(num: int) -> str:
     return f"{num:,}"
 
 
+def cover_stem(book: dict) -> str:
+    """由书号派生封皮文件名：bookYYYYMMDD_NN -> coverYYYYMMDD_NN。"""
+    book_id = book["id"]
+    return f"cover{book_id[4:12]}_{book_id[13:]}"
+
+
+def cover_rel(book: dict) -> str:
+    """books/index.md 到封皮缩略图的相对路径（docs/hooks.py 注入 images/）。"""
+    return f"../images/thumbs/{cover_stem(book)}.webp"
+
+
 def validate(catalog: dict, counts: dict) -> list[dict]:
     """Cross-check catalog against the word-count ledger; return ordered book rows."""
     books = catalog["books"]
@@ -180,6 +197,9 @@ def validate(catalog: dict, counts: dict) -> list[dict]:
             errors.append(f"missing reading entry: {book['entry']}")
         if book["id"] not in SHORT_TITLE:
             errors.append(f"missing short title for {book['id']} (add to SHORT_TITLE)")
+        thumb = ROOT / "images" / "thumbs" / f"{cover_stem(book)}.webp"
+        if not thumb.is_file():
+            errors.append(f"missing cover thumbnail: {thumb.relative_to(ROOT).as_posix()} (run gen_cover_thumbs.py)")
     if errors:
         for error in errors:
             print(f"ERROR {error}", file=sys.stderr)
@@ -212,11 +232,14 @@ def catalog_block(books: list[dict], counts: dict, surface: str) -> str:
             f"{STATUS_ZH[b['status']]} |"
             for b in books
         ]
-    else:  # books/index.md
-        head = "| 书号 | 书名 | 实测汉字 | 状态 |\n| --- | --- | --- | --- |"
+    else:  # books/index.md — 书名以封皮呈现，点击封皮进入阅读；状态列挂爱发电打赏
+        head = "| 书号 | 书名（封皮 · 点击进入阅读） | 实测汉字 | 状态 |\n| --- | :---: | ---: | --- |"
         rows = [
-            f"| `{b['id']}` | 《{b['title_zh']}》 | "
-            f"{fmt(counts[b['id']]['source_total'])} | {STATUS_ZH[b['status']]} |"
+            f"| `{b['id']}` | "
+            f"[<img class=\"nova-cover\" src=\"{cover_rel(b)}\" "
+            f"alt=\"《{b['title_zh']}》封面\" width=\"76\" loading=\"lazy\">]({b['entry']}) | "
+            f"{fmt(counts[b['id']]['source_total'])} | "
+            f"[{AFDIAN_LABEL}]({AFDIAN_URL} \"{STATUS_ZH[b['status']]} · 欢迎爱发电打赏支持创作\") |"
             for b in books
         ]
     return "\n".join([head, *rows])
