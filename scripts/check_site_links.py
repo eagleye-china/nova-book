@@ -1,5 +1,8 @@
 """站点链接门禁：按仓库真实文件系统校验 books/ 下所有 md 内链、图片与 HTML src/href 引用。
 
+站点根相对路径（images/、press/，由 docs/hooks.py 注入）按仓库根解析，
+与浏览器在 /nova-book/ 站点根下对该路径的解析一致。
+
 背景：MkDocs 校验器把 ``docs_dir: books`` 下的 ``../../../../../../images/...``
 判为越界（书稿引用指向仓库根 images/YYYY/MM/DD/，浏览器侧由 docs/hooks.py 注入后解析正确），
 属已知误报。本脚本按仓库文件系统口径独立验证每个相对引用的目标真实存在，
@@ -41,6 +44,9 @@ def resolve_target(source: Path, raw: str) -> Path | None:
     # 绝对站点路径（以 / 开头）映射回仓库根
     if target.startswith("/"):
         return PROJECT_ROOT / target.lstrip("/")
+    # 站点根相对路径：docs/hooks.py 注入的 images/ 与 press/（books/index.md 在站点根）
+    if target.startswith(("images/", "press/")):
+        return PROJECT_ROOT / target
     return (source.parent / target).resolve()
 
 

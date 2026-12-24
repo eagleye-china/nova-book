@@ -173,8 +173,8 @@ def cover_stem(book: dict) -> str:
 
 
 def cover_rel(book: dict) -> str:
-    """books/index.md 到封皮缩略图的相对路径（docs/hooks.py 注入 images/）。"""
-    return f"../images/thumbs/{cover_stem(book)}.webp"
+    """站点根相对封皮缩略图路径（books/index.md 渲染在 /nova-book/，docs/hooks.py 注入 images/）。"""
+    return f"images/thumbs/{cover_stem(book)}.webp"
 
 
 def validate(catalog: dict, counts: dict) -> list[dict]:

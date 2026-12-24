@@ -1,6 +1,12 @@
 # Changelog
 所有版本变更记录，遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+**🆕 12-24 10:3x · 封皮裂图根因修复（站点根相对路径去 `../`）+ 标语去注脚待推送说明（CSA「封皮未正确显示、那句话还在啊！」；活动项目 nova-book）**：
+**① 裂图根因（实测）**：`books/index.md` 渲染在站点根 `/nova-book/`（`index.html`），原 `src="../images/thumbs/...webp"` 被浏览器解析为域名根 `https://eagleye-china.github.io/images/thumbs/...` → **HTTP 404**；正确地址是 `https://eagleye-china.github.io/nova-book/images/thumbs/...` → **HTTP 200**（此前只核了后者，漏掉浏览器相对解析这一层，教训登记）。
+**② 修复**：`scripts/gen_catalog.py::cover_rel()` 改为站点根相对 `images/thumbs/coverYYYYMMDD_NN.webp`（无 `../`），写版重生成 `books/index.md`；`scripts/check_site_links.py::resolve_target()` 增站点根相对前缀 `images/`、`press/` 映射到仓库根，与浏览器在 `/nova-book/` 下解析一致，防止此类裂图回流。浏览器实测（线上 HTML + 站点根 `<base>`）：**102 张 `img.nova-cover`、前 6 张 `naturalWidth=152` 全部真加载**，目检封皮与「爱发电打赏」按钮正常。
+**③ 「那句话还在」原因**：上一轮去注脚改动（`scripts/sync_metrics.py` + `books/index.md`）只落工作树、未 commit/push，线上仍是 `1890e23c` 的旧标语；本轮与封皮路径修复一并待 CSA push 后 CI 重建生效。门禁：`gen_catalog --check` 4/4、`sync_metrics --check` 零漂移、`gen_cover_thumbs --check` 102/102、`check_site_links` 3405 引用断链 0、ruff 全净。
+**④ 边界**：**零 commit / push / tag / 升版 / 站点发布**；改动留工作树待 CSA push。
+
 **🆕 12-24 10:2x · 线上生效复核 + 首页标语去技术注脚（CSA「1.我已推送，但未改变啊！2.将其删除：（实测，唯一事实源 reports/wordcount.json）」；活动项目 nova-book）**：
 **① 线上生效复核（如实）**：CSA 已提交并推送 `1890e23c chore(release): v0.6.0`（工作树归零、`HEAD=origin/main`），CI `51490589902 Deploy MkDocs to GitHub Pages` 于 `02:20:55Z–02:26:18Z`（北京时间 10:20:55–10:26:18）**success**，距 CSA 反馈仅 25 秒。带 cache-buster 直接抓取线上首页 HTML：`<img class="nova-cover">` **102 处**、`ifdian.net` **102 处**、`catalog.css` 已挂载，`/images/thumbs/cover20261127_01.webp`（4338 B）与 `/assets/catalog.css`（969 B）均 **HTTP 200** → 线上确已生效，当时所见为部署进行中或浏览器/CDN 缓存旧快照，强刷 `Ctrl+F5` 或加 `?v=` 即读新版。
 **② 标语去注脚**：`scripts/sync_metrics.py` 的 `_index_headline()` 去掉 `（实测，唯一事实源 \`reports/wordcount.json\`）` 技术注脚，跑写版同步 `books/index.md`；首页现为 `> **小诺（Nova）企业级电子书库** · 一百零二部 · 合计 **5,734,472 汉字** · **102 部全部封版**`。门禁：`sync_metrics --check` 零漂移、`gen_catalog --check` 4/4、`gen_cover_thumbs --check` 102/102、`check_site_links` 3405 引用断链 0、ruff 全净。
