@@ -242,7 +242,10 @@ def catalog_block(books: list[dict], counts: dict, surface: str) -> str:
             f"{counts[b['id']]['source_total'] / 10000:.2f} |"
             for b in books
         ]
-    return "\n".join([head, *rows])
+    block = "\n".join([head, *rows])
+    if surface == "books/index.md":
+        return f'<div class="nova-catalog" markdown="1">\n\n{block}\n\n</div>'
+    return block
 
 
 def entries_block(books: list[dict]) -> str:

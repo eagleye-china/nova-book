@@ -1,6 +1,11 @@
 # Changelog
 所有版本变更记录，遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+**🆕 12-24 11:0x · 手机窄屏四列完整显示（CSA 11:00 截图「封皮正确显示了，其他的要求未完成啊」；活动项目 nova-book）**：
+**① 时序核查（如实）**：CSA 已推送 `7c72171c`（含红花 + 万字 + 列序对换），CI `51495472674` 于 `02:53:36Z–03:00:56Z`（北京 10:53:36–11:00:56）**success**；11:00:04 截图早于部署完成 52 秒，看到的是上一快照 `d672bf8a`。11:01 直连线上 HTML 实测表头 `书号 | 书名（封皮·点击进入阅读） | 打赏 | 字数（万字）`、102 处 `nova-flower` / `assets/red-flower.svg`（HTTP 200）、`>爱发电打赏<` 与 `>实测汉字<` 均 0，首行 `5.39`；两项要求**线上已生效**。
+**② 顺手修手机列宽**：线上 390px 视口下第 4 列数值被 MkDocs Material 默认 `scrollwrap` 负边距、`table` 容器 max-content、`th { min-width:100px; padding:12px 16px }` 挤出右边界。给书目表加 `<div class="nova-catalog" markdown="1">` 作用域，窄屏 CSS 以更高选择器优先级覆盖上述三项并设 `table-layout: fixed` + 列宽 24/38/15/23%、封皮 52px、红花 24px。Playwright 注入真实线上 DOM 实测：`scrollW=390=innerW`，封皮/红花真加载，5.39 / 82.54 / 10.01 / 6.60 四列完整可见。
+**③ 门禁与边界**：`gen_catalog --check` 4/4、`sync_metrics --check` 零漂移、`gen_cover_thumbs --check` 102/102、`check_site_links` 3507 引用断链 0、ruff 全净。**零 commit / push / tag / 升版 / 站点发布**；本轮窄屏修正留工作树待 CSA push。
+
 **🆕 12-24 10:5x · 打赏列改红花、字数改万字（CSA「1.将状态改为打赏，将爱发电打赏改为一朵红花？2.将实测汉字改为字数（万字），这栏的数字改为万字数值」；活动项目 nova-book）**：
 **① 打赏红花**：`books/index.md` 表头「状态」→「打赏」，单元格文字「爱发电打赏」→ 确定性矢量红花 `books/assets/red-flower.svg`（64×64，五瓣红渐变 + 金蕊，`<img class="nova-flower" width="28" loading="lazy">`，手机 24px），点击仍直达 `https://ifdian.net/a/eagleye168600`，`title` 保留「已封版 · 点击红花爱发电打赏支持创作」。CSS 去掉粉色胶囊，改悬停缩放微转 + 红晕；不依赖 emoji 字体，桌面/微信内置浏览器一致。
 **② 字数（万字）**：表头「实测汉字」→「字数（万字）」，数值由 `source_total / 10000` 保留两位小数派生（如 `53,922 → 5.39`、`825,392 → 82.54`、`100,088 → 10.01`），仍由 `reports/wordcount.json` 唯一事实源派生，零手改。

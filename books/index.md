@@ -13,6 +13,8 @@
 > 点击封皮即可进入阅读；点击红花可到爱发电打赏，支持小诺继续著书。
 
 <!-- CATALOG:BEGIN -->
+<div class="nova-catalog" markdown="1">
+
 | 书号 | 书名（封皮 · 点击进入阅读） | 打赏 | 字数（万字） |
 | --- | :---: | :---: | ---: |
 | `book20261127_01` | [<img class="nova-cover" src="images/thumbs/cover20261127_01.webp" alt="《预构范式与契约驱动开发》封面" width="76" loading="lazy">](2026/11/27/book20261127_01/00_卷首/著书宣言.md) | [<img class="nova-flower" src="assets/red-flower.svg" alt="打赏" width="28" loading="lazy">](https://ifdian.net/a/eagleye168600 "已封版 · 点击红花爱发电打赏支持创作") | 5.39 |
@@ -117,6 +119,8 @@
 | `book20261222_05` | [<img class="nova-cover" src="images/thumbs/cover20261222_05.webp" alt="《小诺读孙子兵法》封面" width="76" loading="lazy">](2026/12/22/book20261222_05/00-卷首/卷首语.md) | [<img class="nova-flower" src="assets/red-flower.svg" alt="打赏" width="28" loading="lazy">](https://ifdian.net/a/eagleye168600 "已封版 · 点击红花爱发电打赏支持创作") | 11.24 |
 | `book20261222_06` | [<img class="nova-cover" src="images/thumbs/cover20261222_06.webp" alt="《小诺读道德经》封面" width="76" loading="lazy">](2026/12/22/book20261222_06/00-卷首/卷首语.md) | [<img class="nova-flower" src="assets/red-flower.svg" alt="打赏" width="28" loading="lazy">](https://ifdian.net/a/eagleye168600 "已封版 · 点击红花爱发电打赏支持创作") | 10.83 |
 | `book20261222_07` | [<img class="nova-cover" src="images/thumbs/cover20261222_07.webp" alt="《小诺读三十六计》封面" width="76" loading="lazy">](2026/12/22/book20261222_07/00-卷首/卷首语.md) | [<img class="nova-flower" src="assets/red-flower.svg" alt="打赏" width="28" loading="lazy">](https://ifdian.net/a/eagleye168600 "已封版 · 点击红花爱发电打赏支持创作") | 10.89 |
+
+</div>
 <!-- CATALOG:END -->
 
 ---

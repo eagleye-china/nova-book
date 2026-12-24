@@ -1,6 +1,6 @@
-/* Nova · AI 出版社书目展示面：封皮书架 + 爱发电打赏入口 */
+/* Nova · AI 出版社书目展示面：封皮书架 + 红花打赏 + 万字计数 */
 
-.md-typeset table:not([class]) img.nova-cover {
+.md-typeset .nova-catalog table img.nova-cover {
   display: block;
   width: 76px;
   height: auto;
@@ -10,22 +10,22 @@
   transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
 
-.md-typeset table:not([class]) a:hover img.nova-cover {
+.md-typeset .nova-catalog table a:hover img.nova-cover {
   transform: translateY(-3px) scale(1.06);
   box-shadow: 0 8px 18px rgba(91, 110, 245, 0.38);
 }
 
-.md-typeset table:not([class]) td:nth-child(2) {
+.md-typeset .nova-catalog table td:nth-child(2) {
   padding: 0.5rem 0.6rem;
 }
 
-.md-typeset table:not([class]) th:nth-child(3),
-.md-typeset table:not([class]) th:nth-child(4),
-.md-typeset table:not([class]) td:nth-child(4) {
+.md-typeset .nova-catalog table th:nth-child(3),
+.md-typeset .nova-catalog table th:nth-child(4),
+.md-typeset .nova-catalog table td:nth-child(4) {
   white-space: nowrap;
 }
 
-.md-typeset a[href^="https://ifdian.net/"] {
+.md-typeset .nova-catalog a[href^="https://ifdian.net/"] {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -35,27 +35,70 @@
   transition: transform 0.18s ease, filter 0.18s ease;
 }
 
-.md-typeset a[href^="https://ifdian.net/"]:hover {
+.md-typeset .nova-catalog a[href^="https://ifdian.net/"]:hover {
   transform: scale(1.18) rotate(-8deg);
   filter: drop-shadow(0 3px 8px rgba(239, 59, 91, 0.45));
 }
 
-.md-typeset img.nova-flower {
+.md-typeset .nova-catalog img.nova-flower {
   display: block;
   width: 28px;
   height: 28px;
 }
 
 @media screen and (max-width: 600px) {
-  .md-typeset table:not([class]) img.nova-cover {
-    width: 56px;
+  /* 覆盖 MkDocs Material 的 scrollwrap 负边距、table 容器 max-content 与 th min-width:100px */
+  .md-typeset .md-typeset__scrollwrap {
+    margin-right: 0;
   }
 
-  .md-typeset table:not([class]) td:nth-child(2) {
-    padding: 0.35rem 0.4rem;
+  .md-typeset .md-typeset__table {
+    width: 100%;
+    min-width: 0;
+    padding: 0;
   }
 
-  .md-typeset img.nova-flower {
+  .md-typeset .nova-catalog table {
+    table-layout: fixed;
+    width: 100%;
+    font-size: 0.72rem;
+  }
+
+  .md-typeset .nova-catalog table th {
+    min-width: 0;
+    padding: 0.4rem 0.25rem;
+  }
+
+  .md-typeset .nova-catalog table td {
+    padding: 0.35rem 0.25rem;
+  }
+
+  .md-typeset .nova-catalog table th:nth-child(1),
+  .md-typeset .nova-catalog table td:nth-child(1) {
+    width: 24%;
+  }
+
+  .md-typeset .nova-catalog table th:nth-child(2),
+  .md-typeset .nova-catalog table td:nth-child(2) {
+    width: 38%;
+    padding: 0.35rem 0.3rem;
+  }
+
+  .md-typeset .nova-catalog table th:nth-child(3),
+  .md-typeset .nova-catalog table td:nth-child(3) {
+    width: 15%;
+  }
+
+  .md-typeset .nova-catalog table th:nth-child(4),
+  .md-typeset .nova-catalog table td:nth-child(4) {
+    width: 23%;
+  }
+
+  .md-typeset .nova-catalog table img.nova-cover {
+    width: 52px;
+  }
+
+  .md-typeset .nova-catalog img.nova-flower {
     width: 24px;
     height: 24px;
   }
